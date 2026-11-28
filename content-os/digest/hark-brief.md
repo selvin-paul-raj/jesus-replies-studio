@@ -1,4 +1,4 @@
-# Hark brief (as of 2026-11-28T19:56:34.529002+00:00)
+# Hark brief (as of 2026-11-28T20:23:05.413381+00:00)
 
 ## instagram: median views 1267 (n=59)
 - JR-0125 2026-11-27 08:04: 420 views (0.3x), likes 35, shares 1, comments 0, hook confession_statement
