@@ -1,11 +1,34 @@
 {
-  "taken_at": "2026-11-28T07:39:42.093027+00:00",
+  "taken_at": "2026-11-28T19:56:34.529002+00:00",
   "source": "Buffer GraphQL posts list",
   "list_status": {
     "instagram": "TRUNCATED",
     "youtube": "TRUNCATED"
   },
   "rows": [
+    {
+      "platform": "instagram",
+      "post_id": "6b0ab1160a3bd455b426d5d8",
+      "status": "sent",
+      "due_at": "2026-11-28T10:48:46.237Z",
+      "sent_at": "2026-11-28T10:49:07.651Z",
+      "external_link": "https://www.instagram.com/stories/jesusrepliesofficial/4040313651118579436",
+      "asset": null,
+      "episode_id": null,
+      "match_score": 0.0,
+      "kind": "jesus_replies_or_other",
+      "metrics": {
+        "views": 39,
+        "reach": 32,
+        "comments": 0,
+        "engagementRate": 3.13,
+        "reactions": 1
+      },
+      "metrics_updated_at": "2026-11-28T19:56:24.039Z",
+      "youtube_category": null,
+      "age_hours": 9.1,
+      "checkpoint": "pre-24h"
+    },
     {
       "platform": "instagram",
       "post_id": "6b09670e1fd46e62e73a72b5",
@@ -18,16 +41,16 @@
       "match_score": 0.0,
       "kind": "jesus_replies_or_other",
       "metrics": {
-        "views": 60,
-        "reach": 49,
+        "views": 69,
+        "reach": 56,
         "comments": 0,
-        "engagementRate": 2.04,
-        "reactions": 1
+        "engagementRate": 3.7,
+        "reactions": 2
       },
-      "metrics_updated_at": "2026-11-28T05:54:22.848Z",
+      "metrics_updated_at": "2026-11-28T11:10:49.814Z",
       "youtube_category": null,
-      "age_hours": 20.3,
-      "checkpoint": "pre-24h"
+      "age_hours": 32.6,
+      "checkpoint": "24h"
     },
     {
       "platform": "instagram",
@@ -66,8 +89,8 @@
       },
       "metrics_updated_at": "2026-11-26T11:31:21.421Z",
       "youtube_category": null,
-      "age_hours": 68.0,
-      "checkpoint": "24h"
+      "age_hours": 80.3,
+      "checkpoint": "72h"
     },
     {
       "platform": "instagram",
@@ -89,7 +112,7 @@
       },
       "metrics_updated_at": "2026-11-25T12:43:36.499Z",
       "youtube_category": null,
-      "age_hours": 90.8,
+      "age_hours": 103.0,
       "checkpoint": "72h"
     },
     {
@@ -112,7 +135,7 @@
       },
       "metrics_updated_at": "2026-11-24T10:59:20.767Z",
       "youtube_category": null,
-      "age_hours": 116.5,
+      "age_hours": 128.8,
       "checkpoint": "72h"
     },
     {
@@ -169,19 +192,29 @@
     {
       "platform": "instagram",
       "post_id": "6b027326cc364169c129f272",
-      "status": "scheduled",
+      "status": "sent",
       "due_at": "2026-11-28T14:00:00.000Z",
-      "sent_at": null,
-      "external_link": null,
+      "sent_at": "2026-11-28T14:06:29.643Z",
+      "external_link": "https://www.instagram.com/reel/DgSbWQOT5Vp/",
       "asset": "https://github.com/selvin-paul-raj/jesus-replies-studio/releases/download/jr-ep-JR-0130/JR-0130.mp4",
       "episode_id": "JR-0130",
       "match_score": 1.0,
       "kind": "jesus_replies_or_other",
-      "metrics": {},
-      "metrics_updated_at": "2026-11-22T04:44:22.539Z",
+      "metrics": {
+        "reactions": 19,
+        "comments": 0,
+        "engagementRate": 11.96,
+        "views": 228,
+        "shares": 0,
+        "saves": 3,
+        "totalTimeWatched": 17.42,
+        "averageTimeWatched": 5.33,
+        "reach": 184
+      },
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": null,
-      "checkpoint": null
+      "age_hours": 5.8,
+      "checkpoint": "pre-24h"
     },
     {
       "platform": "instagram",
@@ -194,10 +227,20 @@
       "episode_id": "JR-0129",
       "match_score": 1.0,
       "kind": "jesus_replies_or_other",
-      "metrics": {},
-      "metrics_updated_at": "2026-11-22T04:42:59.950Z",
+      "metrics": {
+        "reactions": 101,
+        "comments": 1,
+        "engagementRate": 11.32,
+        "views": 1204,
+        "shares": 2,
+        "saves": 18,
+        "totalTimeWatched": 143.55,
+        "averageTimeWatched": 7.96,
+        "reach": 1078
+      },
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 5.1,
+      "age_hours": 17.4,
       "checkpoint": "pre-24h"
     },
     {
@@ -212,20 +255,20 @@
       "match_score": 1.0,
       "kind": "jesus_replies_or_other",
       "metrics": {
-        "reactions": 14,
+        "reactions": 23,
         "comments": 0,
-        "engagementRate": 9.68,
-        "views": 182,
+        "engagementRate": 11.11,
+        "views": 267,
         "shares": 0,
-        "saves": 0,
-        "totalTimeWatched": 11.04,
-        "averageTimeWatched": 4.25,
-        "reach": 155
+        "saves": 2,
+        "totalTimeWatched": 19.63,
+        "averageTimeWatched": 4.97,
+        "reach": 234
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.898Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 17.5,
-      "checkpoint": "pre-24h"
+      "age_hours": 29.8,
+      "checkpoint": "24h"
     },
     {
       "platform": "instagram",
@@ -242,16 +285,16 @@
         "reactions": 118,
         "comments": 0,
         "engagementRate": 12.28,
-        "views": 1267,
+        "views": 1269,
         "shares": 6,
         "saves": 11,
-        "totalTimeWatched": 161.88,
-        "averageTimeWatched": 8.61,
+        "totalTimeWatched": 161.95,
+        "averageTimeWatched": 8.6,
         "reach": 1124
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.970Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 125.1,
+      "age_hours": 137.4,
       "checkpoint": "72h"
     },
     {
@@ -274,8 +317,8 @@
       },
       "metrics_updated_at": "2026-11-22T09:58:49.784Z",
       "youtube_category": null,
-      "age_hours": 165.5,
-      "checkpoint": "72h"
+      "age_hours": 177.8,
+      "checkpoint": "168h"
     },
     {
       "platform": "instagram",
@@ -297,7 +340,7 @@
       },
       "metrics_updated_at": "2026-11-21T10:14:51.722Z",
       "youtube_category": null,
-      "age_hours": 189.2,
+      "age_hours": 201.5,
       "checkpoint": "168h"
     },
     {
@@ -314,17 +357,17 @@
       "metrics": {
         "reactions": 22,
         "comments": 0,
-        "engagementRate": 9.26,
-        "views": 313,
+        "engagementRate": 9.23,
+        "views": 316,
         "shares": 0,
         "saves": 3,
-        "totalTimeWatched": 31.48,
-        "averageTimeWatched": 6.87,
-        "reach": 270
+        "totalTimeWatched": 31.66,
+        "averageTimeWatched": 6.88,
+        "reach": 271
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.900Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 53.1,
+      "age_hours": 65.4,
       "checkpoint": "24h"
     },
     {
@@ -339,19 +382,19 @@
       "match_score": 1.0,
       "kind": "jesus_replies_or_other",
       "metrics": {
-        "reactions": 34,
+        "reactions": 35,
         "comments": 0,
-        "engagementRate": 11.23,
-        "views": 404,
+        "engagementRate": 11.32,
+        "views": 420,
         "shares": 1,
-        "saves": 6,
-        "totalTimeWatched": 35.18,
-        "averageTimeWatched": 5.66,
-        "reach": 365
+        "saves": 7,
+        "totalTimeWatched": 37.09,
+        "averageTimeWatched": 5.74,
+        "reach": 380
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.966Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 29.1,
+      "age_hours": 41.4,
       "checkpoint": "24h"
     },
     {
@@ -366,19 +409,19 @@
       "match_score": 1.0,
       "kind": "jesus_replies_or_other",
       "metrics": {
-        "reactions": 41,
+        "reactions": 42,
         "comments": 0,
-        "engagementRate": 9.41,
-        "views": 566,
+        "engagementRate": 9.59,
+        "views": 567,
         "shares": 0,
         "saves": 5,
-        "totalTimeWatched": 60.23,
-        "averageTimeWatched": 7.17,
-        "reach": 489
+        "totalTimeWatched": 60.26,
+        "averageTimeWatched": 7.16,
+        "reach": 490
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.991Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 77.1,
+      "age_hours": 89.4,
       "checkpoint": "72h"
     },
     {
@@ -393,19 +436,19 @@
       "match_score": 1.0,
       "kind": "jesus_replies_or_other",
       "metrics": {
-        "reactions": 81,
+        "reactions": 82,
         "comments": 0,
-        "engagementRate": 9.78,
-        "views": 1193,
+        "engagementRate": 9.88,
+        "views": 1197,
         "shares": 2,
         "saves": 18,
-        "totalTimeWatched": 127.34,
-        "averageTimeWatched": 7.11,
+        "totalTimeWatched": 127.42,
+        "averageTimeWatched": 7.1,
         "reach": 1053
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.949Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 41.5,
+      "age_hours": 53.8,
       "checkpoint": "24h"
     },
     {
@@ -428,7 +471,7 @@
       },
       "metrics_updated_at": "2026-11-20T10:43:27.620Z",
       "youtube_category": null,
-      "age_hours": 212.9,
+      "age_hours": 225.2,
       "checkpoint": "168h"
     },
     {
@@ -443,20 +486,20 @@
       "match_score": 1.0,
       "kind": "jesus_replies_or_other",
       "metrics": {
-        "reactions": 111,
+        "reactions": 112,
         "comments": 0,
-        "engagementRate": 11.52,
-        "views": 1266,
+        "engagementRate": 11.58,
+        "views": 1271,
         "shares": 3,
         "saves": 19,
-        "totalTimeWatched": 128.94,
-        "averageTimeWatched": 6.65,
-        "reach": 1181
+        "totalTimeWatched": 129.01,
+        "averageTimeWatched": 6.64,
+        "reach": 1183
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.985Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 65.5,
-      "checkpoint": "24h"
+      "age_hours": 77.8,
+      "checkpoint": "72h"
     },
     {
       "platform": "instagram",
@@ -473,16 +516,16 @@
         "reactions": 69,
         "comments": 0,
         "engagementRate": 8.31,
-        "views": 1205,
+        "views": 1206,
         "shares": 5,
         "saves": 14,
-        "totalTimeWatched": 173.51,
+        "totalTimeWatched": 173.54,
         "averageTimeWatched": 9.69,
         "reach": 1059
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.978Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 89.5,
+      "age_hours": 101.8,
       "checkpoint": "72h"
     },
     {
@@ -507,9 +550,9 @@
         "averageTimeWatched": 9.03,
         "reach": 530
       },
-      "metrics_updated_at": "2026-11-28T00:24:26.002Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 101.1,
+      "age_hours": 113.4,
       "checkpoint": "72h"
     },
     {
@@ -526,17 +569,17 @@
       "metrics": {
         "reactions": 101,
         "comments": 0,
-        "engagementRate": 9.66,
-        "views": 1368,
+        "engagementRate": 9.58,
+        "views": 1369,
         "shares": 1,
-        "saves": 9,
-        "totalTimeWatched": 185.32,
-        "averageTimeWatched": 8.99,
+        "saves": 8,
+        "totalTimeWatched": 185.36,
+        "averageTimeWatched": 8.98,
         "reach": 1159
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.988Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 113.5,
+      "age_hours": 125.8,
       "checkpoint": "72h"
     },
     {
@@ -559,7 +602,7 @@
       },
       "metrics_updated_at": "2026-11-19T10:29:07.405Z",
       "youtube_category": null,
-      "age_hours": 237.0,
+      "age_hours": 249.3,
       "checkpoint": "168h"
     },
     {
@@ -582,7 +625,7 @@
       },
       "metrics_updated_at": "2026-11-18T10:56:25.309Z",
       "youtube_category": null,
-      "age_hours": 260.6,
+      "age_hours": 272.8,
       "checkpoint": "168h"
     },
     {
@@ -605,7 +648,7 @@
       },
       "metrics_updated_at": "2026-11-17T09:57:50.630Z",
       "youtube_category": null,
-      "age_hours": 285.5,
+      "age_hours": 297.8,
       "checkpoint": "168h"
     },
     {
@@ -630,9 +673,9 @@
         "averageTimeWatched": 6.91,
         "reach": 820
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.940Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 137.6,
+      "age_hours": 149.9,
       "checkpoint": "72h"
     },
     {
@@ -650,16 +693,16 @@
         "reactions": 88,
         "comments": 0,
         "engagementRate": 8,
-        "views": 1350,
+        "views": 1351,
         "shares": 1,
         "saves": 11,
-        "totalTimeWatched": 127.65,
-        "averageTimeWatched": 6.08,
+        "totalTimeWatched": 127.66,
+        "averageTimeWatched": 6.07,
         "reach": 1262
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.935Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 149.1,
+      "age_hours": 161.4,
       "checkpoint": "72h"
     },
     {
@@ -684,9 +727,9 @@
         "averageTimeWatched": 7.24,
         "reach": 92
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.983Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 173.1,
+      "age_hours": 185.4,
       "checkpoint": "168h"
     },
     {
@@ -703,17 +746,17 @@
       "metrics": {
         "reactions": 107,
         "comments": 0,
-        "engagementRate": 11.04,
-        "views": 1215,
+        "engagementRate": 11.03,
+        "views": 1216,
         "shares": 4,
         "saves": 8,
-        "totalTimeWatched": 124.79,
-        "averageTimeWatched": 6.96,
-        "reach": 1087
+        "totalTimeWatched": 124.82,
+        "averageTimeWatched": 6.95,
+        "reach": 1088
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.986Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 185.5,
+      "age_hours": 197.8,
       "checkpoint": "168h"
     },
     {
@@ -755,9 +798,9 @@
         "averageTimeWatched": 9.12,
         "reach": 782
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.902Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 197.1,
+      "age_hours": 209.4,
       "checkpoint": "168h"
     },
     {
@@ -782,10 +825,10 @@
         "averageTimeWatched": 6.85,
         "reach": 1154
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.947Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 161.5,
-      "checkpoint": "72h"
+      "age_hours": 173.8,
+      "checkpoint": "168h"
     },
     {
       "platform": "instagram",
@@ -809,9 +852,9 @@
         "averageTimeWatched": 5.83,
         "reach": 280
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.961Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 209.6,
+      "age_hours": 221.8,
       "checkpoint": "168h"
     },
     {
@@ -836,9 +879,9 @@
         "averageTimeWatched": 7,
         "reach": 1096
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.959Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 221.1,
+      "age_hours": 233.4,
       "checkpoint": "168h"
     },
     {
@@ -853,19 +896,19 @@
       "match_score": 1.0,
       "kind": "jesus_replies_or_other",
       "metrics": {
-        "reactions": 131,
+        "reactions": 132,
         "comments": 0,
-        "engagementRate": 9.95,
-        "views": 1822,
+        "engagementRate": 10.01,
+        "views": 1824,
         "shares": 10,
         "saves": 21,
-        "totalTimeWatched": 273.01,
+        "totalTimeWatched": 273.02,
         "averageTimeWatched": 9.9,
         "reach": 1639
       },
-      "metrics_updated_at": "2026-11-28T00:24:26.010Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 233.6,
+      "age_hours": 245.8,
       "checkpoint": "168h"
     },
     {
@@ -890,9 +933,9 @@
         "averageTimeWatched": 9.75,
         "reach": 1220
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.965Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 245.1,
+      "age_hours": 257.4,
       "checkpoint": "168h"
     },
     {
@@ -909,17 +952,17 @@
       "metrics": {
         "reactions": 144,
         "comments": 0,
-        "engagementRate": 11.82,
-        "views": 1642,
+        "engagementRate": 11.8,
+        "views": 1643,
         "shares": 4,
         "saves": 24,
         "totalTimeWatched": 182.87,
-        "averageTimeWatched": 7.32,
-        "reach": 1472
+        "averageTimeWatched": 7.31,
+        "reach": 1474
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.942Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 257.5,
+      "age_hours": 269.8,
       "checkpoint": "168h"
     },
     {
@@ -940,13 +983,13 @@
         "views": 2446,
         "shares": 29,
         "saves": 45,
-        "totalTimeWatched": 380.25,
-        "averageTimeWatched": 10.48,
+        "totalTimeWatched": 380.26,
+        "averageTimeWatched": 10.47,
         "reach": 2158
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.996Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 269.1,
+      "age_hours": 281.4,
       "checkpoint": "168h"
     },
     {
@@ -963,17 +1006,17 @@
       "metrics": {
         "reactions": 14,
         "comments": 0,
-        "engagementRate": 8.33,
-        "views": 200,
+        "engagementRate": 8.28,
+        "views": 205,
         "shares": 0,
         "saves": 0,
-        "totalTimeWatched": 18,
-        "averageTimeWatched": 6.43,
-        "reach": 168
+        "totalTimeWatched": 18.14,
+        "averageTimeWatched": 6.44,
+        "reach": 169
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.956Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 281.6,
+      "age_hours": 293.9,
       "checkpoint": "168h"
     },
     {
@@ -991,16 +1034,16 @@
         "reactions": 76,
         "comments": 2,
         "engagementRate": 6.97,
-        "views": 1577,
+        "views": 1579,
         "shares": 4,
         "saves": 15,
-        "totalTimeWatched": 186.96,
+        "totalTimeWatched": 187.01,
         "averageTimeWatched": 7.99,
         "reach": 1392
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.946Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 293.1,
+      "age_hours": 305.4,
       "checkpoint": "168h"
     },
     {
@@ -1023,7 +1066,7 @@
       },
       "metrics_updated_at": "2026-11-10T10:03:22.277Z",
       "youtube_category": null,
-      "age_hours": 453.4,
+      "age_hours": 465.7,
       "checkpoint": "168h"
     },
     {
@@ -1048,9 +1091,9 @@
         "averageTimeWatched": 7.01,
         "reach": 1112
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.930Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 389.1,
+      "age_hours": 401.4,
       "checkpoint": "168h"
     },
     {
@@ -1075,9 +1118,9 @@
         "averageTimeWatched": 7.6,
         "reach": 1320
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.975Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 413.1,
+      "age_hours": 425.4,
       "checkpoint": "168h"
     },
     {
@@ -1102,9 +1145,9 @@
         "averageTimeWatched": 13.06,
         "reach": 1723
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.951Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 425.6,
+      "age_hours": 437.9,
       "checkpoint": "168h"
     },
     {
@@ -1129,9 +1172,9 @@
         "averageTimeWatched": 9.7,
         "reach": 1136
       },
-      "metrics_updated_at": "2026-11-28T00:24:26.075Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 449.6,
+      "age_hours": 461.9,
       "checkpoint": "168h"
     },
     {
@@ -1154,7 +1197,7 @@
       },
       "metrics_updated_at": "2026-11-08T09:01:19.831Z",
       "youtube_category": null,
-      "age_hours": 502.5,
+      "age_hours": 514.8,
       "checkpoint": "168h"
     },
     {
@@ -1179,9 +1222,9 @@
         "averageTimeWatched": 8.01,
         "reach": 347
       },
-      "metrics_updated_at": "2026-11-28T00:24:26.072Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.482Z",
       "youtube_category": null,
-      "age_hours": 329.6,
+      "age_hours": 341.9,
       "checkpoint": "168h"
     },
     {
@@ -1206,9 +1249,9 @@
         "averageTimeWatched": 8.49,
         "reach": 40
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.937Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 401.5,
+      "age_hours": 413.8,
       "checkpoint": "168h"
     },
     {
@@ -1233,9 +1276,9 @@
         "averageTimeWatched": 5.43,
         "reach": 176
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.973Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 377.5,
+      "age_hours": 389.8,
       "checkpoint": "168h"
     },
     {
@@ -1270,16 +1313,16 @@
         "reactions": 221,
         "comments": 0,
         "engagementRate": 7.19,
-        "views": 4979,
+        "views": 4980,
         "shares": 23,
         "saves": 70,
-        "totalTimeWatched": 842.96,
+        "totalTimeWatched": 842.98,
         "averageTimeWatched": 11.3,
         "reach": 4451
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.990Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 437.1,
+      "age_hours": 449.4,
       "checkpoint": "168h"
     },
     {
@@ -1304,9 +1347,9 @@
         "averageTimeWatched": 10.95,
         "reach": 1339
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.944Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 461.1,
+      "age_hours": 473.4,
       "checkpoint": "168h"
     },
     {
@@ -1331,9 +1374,9 @@
         "averageTimeWatched": 10,
         "reach": 1277
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.977Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 473.6,
+      "age_hours": 485.9,
       "checkpoint": "168h"
     },
     {
@@ -1358,9 +1401,9 @@
         "averageTimeWatched": 9.08,
         "reach": 1213
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.968Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 485.1,
+      "age_hours": 497.4,
       "checkpoint": "168h"
     },
     {
@@ -1384,9 +1427,9 @@
         "follows": 0,
         "reach": 42
       },
-      "metrics_updated_at": "2026-11-28T00:24:26.012Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 504.6,
+      "age_hours": 516.9,
       "checkpoint": "168h"
     },
     {
@@ -1409,7 +1452,7 @@
       },
       "metrics_updated_at": "2026-11-06T09:39:35.800Z",
       "youtube_category": null,
-      "age_hours": 549.8,
+      "age_hours": 562.1,
       "checkpoint": "168h"
     },
     {
@@ -1434,9 +1477,9 @@
         "averageTimeWatched": 8.65,
         "reach": 1370
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.932Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 497.6,
+      "age_hours": 509.9,
       "checkpoint": "168h"
     },
     {
@@ -1461,9 +1504,9 @@
         "averageTimeWatched": 5.59,
         "reach": 1133
       },
-      "metrics_updated_at": "2026-11-28T00:24:25.954Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 509.1,
+      "age_hours": 521.4,
       "checkpoint": "168h"
     },
     {
@@ -1488,9 +1531,9 @@
         "averageTimeWatched": 6.91,
         "reach": 1104
       },
-      "metrics_updated_at": "2026-11-28T00:24:26.016Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 521.6,
+      "age_hours": 533.9,
       "checkpoint": "168h"
     },
     {
@@ -1515,9 +1558,9 @@
         "averageTimeWatched": 8.48,
         "reach": 635
       },
-      "metrics_updated_at": "2026-11-28T00:24:26.008Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 533.1,
+      "age_hours": 545.4,
       "checkpoint": "168h"
     },
     {
@@ -1542,9 +1585,9 @@
         "averageTimeWatched": 7.16,
         "reach": 1070
       },
-      "metrics_updated_at": "2026-11-27T18:38:44.802Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 545.6,
+      "age_hours": 557.9,
       "checkpoint": "168h"
     },
     {
@@ -1567,7 +1610,7 @@
       },
       "metrics_updated_at": "2026-11-05T09:37:07.113Z",
       "youtube_category": null,
-      "age_hours": 573.9,
+      "age_hours": 586.2,
       "checkpoint": "168h"
     },
     {
@@ -1590,7 +1633,7 @@
       },
       "metrics_updated_at": "2026-11-04T09:49:07.063Z",
       "youtube_category": null,
-      "age_hours": 597.7,
+      "age_hours": 610.0,
       "checkpoint": "168h"
     },
     {
@@ -1613,7 +1656,7 @@
       },
       "metrics_updated_at": "2026-11-03T09:45:22.275Z",
       "youtube_category": null,
-      "age_hours": 621.7,
+      "age_hours": 634.0,
       "checkpoint": "168h"
     },
     {
@@ -1636,7 +1679,7 @@
       },
       "metrics_updated_at": "2026-11-02T09:29:21.568Z",
       "youtube_category": null,
-      "age_hours": 646.0,
+      "age_hours": 658.3,
       "checkpoint": "168h"
     },
     {
@@ -1659,7 +1702,7 @@
       },
       "metrics_updated_at": "2026-11-01T08:37:50.886Z",
       "youtube_category": null,
-      "age_hours": 670.9,
+      "age_hours": 683.1,
       "checkpoint": "168h"
     },
     {
@@ -1684,9 +1727,9 @@
         "averageTimeWatched": 11.6,
         "reach": 378
       },
-      "metrics_updated_at": "2026-11-27T18:38:44.802Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 557.1,
+      "age_hours": 569.4,
       "checkpoint": "168h"
     },
     {
@@ -1711,9 +1754,9 @@
         "averageTimeWatched": 6.34,
         "reach": 343
       },
-      "metrics_updated_at": "2026-11-27T18:38:44.802Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 569.6,
+      "age_hours": 581.8,
       "checkpoint": "168h"
     },
     {
@@ -1736,7 +1779,7 @@
       },
       "metrics_updated_at": "2026-10-31T08:46:21.113Z",
       "youtube_category": null,
-      "age_hours": 694.7,
+      "age_hours": 707.0,
       "checkpoint": "168h"
     },
     {
@@ -1761,9 +1804,9 @@
         "averageTimeWatched": 8.91,
         "reach": 542
       },
-      "metrics_updated_at": "2026-11-27T18:38:44.802Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 581.1,
+      "age_hours": 593.4,
       "checkpoint": "168h"
     },
     {
@@ -1788,9 +1831,9 @@
         "averageTimeWatched": 10.3,
         "reach": 1815
       },
-      "metrics_updated_at": "2026-11-27T18:38:44.802Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 593.6,
+      "age_hours": 605.8,
       "checkpoint": "168h"
     },
     {
@@ -1815,9 +1858,9 @@
         "averageTimeWatched": 11.79,
         "reach": 2066
       },
-      "metrics_updated_at": "2026-11-27T18:38:44.802Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 605.1,
+      "age_hours": 617.4,
       "checkpoint": "168h"
     },
     {
@@ -1842,9 +1885,9 @@
         "averageTimeWatched": 11.01,
         "reach": 1852
       },
-      "metrics_updated_at": "2026-11-27T18:38:44.802Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 617.5,
+      "age_hours": 629.8,
       "checkpoint": "168h"
     },
     {
@@ -1867,7 +1910,7 @@
       },
       "metrics_updated_at": "2026-10-30T06:49:50.209Z",
       "youtube_category": null,
-      "age_hours": 720.7,
+      "age_hours": 732.9,
       "checkpoint": "168h"
     },
     {
@@ -1892,9 +1935,9 @@
         "averageTimeWatched": 12.49,
         "reach": 1677
       },
-      "metrics_updated_at": "2026-11-27T18:38:44.802Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 629.1,
+      "age_hours": 641.4,
       "checkpoint": "168h"
     },
     {
@@ -1919,9 +1962,9 @@
         "averageTimeWatched": 8.14,
         "reach": 1271
       },
-      "metrics_updated_at": "2026-11-27T18:38:44.803Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 689.6,
+      "age_hours": 701.9,
       "checkpoint": "168h"
     },
     {
@@ -1965,7 +2008,7 @@
       },
       "metrics_updated_at": "2026-11-27T18:38:44.803Z",
       "youtube_category": null,
-      "age_hours": 713.6,
+      "age_hours": 725.9,
       "checkpoint": "168h"
     },
     {
@@ -1988,7 +2031,7 @@
       },
       "metrics_updated_at": "2026-10-29T06:40:07.799Z",
       "youtube_category": null,
-      "age_hours": 744.8,
+      "age_hours": 757.1,
       "checkpoint": "168h"
     },
     {
@@ -2011,7 +2054,7 @@
       },
       "metrics_updated_at": "2026-10-28T06:02:52.126Z",
       "youtube_category": null,
-      "age_hours": 769.4,
+      "age_hours": 781.7,
       "checkpoint": "168h"
     },
     {
@@ -2034,7 +2077,7 @@
       },
       "metrics_updated_at": "2026-10-27T05:52:01.311Z",
       "youtube_category": null,
-      "age_hours": 793.6,
+      "age_hours": 805.9,
       "checkpoint": "168h"
     },
     {
@@ -2057,7 +2100,7 @@
       },
       "metrics_updated_at": "2026-10-26T05:47:49.929Z",
       "youtube_category": null,
-      "age_hours": 817.7,
+      "age_hours": 830.0,
       "checkpoint": "168h"
     },
     {
@@ -2080,7 +2123,7 @@
       },
       "metrics_updated_at": "2026-10-25T05:33:07.025Z",
       "youtube_category": null,
-      "age_hours": 841.9,
+      "age_hours": 854.2,
       "checkpoint": "168h"
     },
     {
@@ -2103,7 +2146,7 @@
       },
       "metrics_updated_at": "2026-10-24T05:48:21.176Z",
       "youtube_category": null,
-      "age_hours": 865.7,
+      "age_hours": 878.0,
       "checkpoint": "168h"
     },
     {
@@ -2145,9 +2188,9 @@
         "averageTimeWatched": 11.53,
         "reach": 1554
       },
-      "metrics_updated_at": "2026-11-27T18:38:44.803Z",
+      "metrics_updated_at": "2026-11-28T17:38:54.483Z",
       "youtube_category": null,
-      "age_hours": 701.1,
+      "age_hours": 713.4,
       "checkpoint": "168h"
     },
     {
@@ -2191,7 +2234,7 @@
       },
       "metrics_updated_at": "2026-11-27T18:38:44.803Z",
       "youtube_category": null,
-      "age_hours": 725.1,
+      "age_hours": 737.4,
       "checkpoint": "168h"
     },
     {
@@ -2214,7 +2257,7 @@
       },
       "metrics_updated_at": "2026-10-23T05:52:31.031Z",
       "youtube_category": null,
-      "age_hours": 889.6,
+      "age_hours": 901.9,
       "checkpoint": "168h"
     },
     {
@@ -2241,7 +2284,7 @@
       },
       "metrics_updated_at": "2026-11-26T19:38:33.946Z",
       "youtube_category": null,
-      "age_hours": 736.5,
+      "age_hours": 748.8,
       "checkpoint": "168h"
     },
     {
@@ -2268,7 +2311,7 @@
       },
       "metrics_updated_at": "2026-11-26T19:38:33.946Z",
       "youtube_category": null,
-      "age_hours": 749.1,
+      "age_hours": 761.4,
       "checkpoint": "168h"
     },
     {
@@ -2295,7 +2338,7 @@
       },
       "metrics_updated_at": "2026-11-25T20:38:24.212Z",
       "youtube_category": null,
-      "age_hours": 760.6,
+      "age_hours": 772.8,
       "checkpoint": "168h"
     },
     {
@@ -2322,7 +2365,7 @@
       },
       "metrics_updated_at": "2026-11-25T20:38:24.212Z",
       "youtube_category": null,
-      "age_hours": 773.1,
+      "age_hours": 785.4,
       "checkpoint": "168h"
     },
     {
@@ -2362,7 +2405,7 @@
       },
       "metrics_updated_at": "2026-10-21T05:51:27.597Z",
       "youtube_category": null,
-      "age_hours": 937.7,
+      "age_hours": 950.0,
       "checkpoint": "168h"
     },
     {
@@ -2389,7 +2432,7 @@
       },
       "metrics_updated_at": "2026-11-24T21:38:15.189Z",
       "youtube_category": null,
-      "age_hours": 784.5,
+      "age_hours": 796.8,
       "checkpoint": "168h"
     },
     {
@@ -2416,7 +2459,7 @@
       },
       "metrics_updated_at": "2026-11-24T21:38:15.189Z",
       "youtube_category": null,
-      "age_hours": 797.1,
+      "age_hours": 809.4,
       "checkpoint": "168h"
     },
     {
@@ -2439,34 +2482,7 @@
       },
       "metrics_updated_at": "2026-10-20T05:53:03.823Z",
       "youtube_category": null,
-      "age_hours": 961.6,
-      "checkpoint": "168h"
-    },
-    {
-      "platform": "instagram",
-      "post_id": "6ad5a2ff769b457934f250d0",
-      "status": "sent",
-      "due_at": "2026-10-25T02:30:00.000Z",
-      "sent_at": "2026-10-25T02:33:19.051Z",
-      "external_link": "https://www.instagram.com/reel/De5o-Fjjt8h/",
-      "asset": "https://github.com/selvin-paul-raj/jesus-replies-studio/releases/download/jr-ep-JR-0068/JR-0068.mp4",
-      "episode_id": "JR-0068",
-      "match_score": 1.0,
-      "kind": "jesus_replies_or_other",
-      "metrics": {
-        "reactions": 148,
-        "comments": 0,
-        "engagementRate": 10.57,
-        "views": 1862,
-        "shares": 8,
-        "saves": 14,
-        "totalTimeWatched": 259.32,
-        "averageTimeWatched": 9.42,
-        "reach": 1646
-      },
-      "metrics_updated_at": "2026-11-23T22:38:05.310Z",
-      "youtube_category": null,
-      "age_hours": 821.1,
+      "age_hours": 973.9,
       "checkpoint": "168h"
     },
     {
@@ -2516,7 +2532,7 @@
     {
       "platform": "youtube",
       "post_id": "6b04d0f5c43c1f2f5c710be6",
-      "status": "scheduled",
+      "status": "error",
       "due_at": "2026-11-28T14:00:00.000Z",
       "sent_at": null,
       "external_link": null,
@@ -2547,14 +2563,14 @@
       "match_score": 1.0,
       "kind": "jesus_replies_or_other",
       "metrics": {
-        "reactions": 0,
-        "comments": 0,
-        "engagementRate": 0,
-        "views": 0
+        "reactions": 48,
+        "comments": 1,
+        "engagementRate": 11.5,
+        "views": 426
       },
-      "metrics_updated_at": "2026-11-28T02:32:05.975Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 5.2,
+      "age_hours": 17.4,
       "checkpoint": "pre-24h"
     },
     {
@@ -2569,15 +2585,15 @@
       "match_score": 1.0,
       "kind": "jesus_replies_or_other",
       "metrics": {
-        "reactions": 21,
+        "reactions": 32,
         "comments": 1,
-        "engagementRate": 15.17,
-        "views": 145
+        "engagementRate": 13.47,
+        "views": 245
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.914Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 17.6,
-      "checkpoint": "pre-24h"
+      "age_hours": 29.9,
+      "checkpoint": "24h"
     },
     {
       "platform": "youtube",
@@ -2596,9 +2612,9 @@
         "engagementRate": 12.4,
         "views": 992
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 125.2,
+      "age_hours": 137.4,
       "checkpoint": "72h"
     },
     {
@@ -2635,14 +2651,14 @@
       "match_score": 1.0,
       "kind": "jesus_replies_or_other",
       "metrics": {
-        "reactions": 23,
+        "reactions": 32,
         "comments": 0,
-        "engagementRate": 13.07,
-        "views": 176
+        "engagementRate": 15.46,
+        "views": 207
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 41.6,
+      "age_hours": 53.8,
       "checkpoint": "24h"
     },
     {
@@ -2657,14 +2673,14 @@
       "match_score": 1.0,
       "kind": "jesus_replies_or_other",
       "metrics": {
-        "reactions": 47,
+        "reactions": 53,
         "comments": 0,
-        "engagementRate": 14.24,
-        "views": 330
+        "engagementRate": 14.36,
+        "views": 369
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 53.2,
+      "age_hours": 65.4,
       "checkpoint": "24h"
     },
     {
@@ -2679,15 +2695,15 @@
       "match_score": 1.0,
       "kind": "jesus_replies_or_other",
       "metrics": {
-        "reactions": 95,
+        "reactions": 99,
         "comments": 2,
-        "engagementRate": 14.16,
-        "views": 685
+        "engagementRate": 14.43,
+        "views": 700
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 65.6,
-      "checkpoint": "24h"
+      "age_hours": 77.9,
+      "checkpoint": "72h"
     },
     {
       "platform": "youtube",
@@ -2723,14 +2739,14 @@
       "match_score": 1.0,
       "kind": "jesus_replies_or_other",
       "metrics": {
-        "reactions": 76,
+        "reactions": 83,
         "comments": 2,
-        "engagementRate": 18.44,
-        "views": 423
+        "engagementRate": 19.54,
+        "views": 435
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 89.6,
+      "age_hours": 101.9,
       "checkpoint": "72h"
     },
     {
@@ -2747,12 +2763,12 @@
       "metrics": {
         "reactions": 52,
         "comments": 0,
-        "engagementRate": 12.75,
-        "views": 408
+        "engagementRate": 12.65,
+        "views": 411
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 101.2,
+      "age_hours": 113.4,
       "checkpoint": "72h"
     },
     {
@@ -2769,12 +2785,12 @@
       "metrics": {
         "reactions": 95,
         "comments": 2,
-        "engagementRate": 12.26,
-        "views": 791
+        "engagementRate": 12.25,
+        "views": 792
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 113.6,
+      "age_hours": 125.9,
       "checkpoint": "72h"
     },
     {
@@ -2816,9 +2832,9 @@
         "engagementRate": 15.12,
         "views": 721
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 149.2,
+      "age_hours": 161.4,
       "checkpoint": "72h"
     },
     {
@@ -2838,10 +2854,10 @@
         "engagementRate": 14.52,
         "views": 496
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 161.6,
-      "checkpoint": "72h"
+      "age_hours": 173.9,
+      "checkpoint": "168h"
     },
     {
       "platform": "youtube",
@@ -2860,9 +2876,9 @@
         "engagementRate": 9.29,
         "views": 323
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 173.2,
+      "age_hours": 185.4,
       "checkpoint": "168h"
     },
     {
@@ -2904,9 +2920,9 @@
         "engagementRate": 44.44,
         "views": 9
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 197.2,
+      "age_hours": 209.4,
       "checkpoint": "168h"
     },
     {
@@ -2923,12 +2939,12 @@
       "metrics": {
         "reactions": 100,
         "comments": 4,
-        "engagementRate": 22.13,
-        "views": 470
+        "engagementRate": 22.08,
+        "views": 471
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 209.6,
+      "age_hours": 221.9,
       "checkpoint": "168h"
     },
     {
@@ -2970,9 +2986,9 @@
         "engagementRate": 19.42,
         "views": 479
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 233.6,
+      "age_hours": 245.9,
       "checkpoint": "168h"
     },
     {
@@ -2992,9 +3008,9 @@
         "engagementRate": 13.44,
         "views": 863
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 245.1,
+      "age_hours": 257.4,
       "checkpoint": "168h"
     },
     {
@@ -3014,9 +3030,9 @@
         "engagementRate": 12.79,
         "views": 219
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 257.6,
+      "age_hours": 269.9,
       "checkpoint": "168h"
     },
     {
@@ -3036,9 +3052,9 @@
         "engagementRate": 8.78,
         "views": 148
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 269.2,
+      "age_hours": 281.4,
       "checkpoint": "168h"
     },
     {
@@ -3058,9 +3074,9 @@
         "engagementRate": 18.54,
         "views": 1154
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 281.6,
+      "age_hours": 293.9,
       "checkpoint": "168h"
     },
     {
@@ -3080,9 +3096,9 @@
         "engagementRate": 19.09,
         "views": 110
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 293.2,
+      "age_hours": 305.4,
       "checkpoint": "168h"
     },
     {
@@ -3102,9 +3118,9 @@
         "engagementRate": 15.88,
         "views": 233
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 389.2,
+      "age_hours": 401.4,
       "checkpoint": "168h"
     },
     {
@@ -3124,9 +3140,9 @@
         "engagementRate": 22.93,
         "views": 580
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 413.2,
+      "age_hours": 425.4,
       "checkpoint": "168h"
     },
     {
@@ -3146,9 +3162,9 @@
         "engagementRate": 20.78,
         "views": 1607
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 425.6,
+      "age_hours": 437.9,
       "checkpoint": "168h"
     },
     {
@@ -3168,9 +3184,9 @@
         "engagementRate": 13.9,
         "views": 259
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.004Z",
       "youtube_category": "27",
-      "age_hours": 449.6,
+      "age_hours": 461.9,
       "checkpoint": "168h"
     },
     {
@@ -3190,9 +3206,9 @@
         "engagementRate": 13.08,
         "views": 1116
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 329.6,
+      "age_hours": 341.9,
       "checkpoint": "168h"
     },
     {
@@ -3212,9 +3228,9 @@
         "engagementRate": 12.54,
         "views": 303
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 377.6,
+      "age_hours": 389.9,
       "checkpoint": "168h"
     },
     {
@@ -3234,9 +3250,9 @@
         "engagementRate": 15.27,
         "views": 203
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.003Z",
       "youtube_category": "27",
-      "age_hours": 401.6,
+      "age_hours": 413.9,
       "checkpoint": "168h"
     },
     {
@@ -3256,9 +3272,9 @@
         "engagementRate": 20.15,
         "views": 814
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.004Z",
       "youtube_category": "27",
-      "age_hours": 437.2,
+      "age_hours": 449.4,
       "checkpoint": "168h"
     },
     {
@@ -3278,9 +3294,9 @@
         "engagementRate": 19.51,
         "views": 856
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.004Z",
       "youtube_category": "27",
-      "age_hours": 461.2,
+      "age_hours": 473.4,
       "checkpoint": "168h"
     },
     {
@@ -3300,9 +3316,9 @@
         "engagementRate": 24.38,
         "views": 1690
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.004Z",
       "youtube_category": "27",
-      "age_hours": 473.6,
+      "age_hours": 485.9,
       "checkpoint": "168h"
     },
     {
@@ -3322,9 +3338,9 @@
         "engagementRate": 19.04,
         "views": 809
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.004Z",
       "youtube_category": "27",
-      "age_hours": 485.2,
+      "age_hours": 497.4,
       "checkpoint": "168h"
     },
     {
@@ -3344,9 +3360,9 @@
         "engagementRate": 19.7,
         "views": 675
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.004Z",
       "youtube_category": "27",
-      "age_hours": 497.6,
+      "age_hours": 509.9,
       "checkpoint": "168h"
     },
     {
@@ -3366,9 +3382,9 @@
         "engagementRate": 13.18,
         "views": 1290
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.004Z",
       "youtube_category": "27",
-      "age_hours": 509.2,
+      "age_hours": 521.4,
       "checkpoint": "168h"
     },
     {
@@ -3388,9 +3404,9 @@
         "engagementRate": 21.15,
         "views": 208
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.004Z",
       "youtube_category": "27",
-      "age_hours": 521.6,
+      "age_hours": 533.9,
       "checkpoint": "168h"
     },
     {
@@ -3410,9 +3426,9 @@
         "engagementRate": 15.63,
         "views": 1529
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.004Z",
       "youtube_category": "27",
-      "age_hours": 533.2,
+      "age_hours": 545.4,
       "checkpoint": "168h"
     },
     {
@@ -3432,9 +3448,9 @@
         "engagementRate": 18.2,
         "views": 599
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.004Z",
       "youtube_category": "27",
-      "age_hours": 545.6,
+      "age_hours": 557.9,
       "checkpoint": "168h"
     },
     {
@@ -3454,9 +3470,9 @@
         "engagementRate": 16.87,
         "views": 1067
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.004Z",
       "youtube_category": "27",
-      "age_hours": 557.2,
+      "age_hours": 569.4,
       "checkpoint": "168h"
     },
     {
@@ -3476,9 +3492,9 @@
         "engagementRate": 19.81,
         "views": 313
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.004Z",
       "youtube_category": "27",
-      "age_hours": 569.6,
+      "age_hours": 581.9,
       "checkpoint": "168h"
     },
     {
@@ -3498,9 +3514,9 @@
         "engagementRate": 16.18,
         "views": 1452
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.004Z",
       "youtube_category": "27",
-      "age_hours": 581.2,
+      "age_hours": 593.4,
       "checkpoint": "168h"
     },
     {
@@ -3520,9 +3536,9 @@
         "engagementRate": 21.4,
         "views": 1467
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.004Z",
       "youtube_category": "27",
-      "age_hours": 593.6,
+      "age_hours": 605.9,
       "checkpoint": "168h"
     },
     {
@@ -3542,9 +3558,9 @@
         "engagementRate": 21.51,
         "views": 1590
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.004Z",
       "youtube_category": "27",
-      "age_hours": 605.2,
+      "age_hours": 617.4,
       "checkpoint": "168h"
     },
     {
@@ -3561,12 +3577,12 @@
       "metrics": {
         "reactions": 265,
         "comments": 2,
-        "engagementRate": 17.59,
-        "views": 1518
+        "engagementRate": 17.58,
+        "views": 1519
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.004Z",
       "youtube_category": "27",
-      "age_hours": 617.0,
+      "age_hours": 629.3,
       "checkpoint": "168h"
     },
     {
@@ -3586,9 +3602,9 @@
         "engagementRate": 20.9,
         "views": 1780
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.004Z",
       "youtube_category": "27",
-      "age_hours": 629.2,
+      "age_hours": 641.4,
       "checkpoint": "168h"
     },
     {
@@ -3608,9 +3624,9 @@
         "engagementRate": 30.21,
         "views": 1986
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.004Z",
       "youtube_category": "27",
-      "age_hours": 689.6,
+      "age_hours": 701.9,
       "checkpoint": "168h"
     },
     {
@@ -3632,7 +3648,7 @@
       },
       "metrics_updated_at": "2026-11-27T19:37:48.916Z",
       "youtube_category": "27",
-      "age_hours": 713.6,
+      "age_hours": 725.9,
       "checkpoint": "168h"
     },
     {
@@ -3652,9 +3668,9 @@
         "engagementRate": 37.76,
         "views": 3835
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.004Z",
       "youtube_category": "27",
-      "age_hours": 641.6,
+      "age_hours": 653.9,
       "checkpoint": "168h"
     },
     {
@@ -3674,9 +3690,9 @@
         "engagementRate": 16.31,
         "views": 1570
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.004Z",
       "youtube_category": "27",
-      "age_hours": 653.2,
+      "age_hours": 665.4,
       "checkpoint": "168h"
     },
     {
@@ -3696,9 +3712,9 @@
         "engagementRate": 22.16,
         "views": 1620
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.004Z",
       "youtube_category": "27",
-      "age_hours": 665.6,
+      "age_hours": 677.9,
       "checkpoint": "168h"
     },
     {
@@ -3718,9 +3734,9 @@
         "engagementRate": 26.23,
         "views": 1075
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.915Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.004Z",
       "youtube_category": "27",
-      "age_hours": 677.2,
+      "age_hours": 689.4,
       "checkpoint": "168h"
     },
     {
@@ -3762,9 +3778,9 @@
         "engagementRate": 16.37,
         "views": 1063
       },
-      "metrics_updated_at": "2026-11-27T19:37:48.916Z",
+      "metrics_updated_at": "2026-11-28T17:26:26.004Z",
       "youtube_category": "27",
-      "age_hours": 701.2,
+      "age_hours": 713.4,
       "checkpoint": "168h"
     },
     {
@@ -3808,7 +3824,7 @@
       },
       "metrics_updated_at": "2026-11-27T19:37:48.916Z",
       "youtube_category": "27",
-      "age_hours": 725.2,
+      "age_hours": 737.4,
       "checkpoint": "168h"
     },
     {
@@ -3830,7 +3846,7 @@
       },
       "metrics_updated_at": "2026-11-26T16:01:20.806Z",
       "youtube_category": "27",
-      "age_hours": 736.6,
+      "age_hours": 748.9,
       "checkpoint": "168h"
     },
     {
@@ -3852,7 +3868,7 @@
       },
       "metrics_updated_at": "2026-11-26T16:01:20.806Z",
       "youtube_category": "27",
-      "age_hours": 749.2,
+      "age_hours": 761.4,
       "checkpoint": "168h"
     },
     {
@@ -3874,7 +3890,7 @@
       },
       "metrics_updated_at": "2026-11-25T15:44:41.205Z",
       "youtube_category": "27",
-      "age_hours": 760.6,
+      "age_hours": 772.9,
       "checkpoint": "168h"
     },
     {
@@ -3896,7 +3912,7 @@
       },
       "metrics_updated_at": "2026-11-25T15:22:57.877Z",
       "youtube_category": "27",
-      "age_hours": 773.2,
+      "age_hours": 785.4,
       "checkpoint": "168h"
     },
     {
@@ -3918,7 +3934,7 @@
       },
       "metrics_updated_at": "2026-11-24T15:18:11.375Z",
       "youtube_category": "27",
-      "age_hours": 784.6,
+      "age_hours": 796.9,
       "checkpoint": "168h"
     },
     {
@@ -3940,7 +3956,7 @@
       },
       "metrics_updated_at": "2026-11-24T15:18:11.375Z",
       "youtube_category": "27",
-      "age_hours": 797.2,
+      "age_hours": 809.4,
       "checkpoint": "168h"
     },
     {
@@ -3962,7 +3978,7 @@
       },
       "metrics_updated_at": "2026-11-23T14:22:09.898Z",
       "youtube_category": "27",
-      "age_hours": 808.6,
+      "age_hours": 820.9,
       "checkpoint": "168h"
     },
     {
@@ -3984,7 +4000,7 @@
       },
       "metrics_updated_at": "2026-11-23T14:22:09.898Z",
       "youtube_category": "27",
-      "age_hours": 821.2,
+      "age_hours": 833.4,
       "checkpoint": "168h"
     },
     {
@@ -4006,7 +4022,7 @@
       },
       "metrics_updated_at": "2026-11-23T14:22:09.898Z",
       "youtube_category": "27",
-      "age_hours": 832.6,
+      "age_hours": 844.9,
       "checkpoint": "168h"
     },
     {
@@ -4028,7 +4044,7 @@
       },
       "metrics_updated_at": "2026-11-22T14:01:17.297Z",
       "youtube_category": "27",
-      "age_hours": 845.2,
+      "age_hours": 857.4,
       "checkpoint": "168h"
     },
     {
@@ -4050,7 +4066,7 @@
       },
       "metrics_updated_at": "2026-11-22T14:01:17.297Z",
       "youtube_category": "27",
-      "age_hours": 856.6,
+      "age_hours": 868.9,
       "checkpoint": "168h"
     },
     {
@@ -4072,7 +4088,7 @@
       },
       "metrics_updated_at": "2026-11-21T14:10:03.102Z",
       "youtube_category": "27",
-      "age_hours": 869.2,
+      "age_hours": 881.4,
       "checkpoint": "168h"
     },
     {
@@ -4094,7 +4110,7 @@
       },
       "metrics_updated_at": "2026-11-21T14:10:03.102Z",
       "youtube_category": "27",
-      "age_hours": 880.6,
+      "age_hours": 892.9,
       "checkpoint": "168h"
     },
     {
@@ -4116,7 +4132,7 @@
       },
       "metrics_updated_at": "2026-11-20T13:34:33.804Z",
       "youtube_category": "27",
-      "age_hours": 893.2,
+      "age_hours": 905.4,
       "checkpoint": "168h"
     },
     {
@@ -4138,7 +4154,7 @@
       },
       "metrics_updated_at": "2026-11-20T13:34:33.804Z",
       "youtube_category": "27",
-      "age_hours": 904.6,
+      "age_hours": 916.9,
       "checkpoint": "168h"
     },
     {
@@ -4160,7 +4176,7 @@
       },
       "metrics_updated_at": "2026-11-19T13:28:09.741Z",
       "youtube_category": "27",
-      "age_hours": 917.2,
+      "age_hours": 929.4,
       "checkpoint": "168h"
     },
     {
@@ -4182,7 +4198,7 @@
       },
       "metrics_updated_at": "2026-11-19T13:28:09.741Z",
       "youtube_category": "27",
-      "age_hours": 928.6,
+      "age_hours": 940.9,
       "checkpoint": "168h"
     },
     {
@@ -4204,7 +4220,7 @@
       },
       "metrics_updated_at": "2026-11-18T13:33:25.623Z",
       "youtube_category": "27",
-      "age_hours": 941.2,
+      "age_hours": 953.4,
       "checkpoint": "168h"
     },
     {
@@ -4226,7 +4242,7 @@
       },
       "metrics_updated_at": "2026-11-18T13:33:25.623Z",
       "youtube_category": "27",
-      "age_hours": 952.6,
+      "age_hours": 964.9,
       "checkpoint": "168h"
     },
     {
@@ -4248,7 +4264,7 @@
       },
       "metrics_updated_at": "2026-11-17T14:34:18.990Z",
       "youtube_category": "27",
-      "age_hours": 965.2,
+      "age_hours": 977.4,
       "checkpoint": "168h"
     },
     {
@@ -4270,7 +4286,7 @@
       },
       "metrics_updated_at": "2026-11-17T14:34:18.990Z",
       "youtube_category": "27",
-      "age_hours": 976.6,
+      "age_hours": 988.9,
       "checkpoint": "168h"
     },
     {
@@ -4292,7 +4308,7 @@
       },
       "metrics_updated_at": "2026-11-16T14:01:18.628Z",
       "youtube_category": "27",
-      "age_hours": 989.2,
+      "age_hours": 1001.4,
       "checkpoint": "168h"
     },
     {
@@ -4314,7 +4330,7 @@
       },
       "metrics_updated_at": "2026-11-16T14:01:18.628Z",
       "youtube_category": "27",
-      "age_hours": 1000.6,
+      "age_hours": 1012.9,
       "checkpoint": "168h"
     },
     {
@@ -4336,7 +4352,7 @@
       },
       "metrics_updated_at": "2026-11-15T14:23:37.310Z",
       "youtube_category": "27",
-      "age_hours": 1013.2,
+      "age_hours": 1025.4,
       "checkpoint": "168h"
     },
     {
@@ -4358,7 +4374,7 @@
       },
       "metrics_updated_at": "2026-11-15T14:23:37.310Z",
       "youtube_category": "27",
-      "age_hours": 1024.6,
+      "age_hours": 1036.9,
       "checkpoint": "168h"
     },
     {
@@ -4380,7 +4396,7 @@
       },
       "metrics_updated_at": "2026-11-14T14:49:25.443Z",
       "youtube_category": "27",
-      "age_hours": 1037.2,
+      "age_hours": 1049.4,
       "checkpoint": "168h"
     },
     {
@@ -4402,7 +4418,7 @@
       },
       "metrics_updated_at": "2026-11-14T14:49:25.444Z",
       "youtube_category": "27",
-      "age_hours": 1048.6,
+      "age_hours": 1060.9,
       "checkpoint": "168h"
     },
     {
@@ -4424,7 +4440,7 @@
       },
       "metrics_updated_at": "2026-11-13T15:21:06.970Z",
       "youtube_category": "27",
-      "age_hours": 1061.2,
+      "age_hours": 1073.4,
       "checkpoint": "168h"
     },
     {
@@ -4446,7 +4462,7 @@
       },
       "metrics_updated_at": "2026-11-12T15:48:32.882Z",
       "youtube_category": "27",
-      "age_hours": 1072.6,
+      "age_hours": 1084.9,
       "checkpoint": "168h"
     },
     {
@@ -4468,7 +4484,7 @@
       },
       "metrics_updated_at": "2026-11-12T15:48:32.882Z",
       "youtube_category": "27",
-      "age_hours": 1085.2,
+      "age_hours": 1097.4,
       "checkpoint": "168h"
     },
     {
@@ -4490,7 +4506,7 @@
       },
       "metrics_updated_at": "2026-11-11T16:25:10.122Z",
       "youtube_category": "27",
-      "age_hours": 1096.6,
+      "age_hours": 1108.9,
       "checkpoint": "168h"
     },
     {
@@ -4512,7 +4528,7 @@
       },
       "metrics_updated_at": "2026-11-11T16:25:10.122Z",
       "youtube_category": "27",
-      "age_hours": 1109.2,
+      "age_hours": 1121.4,
       "checkpoint": "168h"
     },
     {
@@ -4534,7 +4550,7 @@
       },
       "metrics_updated_at": "2026-11-10T17:01:29.668Z",
       "youtube_category": "27",
-      "age_hours": 1120.6,
+      "age_hours": 1132.9,
       "checkpoint": "168h"
     },
     {
@@ -4556,7 +4572,7 @@
       },
       "metrics_updated_at": "2026-11-10T17:01:29.668Z",
       "youtube_category": "27",
-      "age_hours": 1133.2,
+      "age_hours": 1145.4,
       "checkpoint": "168h"
     },
     {
@@ -4578,7 +4594,7 @@
       },
       "metrics_updated_at": "2026-11-09T17:41:04.206Z",
       "youtube_category": "27",
-      "age_hours": 1144.6,
+      "age_hours": 1156.9,
       "checkpoint": "168h"
     },
     {
@@ -4600,7 +4616,7 @@
       },
       "metrics_updated_at": "2026-11-09T17:41:04.206Z",
       "youtube_category": "27",
-      "age_hours": 1157.2,
+      "age_hours": 1169.4,
       "checkpoint": "168h"
     },
     {
@@ -4622,7 +4638,7 @@
       },
       "metrics_updated_at": "2026-11-08T18:20:27.597Z",
       "youtube_category": "27",
-      "age_hours": 1168.6,
+      "age_hours": 1180.9,
       "checkpoint": "168h"
     },
     {
@@ -4644,7 +4660,7 @@
       },
       "metrics_updated_at": "2026-11-08T18:20:27.597Z",
       "youtube_category": "27",
-      "age_hours": 1181.2,
+      "age_hours": 1193.4,
       "checkpoint": "168h"
     },
     {
@@ -4666,7 +4682,7 @@
       },
       "metrics_updated_at": "2026-11-07T19:07:29.729Z",
       "youtube_category": "27",
-      "age_hours": 1192.6,
+      "age_hours": 1204.9,
       "checkpoint": "168h"
     }
   ]

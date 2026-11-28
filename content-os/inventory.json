@@ -2,8 +2,8 @@
   "counts": {
     "UNUSED": 26,
     "PUBLISHED": 99,
-    "FAILED": 5,
-    "SCHEDULED": 3
+    "FAILED": 6,
+    "SCHEDULED": 2
   },
   "next_ready": [],
   "ready_total": 0,
@@ -903,7 +903,6 @@
       "asset_url": "https://github.com/selvin-paul-raj/jesus-replies-studio/releases/download/jr-ep-JR-0068/JR-0068.mp4",
       "duration_s": 52.1,
       "published_on": [
-        "instagram",
         "youtube"
       ]
     },
@@ -1810,15 +1809,17 @@
     },
     {
       "episode_id": "JR-0130",
-      "status": "SCHEDULED",
-      "why": "instagram=SCHEDULED, youtube=SCHEDULED",
+      "status": "FAILED",
+      "why": "a platform publication failed",
       "platforms": {
-        "instagram": "SCHEDULED",
-        "youtube": "SCHEDULED"
+        "instagram": "PUBLISHED_VERIFIED",
+        "youtube": "FAILED"
       },
       "asset_url": "https://github.com/selvin-paul-raj/jesus-replies-studio/releases/download/jr-ep-JR-0130/JR-0130.mp4",
       "duration_s": 49.88,
-      "published_on": []
+      "published_on": [
+        "instagram"
+      ]
     },
     {
       "episode_id": "JR-0131",
@@ -1845,5 +1846,5 @@
       "published_on": []
     }
   ],
-  "as_of": "2026-11-28T07:39:42.093027+00:00"
+  "as_of": "2026-11-28T19:56:34.529002+00:00"
 }

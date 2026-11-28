@@ -1,35 +1,35 @@
 {
-  "as_of": "2026-11-28T07:39:42.093027+00:00",
+  "as_of": "2026-11-28T19:56:34.529002+00:00",
   "window_days": 28,
   "min_n": 8,
   "platforms": {
     "instagram": {
-      "n": 43,
+      "n": 44,
       "n_stalled": 1,
       "stalled": [
         "JR-0099"
       ],
       "stall_rate": 0.02,
-      "median_views": 1266,
-      "max_views": 4979,
-      "saves_per_1k_reach_median": 8.7,
+      "median_views": 1258.0,
+      "max_views": 4980,
+      "saves_per_1k_reach_median": 9.1,
       "avg_watch_time_available": true,
       "by_dimension": {
         "slot": {
           "morning (06-12 IST)": {
             "n": 22,
-            "median_views": 1258.0
+            "median_views": 1259.0
           },
           "night (18-24 IST)": {
-            "n": 21,
-            "median_views": 1266
+            "n": 22,
+            "median_views": 1241.5
           }
         }
       },
       "top": [
         {
           "episode_id": "JR-0097",
-          "views": 4979,
+          "views": 4980,
           "saves": 70,
           "shares": 23,
           "theme": "part 2: at the next family lunch she finally answers the aunty who keeps asking when she will marry, gently and without shame",
@@ -95,7 +95,7 @@
         },
         {
           "episode_id": "JR-0105",
-          "views": 200,
+          "views": 205,
           "theme": "she is in a long low season and every post telling her to count her blessings makes the dark feel worse",
           "emotion": "sad",
           "hook": "Jesus... every reel tonight said count your blessings. 😔",
@@ -112,21 +112,21 @@
           "duration": "<=55s"
         },
         {
-          "episode_id": "JR-0126",
-          "views": 313,
-          "theme": "he coasts through his waiting season passing time, scrolling till sleep, with nothing he is getting ready for",
-          "emotion": "hopeful",
-          "hook": "Jesus... I'm just passing time this season. 🍂",
-          "slot": "morning (06-12 IST)",
-          "duration": "<=55s"
-        },
-        {
           "episode_id": "JR-0110",
           "views": 315,
           "theme": "she loves her family but they cannot read what she is carrying, so she gives Amma half the story and feels loneliest at home",
           "emotion": "sad",
           "hook": "Jesus... my family loves me, but they don't understand me. 💔",
           "slot": "night (18-24 IST)",
+          "duration": "<=55s"
+        },
+        {
+          "episode_id": "JR-0126",
+          "views": 316,
+          "theme": "he coasts through his waiting season passing time, scrolling till sleep, with nothing he is getting ready for",
+          "emotion": "hopeful",
+          "hook": "Jesus... I'm just passing time this season. 🍂",
+          "slot": "morning (06-12 IST)",
           "duration": "<=55s"
         }
       ]
@@ -136,7 +136,7 @@
       "n_stalled": 0,
       "stalled": [],
       "stall_rate": 0.0,
-      "median_views": 721,
+      "median_views": 700,
       "max_views": 3835,
       "saves_per_1k_reach_median": null,
       "avg_watch_time_available": false,
@@ -148,7 +148,7 @@
           },
           "night (18-24 IST)": {
             "n": 22,
-            "median_views": 637.0
+            "median_views": 547.5
           }
         }
       },
@@ -187,17 +187,6 @@
           "duration": "56-60s"
         },
         {
-          "episode_id": "JR-0061",
-          "views": 1620,
-          "saves": null,
-          "shares": null,
-          "theme": "no time for himself anymore, everything is for others",
-          "emotion": "sad",
-          "hook": "Jesus... I gave away my Sunday, my evenings, even my lunch break. Nothing was mine. 😔",
-          "slot": "night (18-24 IST)",
-          "duration": "56-60s"
-        },
-        {
           "episode_id": "JR-0102",
           "views": 1607,
           "saves": null,
@@ -207,6 +196,17 @@
           "hook": "Jesus... Two years. The same prayer. Nothing has moved. 🕯️",
           "slot": "night (18-24 IST)",
           "duration": "56-60s"
+        },
+        {
+          "episode_id": "JR-0084",
+          "views": 1590,
+          "saves": null,
+          "shares": null,
+          "theme": "exhausted after a third late night, he fell asleep in the office washroom and told his manager he was on a call",
+          "emotion": "neutral",
+          "hook": "Jesus... I fell asleep in the office washroom for ten minutes. I told my manager I was on a call. 😮‍💨",
+          "slot": "morning (06-12 IST)",
+          "duration": "<=55s"
         }
       ],
       "bottom": [
@@ -247,11 +247,11 @@
           "duration": "56-60s"
         },
         {
-          "episode_id": "JR-0091",
-          "views": 208,
-          "theme": "her roommate moved out this morning with two suitcases and one long hug, and the room feels loud tonight",
+          "episode_id": "JR-0123",
+          "views": 207,
+          "theme": "she feels like the extra in everyone else's story, seated at every table but talked around instead of to",
           "emotion": "sad",
-          "hook": "Jesus... why does an empty room feel this loud? 😔",
+          "hook": "Jesus... I feel like the extra in everyone else's story. 🎬",
           "slot": "night (18-24 IST)",
           "duration": "<=55s"
         }
@@ -269,21 +269,21 @@
   "scoring": "mean of Instagram and YouTube view percentiles where data exists",
   "content": {
     "n_episodes": 47,
-    "both_platforms": 39,
-    "median_score": 0.488,
+    "both_platforms": 40,
+    "median_score": 0.478,
     "by_dimension": {
       "emotion": {
         "angry": {
           "n": 2,
-          "median_score": 0.6965
+          "median_score": 0.7070000000000001
         },
         "crying": {
           "n": 2,
-          "median_score": 0.738
+          "median_score": 0.752
         },
         "happy": {
           "n": 1,
-          "median_score": 0.821
+          "median_score": 0.825
         },
         "hopeful": {
           "n": 13,
@@ -291,11 +291,11 @@
         },
         "neutral": {
           "n": 3,
-          "median_score": 0.595
+          "median_score": 0.614
         },
         "sad": {
           "n": 19,
-          "median_score": 0.417
+          "median_score": 0.386
         },
         "worried": {
           "n": 7,
@@ -304,98 +304,98 @@
       },
       "character": {
         "boy": {
-          "n": 23,
-          "median_score": 0.512
+          "n": 22,
+          "median_score": 0.505
         },
         "girl": {
-          "n": 24,
-          "median_score": 0.4345
+          "n": 25,
+          "median_score": 0.407
         }
       },
       "hook_type": {
         "confession_statement": {
           "n": 34,
-          "median_score": 0.4435
+          "median_score": 0.4345
         },
         "question": {
           "n": 2,
-          "median_score": 0.4285
+          "median_score": 0.4455
         },
         "statement": {
           "n": 11,
-          "median_score": 0.512
+          "median_score": 0.529
         }
       },
       "duration": {
         "56-60s": {
-          "n": 22,
-          "median_score": 0.461
+          "n": 21,
+          "median_score": 0.458
         },
         "<=55s": {
-          "n": 25,
-          "median_score": 0.548
+          "n": 26,
+          "median_score": 0.527
         }
       },
       "bible_book": {
         "1 Thessalonians": {
           "n": 1,
-          "median_score": 0.369
+          "median_score": 0.386
         },
         "2 Corinthians": {
           "n": 1,
-          "median_score": 0.381
+          "median_score": 0.384
         },
         "Colossians": {
           "n": 1,
-          "median_score": 0.786
+          "median_score": 0.798
         },
         "Ecclesiastes": {
           "n": 2,
-          "median_score": 0.3275
+          "median_score": 0.33799999999999997
         },
         "Ephesians": {
           "n": 1,
-          "median_score": 0.381
+          "median_score": 0.389
         },
         "Hebrews": {
           "n": 2,
-          "median_score": 0.494
+          "median_score": 0.5075
         },
         "Isaiah": {
           "n": 8,
-          "median_score": 0.393
+          "median_score": 0.404
         },
         "James": {
           "n": 1,
-          "median_score": 0.821
+          "median_score": 0.825
         },
         "Jeremiah": {
           "n": 1,
-          "median_score": 0.464
+          "median_score": 0.478
         },
         "John": {
           "n": 1,
-          "median_score": 0.167
+          "median_score": 0.177
         },
         "Lamentations": {
           "n": 1,
-          "median_score": 0.893
+          "median_score": 0.906
         },
         "Luke": {
           "n": 2,
-          "median_score": 0.5595
+          "median_score": 0.5760000000000001
         },
         "Mark": {
           "n": 1,
-          "median_score": 0.583
+          "median_score": 0.599
         },
         "Matthew": {
-          "n": 4,
-          "median_score": 0.756
+          "n": 3,
+          "median_score": 0.614
         },
         "Micah": {
           "n": 1,
-          "median_score": 0.19
+          "median_score": 0.186
         },
         "Philippians": {
           "n": 1,
@@ -403,27 +403,31 @@
         },
         "Proverbs": {
           "n": 4,
-          "median_score": 0.5715
+          "median_score": 0.5825
         },
         "Psalm": {
           "n": 4,
-          "median_score": 0.524
+          "median_score": 0.5525
         },
         "Psalms": {
           "n": 5,
-          "median_score": 0.643
+          "median_score": 0.659
         },
         "Revelation": {
           "n": 1,
-          "median_score": 0.589
+          "median_score": 0.601
         },
         "Romans": {
           "n": 3,
-          "median_score": 0.143
+          "median_score": 0.14
         },
         "Titus": {
           "n": 1,
-          "median_score": 0.333
+          "median_score": 0.359
+        },
+        "Zephaniah": {
+          "n": 1,
+          "median_score": 0.222
         }
       }
     },
@@ -437,16 +441,8 @@
         "hook": "Jesus... I stopped texting first for a day. Nobody checked on me. 💔"
       },
       {
-        "episode_id": "JR-0061",
-        "score": 0.929,
-        "views": {
-          "youtube": 1620
-        },
-        "hook": "Jesus... I gave away my Sunday, my evenings, even my lunch break. Nothing was mine. 😔"
-      },
-      {
         "episode_id": "JR-0084",
-        "score": 0.917,
+        "score": 0.929,
         "views": {
           "instagram": 2288,
           "youtube": 1590
@@ -455,7 +451,7 @@
       },
       {
         "episode_id": "JR-0082",
-        "score": 0.917,
+        "score": 0.918,
         "views": {
           "instagram": 1870,
           "youtube": 1780
@@ -464,12 +460,21 @@
       },
       {
         "episode_id": "JR-0102",
-        "score": 0.893,
+        "score": 0.906,
         "views": {
           "instagram": 1954,
           "youtube": 1607
         },
         "hook": "Jesus... Two years. The same prayer. Nothing has moved. 🕯️"
+      },
+      {
+        "episode_id": "JR-0083",
+        "score": 0.882,
+        "views": {
+          "instagram": 2125,
+          "youtube": 1519
+        },
+        "hook": "Jesus... he posted a photo with her today. I liked it so he'd think I'm fine. 💔"
       }
     ]
   },
@@ -477,17 +482,17 @@
     "lean_towards": [],
     "avoid": [],
     "evidence_notes": [
-      "instagram slot medians: morning (06-12 IST) 1258 (n=22), night (18-24 IST) 1266 (n=21)",
-      "youtube slot medians: morning (06-12 IST) 814 (n=21), night (18-24 IST) 637 (n=22)",
-      "instagram: 1 of 44 Reels stalled (reach under 88 followers) and were left out of content learning: JR-0099",
+      "instagram slot medians: morning (06-12 IST) 1259 (n=22), night (18-24 IST) 1242 (n=22)",
+      "youtube slot medians: morning (06-12 IST) 814 (n=21), night (18-24 IST) 548 (n=22)",
+      "instagram: 1 of 45 Reels stalled (reach under 88 followers) and were left out of content learning: JR-0099",
       "rules need n>=8 episodes per bucket; smaller buckets are reported only"
     ],
     "top_hooks_to_learn_from": [
       "JR-0063 score 1.00 (youtube 3835 views): Jesus... I stopped texting first for a day. Nobody checked on me. 💔",
-      "JR-0061 score 0.93 (youtube 1620 views): Jesus... I gave away my Sunday, my evenings, even my lunch break. Nothing was mine. 😔",
-      "JR-0084 score 0.92 (instagram 2288, youtube 1590 views): Jesus... I fell asleep in the office washroom for ten minutes. I told my manager I was on a call. 😮‍💨",
+      "JR-0084 score 0.93 (instagram 2288, youtube 1590 views): Jesus... I fell asleep in the office washroom for ten minutes. I told my manager I was on a call. 😮‍💨",
       "JR-0082 score 0.92 (instagram 1870, youtube 1780 views): Jesus... I eat lunch on the office staircase every day. 🍱",
-      "JR-0102 score 0.89 (instagram 1954, youtube 1607 views): Jesus... Two years. The same prayer. Nothing has moved. 🕯️"
+      "JR-0102 score 0.91 (instagram 1954, youtube 1607 views): Jesus... Two years. The same prayer. Nothing has moved. 🕯️",
+      "JR-0083 score 0.88 (instagram 2125, youtube 1519 views): Jesus... he posted a photo with her today. I liked it so he'd think I'm fine. 💔"
     ]
   }
 }

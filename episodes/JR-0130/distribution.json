@@ -2,11 +2,11 @@
   "episode_id": "JR-0130",
   "platforms": {
     "instagram": {
-      "state": "SCHEDULED",
+      "state": "PUBLISHED_VERIFIED",
       "post_id": "6b027326cc364169c129f272",
       "due_at": "2026-11-28T14:00:00.000Z",
-      "sent_at": null,
-      "external_link": null,
+      "sent_at": "2026-11-28T14:06:29.643Z",
+      "external_link": "https://www.instagram.com/reel/DgSbWQOT5Vp/",
       "pending_mutation": null,
       "attempts": 1,
       "error": null,
@@ -24,18 +24,32 @@
           "to": "SCHEDULED",
           "run": "45500043301",
           "evidence": "schedule_draft read back: scheduled 2026-11-28T14:00:00.000Z"
+        },
+        {
+          "at": "2026-11-28T19:56:34.000Z",
+          "from": "SCHEDULED",
+          "to": "PUBLISHED",
+          "run": "46183747222",
+          "evidence": "read 6b027326cc364169c129f272: status sent at 2026-11-28T14:06:29.643Z"
+        },
+        {
+          "at": "2026-11-28T19:56:34.000Z",
+          "from": "PUBLISHED",
+          "to": "PUBLISHED_VERIFIED",
+          "run": "46183747222",
+          "evidence": "permalink http=200 metricsUpdatedAt=2026-11-28T17:38:54.482Z"
         }
       ]
     },
     "youtube": {
-      "state": "SCHEDULED",
+      "state": "FAILED",
       "post_id": "6b04d0f5c43c1f2f5c710be6",
       "due_at": "2026-11-28T14:00:00.000Z",
       "sent_at": null,
       "external_link": null,
       "pending_mutation": null,
       "attempts": 1,
-      "error": null,
+      "error": "Buffer status error",
       "history": [
         {
           "at": "2026-11-23T23:49:02.000Z",
@@ -43,6 +57,13 @@
           "to": "SCHEDULED",
           "run": "45292009288",
           "evidence": "create_scheduled read back: scheduled 2026-11-28T14:00:00.000Z"
+        },
+        {
+          "at": "2026-11-28T19:56:34.000Z",
+          "from": "SCHEDULED",
+          "to": "FAILED",
+          "run": "46183747222",
+          "evidence": "read 6b04d0f5c43c1f2f5c710be6: Buffer status error"
         }
       ]
     }
