@@ -163,7 +163,7 @@ engaged today. I smiled in every photo" — IG 2,251 views, 67 saves, 16 shares 
 ## Auto-computed learnings
 
 <!-- AUTO:START (rewritten by scripts/content_os/strategy.py) -->
-_Last computed 2026-11-29T03:54Z from Buffer analytics, last 28 days, posts at least 48h old._
+_Last computed 2026-11-29T07:17Z from Buffer analytics, last 28 days, posts at least 48h old._
 
 - **instagram**: n=45, median views 1249, best 4980, saves per 1k reach 9.4, stalled 1 (excluded)
 - **youtube**: n=42, median views 688, best 3835, saves per 1k reach None, stalled 0 (excluded)
