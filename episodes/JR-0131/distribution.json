@@ -2,11 +2,11 @@
   "episode_id": "JR-0131",
   "platforms": {
     "instagram": {
-      "state": "SCHEDULED",
+      "state": "PUBLISHED_VERIFIED",
       "post_id": "6b03c4b5a6de38de9ebc4eec",
       "due_at": "2026-11-29T02:30:00.000Z",
-      "sent_at": null,
-      "external_link": null,
+      "sent_at": "2026-11-29T02:31:47.033Z",
+      "external_link": "https://www.instagram.com/reel/DgTwujMh1pI/",
       "pending_mutation": null,
       "attempts": 1,
       "error": null,
@@ -24,15 +24,29 @@
           "to": "SCHEDULED",
           "run": "45554714296",
           "evidence": "schedule_draft read back: scheduled 2026-11-29T02:30:00.000Z"
+        },
+        {
+          "at": "2026-11-29T03:54:26.000Z",
+          "from": "SCHEDULED",
+          "to": "PUBLISHED",
+          "run": "46222345357",
+          "evidence": "read 6b03c4b5a6de38de9ebc4eec: status sent at 2026-11-29T02:31:47.033Z"
+        },
+        {
+          "at": "2026-11-29T03:54:26.000Z",
+          "from": "PUBLISHED",
+          "to": "PUBLISHED_VERIFIED",
+          "run": "46222345357",
+          "evidence": "permalink http=200 metricsUpdatedAt=2026-11-23T04:44:37.649Z"
         }
       ]
     },
     "youtube": {
-      "state": "SCHEDULED",
+      "state": "PUBLISHED_VERIFIED",
       "post_id": "6b05368e31056e7b6e7fc533",
       "due_at": "2026-11-29T02:30:00.000Z",
-      "sent_at": null,
-      "external_link": null,
+      "sent_at": "2026-11-29T02:30:30.170Z",
+      "external_link": "https://www.youtube.com/shorts/kjWhXZRLOpY",
       "pending_mutation": null,
       "attempts": 1,
       "error": null,
@@ -43,6 +57,20 @@
           "to": "SCHEDULED",
           "run": "45344833876",
           "evidence": "create_scheduled read back: scheduled 2026-11-29T02:30:00.000Z"
+        },
+        {
+          "at": "2026-11-29T03:54:26.000Z",
+          "from": "SCHEDULED",
+          "to": "PUBLISHED",
+          "run": "46222345357",
+          "evidence": "read 6b05368e31056e7b6e7fc533: status sent at 2026-11-29T02:30:30.170Z"
+        },
+        {
+          "at": "2026-11-29T03:54:26.000Z",
+          "from": "PUBLISHED",
+          "to": "PUBLISHED_VERIFIED",
+          "run": "46222345357",
+          "evidence": "permalink http=200"
         }
       ]
     }

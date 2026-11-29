@@ -1,9 +1,9 @@
 {
   "counts": {
     "UNUSED": 26,
-    "PUBLISHED": 99,
+    "PUBLISHED": 100,
     "FAILED": 6,
-    "SCHEDULED": 2
+    "SCHEDULED": 1
   },
   "next_ready": [],
   "ready_total": 0,
@@ -1823,15 +1823,18 @@
     },
     {
       "episode_id": "JR-0131",
-      "status": "SCHEDULED",
-      "why": "instagram=SCHEDULED, youtube=SCHEDULED",
+      "status": "PUBLISHED",
+      "why": "all platforms",
       "platforms": {
-        "instagram": "SCHEDULED",
-        "youtube": "SCHEDULED"
+        "instagram": "PUBLISHED_VERIFIED",
+        "youtube": "PUBLISHED_VERIFIED"
       },
       "asset_url": "https://github.com/selvin-paul-raj/jesus-replies-studio/releases/download/jr-ep-JR-0131/JR-0131.mp4",
       "duration_s": 48.62,
-      "published_on": []
+      "published_on": [
+        "instagram",
+        "youtube"
+      ]
     },
     {
       "episode_id": "JR-0132",
@@ -1846,5 +1849,5 @@
       "published_on": []
     }
   ],
-  "as_of": "2026-11-28T20:23:05.413381+00:00"
+  "as_of": "2026-11-29T03:54:26.470949+00:00"
 }

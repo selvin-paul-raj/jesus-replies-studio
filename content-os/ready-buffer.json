@@ -1,17 +1,31 @@
 {
-  "as_of": "2026-11-28T19:56:34.529002+00:00",
+  "as_of": "2026-11-29T03:54:26.470949+00:00",
   "target": 6,
   "ready_unscheduled": [],
   "scheduled_not_yet_published": [
-    "JR-0131",
     "JR-0132"
   ],
   "authored_in_pipeline": [],
-  "upcoming_slots_unauthored": [],
-  "ready_buffer": 2,
+  "upcoming_slots_unauthored": [
+    "JR-0133",
+    "JR-0134",
+    "JR-0135",
+    "JR-0136",
+    "JR-0137",
+    "JR-0138",
+    "JR-0139",
+    "JR-0140",
+    "JR-0141",
+    "JR-0142",
+    "JR-0143",
+    "JR-0144",
+    "JR-0145",
+    "JR-0146"
+  ],
+  "ready_buffer": 1,
   "scheduled_by_platform": {
-    "instagram": 2,
-    "youtube": 2
+    "instagram": 1,
+    "youtube": 1
   },
   "parked_drafts_by_platform": {
     "instagram": [
@@ -29,7 +43,21 @@
     "JR-0135",
     "JR-0136",
     "JR-0137",
-    "JR-0138"
+    "JR-0138",
+    "JR-0139",
+    "JR-0140",
+    "JR-0141",
+    "JR-0142",
+    "JR-0143",
+    "JR-0144",
+    "JR-0145",
+    "JR-0146",
+    "JR-0147",
+    "JR-0148",
+    "JR-0149",
+    "JR-0150",
+    "JR-0151",
+    "JR-0152"
   ],
   "lane_gaps": [
     {
