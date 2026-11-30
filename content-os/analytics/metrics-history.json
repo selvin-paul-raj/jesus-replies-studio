@@ -12431,6 +12431,16 @@
         },
         "observed_age_hours": 74.8,
         "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      },
+      "168h": {
+        "metrics": {
+          "reactions": 118,
+          "comments": 6,
+          "engagementRate": 12.47,
+          "views": 994
+        },
+        "observed_age_hours": 169.9,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
       }
     }
   },
@@ -12496,6 +12506,21 @@
           "reach": 1124
         },
         "observed_age_hours": 74.8,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      },
+      "168h": {
+        "metrics": {
+          "reactions": 118,
+          "comments": 0,
+          "engagementRate": 12.26,
+          "views": 1270,
+          "shares": 6,
+          "saves": 11,
+          "totalTimeWatched": 161.97,
+          "averageTimeWatched": 8.59,
+          "reach": 1126
+        },
+        "observed_age_hours": 169.9,
         "note": "first snapshot after the checkpoint; exact-time capture not possible"
       }
     }
@@ -13038,6 +13063,21 @@
         },
         "observed_age_hours": 26.3,
         "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      },
+      "72h": {
+        "metrics": {
+          "reactions": 35,
+          "comments": 0,
+          "engagementRate": 11.23,
+          "views": 422,
+          "shares": 1,
+          "saves": 7,
+          "totalTimeWatched": 37.34,
+          "averageTimeWatched": 5.74,
+          "reach": 383
+        },
+        "observed_age_hours": 73.9,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
       }
     }
   },
@@ -13141,7 +13181,18 @@
     "episode_id": "JR-0131",
     "platform": "youtube",
     "sent_at": "2026-11-29T02:30:30.170Z",
-    "checkpoints": {}
+    "checkpoints": {
+      "24h": {
+        "metrics": {
+          "reactions": 24,
+          "comments": 0,
+          "engagementRate": 8,
+          "views": 300
+        },
+        "observed_age_hours": 25.9,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      }
+    }
   },
   "instagram:6b0c0434d3271b9fa21112dd": {
     "episode_id": null,
@@ -13159,7 +13210,23 @@
     "episode_id": "JR-0131",
     "platform": "instagram",
     "sent_at": "2026-11-29T02:31:47.033Z",
-    "checkpoints": {}
+    "checkpoints": {
+      "24h": {
+        "metrics": {
+          "reactions": 51,
+          "comments": 0,
+          "engagementRate": 12.15,
+          "views": 530,
+          "shares": 2,
+          "saves": 3,
+          "totalTimeWatched": 56.36,
+          "averageTimeWatched": 7.15,
+          "reach": 461
+        },
+        "observed_age_hours": 25.9,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      }
+    }
   },
   "youtube:6b060dd7b1304ce46df203eb": {
     "episode_id": "JR-0132",

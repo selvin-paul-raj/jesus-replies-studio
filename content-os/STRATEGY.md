@@ -163,28 +163,28 @@ engaged today. I smiled in every photo" — IG 2,251 views, 67 saves, 16 shares 
 ## Auto-computed learnings
 
 <!-- AUTO:START (rewritten by scripts/content_os/strategy.py) -->
-_Last computed 2026-11-29T21:40Z from Buffer analytics, last 28 days, posts at least 48h old._
+_Last computed 2026-11-30T04:26Z from Buffer analytics, last 28 days, posts at least 48h old._
 
-- **instagram**: n=46, median views 1248, best 4981, saves per 1k reach 9.0, stalled 1 (excluded)
-- **youtube**: n=42, median views 637, best 1780, saves per 1k reach None, stalled 0 (excluded)
+- **instagram**: n=46, median views 1232, best 4982, saves per 1k reach 9.5, stalled 1 (excluded)
+- **youtube**: n=42, median views 590, best 1690, saves per 1k reach None, stalled 0 (excluded)
 - **episodes scored** (IG + YT percentile): 47, 41 with both platforms
 
 **Lean towards** (authoring reads this):
 - not enough evidence yet
 
 **Avoid / de-emphasise:**
-- nothing with enough evidence
+- emotion=sad (episode score 0.32 vs 0.48, n=18, IG+YT percentile)
 
 **Hooks that travelled furthest (learn the shape, never copy the story):**
-- JR-0084 score 0.94 (instagram 2288, youtube 1590 views): Jesus... I fell asleep in the office washroom for ten minutes. I told my manager I was on a call. 😮‍💨
-- JR-0082 score 0.93 (instagram 1870, youtube 1780 views): Jesus... I eat lunch on the office staircase every day. 🍱
-- JR-0102 score 0.92 (instagram 1954, youtube 1607 views): Jesus... Two years. The same prayer. Nothing has moved. 🕯️
-- JR-0083 score 0.91 (instagram 2125, youtube 1519 views): Jesus... he posted a photo with her today. I liked it so he'd think I'm fine. 💔
-- JR-0085 score 0.88 (instagram 2075, youtube 1467 views): Jesus... my best friend got the promotion I trained her for. I clapped first. 👏
+- JR-0084 score 0.95 (instagram 2288, youtube 1590 views): Jesus... I fell asleep in the office washroom for ten minutes. I told my manager I was on a call. 😮‍💨
+- JR-0102 score 0.93 (instagram 1954, youtube 1607 views): Jesus... Two years. The same prayer. Nothing has moved. 🕯️
+- JR-0083 score 0.92 (instagram 2125, youtube 1519 views): Jesus... he posted a photo with her today. I liked it so he'd think I'm fine. 💔
+- JR-0085 score 0.90 (instagram 2075, youtube 1467 views): Jesus... my best friend got the promotion I trained her for. I clapped first. 👏
+- JR-0095 score 0.87 (instagram 1434, youtube 1690 views): Jesus... good news came. I can't enjoy it. 🙂
 
 **Evidence notes:**
-- instagram slot medians: morning (06-12 IST) 1249 (n=23), night (18-24 IST) 1216 (n=23)
-- youtube slot medians: morning (06-12 IST) 812 (n=20), night (18-24 IST) 488 (n=22)
+- instagram slot medians: morning (06-12 IST) 1248 (n=23), night (18-24 IST) 1216 (n=23)
+- youtube slot medians: morning (06-12 IST) 766 (n=20), night (18-24 IST) 488 (n=22)
 - instagram: 1 of 47 Reels stalled (reach under 88 followers) and were left out of content learning: JR-0099
 - rules need n>=8 episodes per bucket; smaller buckets are reported only
 - excluded 2026-09-20..2026-10-01: account-wide reach collapse: every JR post on both platforms (JR-0013..JR-0019) got under 120 views regardless of content; treated as a distribution anomaly, not a content signal (inferred 2026-10-11)

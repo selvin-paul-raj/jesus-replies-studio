@@ -1,11 +1,10 @@
 {
-  "as_of": "2026-11-29T20:26:53.442049+00:00",
+  "as_of": "2026-11-30T04:26:45.719386+00:00",
   "target": 6,
   "ready_unscheduled": [],
   "scheduled_not_yet_published": [],
   "authored_in_pipeline": [],
   "upcoming_slots_unauthored": [
-    "JR-0133",
     "JR-0134",
     "JR-0135",
     "JR-0136",
@@ -36,7 +35,6 @@
     ]
   },
   "authoring_needed": [
-    "JR-0133",
     "JR-0134",
     "JR-0135",
     "JR-0136",
@@ -60,32 +58,32 @@
   "lane_gaps": [
     {
       "lane": "comment-replies",
-      "week_start": "2026-11-23",
+      "week_start": "2026-11-30",
       "file": "content-os/series/comment-replies.json"
     },
     {
       "lane": "comment-replies",
-      "week_start": "2026-11-30",
+      "week_start": "2026-12-07",
       "file": "content-os/series/comment-replies.json"
     },
     {
       "lane": "subtitles-hi",
-      "week_start": "2026-11-23",
+      "week_start": "2026-11-30",
       "file": "content-os/series/subtitles-hi.json"
     },
     {
       "lane": "subtitles-hi",
-      "week_start": "2026-11-30",
+      "week_start": "2026-12-07",
       "file": "content-os/series/subtitles-hi.json"
     },
     {
       "lane": "subtitles-ta",
-      "week_start": "2026-11-23",
+      "week_start": "2026-11-30",
       "file": "content-os/series/subtitles-ta.json"
     },
     {
       "lane": "subtitles-ta",
-      "week_start": "2026-11-30",
+      "week_start": "2026-12-07",
       "file": "content-os/series/subtitles-ta.json"
     }
   ],
