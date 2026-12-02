@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-01T12:02:41.998294+00:00",
+  "as_of": "2026-12-02T02:09:29.040475+00:00",
   "window_days": 28,
   "min_n": 8,
   "platforms": {
@@ -10,9 +10,9 @@
         "JR-0099"
       ],
       "stall_rate": 0.02,
-      "median_views": 1212.5,
-      "max_views": 4983,
-      "saves_per_1k_reach_median": 9.5,
+      "median_views": 1211.5,
+      "max_views": 4984,
+      "saves_per_1k_reach_median": 9.6,
       "avg_watch_time_available": true,
       "by_dimension": {
         "slot": {
@@ -22,14 +22,14 @@
           },
           "night (18-24 IST)": {
             "n": 23,
-            "median_views": 1210
+            "median_views": 1208
           }
         }
       },
       "top": [
         {
           "episode_id": "JR-0097",
-          "views": 4983,
+          "views": 4984,
           "saves": 70,
           "shares": 23,
           "theme": "part 2: at the next family lunch she finally answers the aunty who keeps asking when she will marry, gently and without shame",
@@ -40,7 +40,7 @@
         },
         {
           "episode_id": "JR-0106",
-          "views": 2453,
+          "views": 2455,
           "saves": 45,
           "shares": 29,
           "theme": "his visa was rejected a second time and he can't tell if he's still waiting on a door or banging on a wall",
@@ -48,17 +48,6 @@
           "hook": "Jesus... the visa got rejected again. ✈️",
           "slot": "morning (06-12 IST)",
           "duration": "56-60s"
-        },
-        {
-          "episode_id": "JR-0085",
-          "views": 2076,
-          "saves": 11,
-          "shares": 6,
-          "theme": "her best friend at work got the promotion she trained her for, and she clapped first while envy ate at her",
-          "emotion": "angry",
-          "hook": "Jesus... my best friend got the promotion I trained her for. I clapped first. 👏",
-          "slot": "night (18-24 IST)",
-          "duration": "<=55s"
         },
         {
           "episode_id": "JR-0102",
@@ -73,7 +62,7 @@
         },
         {
           "episode_id": "JR-0112",
-          "views": 1826,
+          "views": 1828,
           "saves": 21,
           "shares": 10,
           "theme": "she must choose between two job offers in two cities and every voice around her is louder than the peace she is praying for",
@@ -81,12 +70,23 @@
           "hook": "Jesus... two doors are open and I can't hear You. 🚪",
           "slot": "night (18-24 IST)",
           "duration": "56-60s"
+        },
+        {
+          "episode_id": "JR-0107",
+          "views": 1643,
+          "saves": 24,
+          "shares": 4,
+          "theme": "she found her two-year-old prayer journal and the still-blank pages nearly made her stop hoping",
+          "emotion": "hopeful",
+          "hook": "Jesus... I found my old prayer journal tonight. 📔",
+          "slot": "night (18-24 IST)",
+          "duration": "56-60s"
         }
       ],
       "bottom": [
         {
           "episode_id": "JR-0115",
-          "views": 120,
+          "views": 121,
           "theme": "the two-year plan she built her future on collapsed in one email and she is grieving the person she thought she'd become",
           "emotion": "sad",
           "hook": "Jesus... my two-year plan fell apart in one email.",
@@ -113,7 +113,7 @@
         },
         {
           "episode_id": "JR-0128",
-          "views": 271,
+          "views": 274,
           "theme": "she waits in her dark season to deserve the morning, sure light only visits people who already have their lives together",
           "emotion": "sad",
           "hook": "Jesus... I keep waiting to deserve the light. 🌅",
@@ -136,7 +136,7 @@
       "n_stalled": 0,
       "stalled": [],
       "stall_rate": 0.0,
-      "median_views": 542,
+      "median_views": 506,
       "max_views": 1690,
       "saves_per_1k_reach_median": null,
       "avg_watch_time_available": false,
@@ -148,7 +148,7 @@
           },
           "night (18-24 IST)": {
             "n": 21,
-            "median_views": 479
+            "median_views": 471
           }
         }
       },
@@ -187,17 +187,6 @@
           "duration": "<=55s"
         },
         {
-          "episode_id": "JR-0085",
-          "views": 1467,
-          "saves": null,
-          "shares": null,
-          "theme": "her best friend at work got the promotion she trained her for, and she clapped first while envy ate at her",
-          "emotion": "angry",
-          "hook": "Jesus... my best friend got the promotion I trained her for. I clapped first. 👏",
-          "slot": "night (18-24 IST)",
-          "duration": "<=55s"
-        },
-        {
           "episode_id": "JR-0086",
           "views": 1452,
           "saves": null,
@@ -205,6 +194,17 @@
           "theme": "his ex returned his hoodie by courier with no note, and he still checked the pockets for a message",
           "emotion": "hopeful",
           "hook": "Jesus... she sent my hoodie back by courier today. No note. I still checked the pockets. 📦",
+          "slot": "morning (06-12 IST)",
+          "duration": "<=55s"
+        },
+        {
+          "episode_id": "JR-0092",
+          "views": 1290,
+          "saves": null,
+          "shares": null,
+          "theme": "he replays every meeting at night hunting for the sentence he got wrong, and calls it preparing for tomorrow",
+          "emotion": "neutral",
+          "hook": "Jesus... I've replayed this morning's meeting in my head all night. 😵‍💫",
           "slot": "morning (06-12 IST)",
           "duration": "<=55s"
         }
@@ -270,70 +270,70 @@
   "content": {
     "n_episodes": 47,
     "both_platforms": 40,
-    "median_score": 0.494,
+    "median_score": 0.503,
     "by_dimension": {
       "emotion": {
         "angry": {
-          "n": 2,
-          "median_score": 0.7855
+          "n": 1,
+          "median_score": 0.642
         },
         "crying": {
           "n": 1,
-          "median_score": 0.71
+          "median_score": 0.733
         },
         "happy": {
           "n": 1,
-          "median_score": 0.889
+          "median_score": 0.9
         },
         "hopeful": {
-          "n": 15,
-          "median_score": 0.494
+          "n": 16,
+          "median_score": 0.5115000000000001
         },
         "neutral": {
           "n": 2,
-          "median_score": 0.6025
+          "median_score": 0.621
         },
         "sad": {
           "n": 19,
-          "median_score": 0.311
+          "median_score": 0.361
         },
         "worried": {
           "n": 7,
-          "median_score": 0.514
+          "median_score": 0.522
         }
       },
       "character": {
         "boy": {
           "n": 21,
-          "median_score": 0.514
+          "median_score": 0.524
         },
         "girl": {
           "n": 26,
-          "median_score": 0.4345
+          "median_score": 0.42200000000000004
         }
       },
       "hook_type": {
         "confession_statement": {
           "n": 34,
-          "median_score": 0.4605
+          "median_score": 0.4505
         },
         "question": {
           "n": 2,
-          "median_score": 0.491
+          "median_score": 0.508
         },
         "statement": {
           "n": 11,
-          "median_score": 0.583
+          "median_score": 0.596
         }
       },
       "duration": {
         "56-60s": {
           "n": 20,
-          "median_score": 0.5165
+          "median_score": 0.5225
         },
         "<=55s": {
           "n": 27,
-          "median_score": 0.475
+          "median_score": 0.444
         }
       },
       "bible_book": {
@@ -343,39 +343,43 @@
         },
         "1 Thessalonians": {
           "n": 1,
-          "median_score": 0.433
+          "median_score": 0.444
         },
         "2 Corinthians": {
           "n": 1,
-          "median_score": 0.511
+          "median_score": 0.522
+        },
+        "2 Peter": {
+          "n": 1,
+          "median_score": 0.331
         },
         "Colossians": {
           "n": 1,
-          "median_score": 0.85
+          "median_score": 0.863
         },
         "Ecclesiastes": {
           "n": 2,
-          "median_score": 0.359
+          "median_score": 0.37
         },
         "Ephesians": {
           "n": 1,
-          "median_score": 0.475
+          "median_score": 0.499
         },
         "Hebrews": {
           "n": 2,
-          "median_score": 0.591
+          "median_score": 0.609
         },
         "Isaiah": {
           "n": 6,
-          "median_score": 0.406
+          "median_score": 0.41800000000000004
         },
         "James": {
           "n": 2,
-          "median_score": 0.6335
+          "median_score": 0.65
         },
         "Jeremiah": {
           "n": 1,
-          "median_score": 0.519
+          "median_score": 0.531
         },
         "John": {
           "n": 1,
@@ -383,23 +387,23 @@
         },
         "Lamentations": {
           "n": 1,
-          "median_score": 0.954
+          "median_score": 0.965
         },
         "Luke": {
           "n": 2,
-          "median_score": 0.23249999999999998
+          "median_score": 0.239
         },
         "Malachi": {
           "n": 1,
-          "median_score": 0.311
+          "median_score": 0.361
         },
         "Mark": {
           "n": 1,
-          "median_score": 0.692
+          "median_score": 0.715
         },
         "Matthew": {
           "n": 2,
-          "median_score": 0.486
+          "median_score": 0.498
         },
         "Micah": {
           "n": 1,
@@ -407,42 +411,42 @@
         },
         "Philippians": {
           "n": 1,
-          "median_score": 0.537
+          "median_score": 0.549
         },
         "Proverbs": {
-          "n": 4,
-          "median_score": 0.656
+          "n": 3,
+          "median_score": 0.642
         },
         "Psalm": {
           "n": 4,
-          "median_score": 0.645
+          "median_score": 0.669
         },
         "Psalms": {
           "n": 4,
-          "median_score": 0.6679999999999999
+          "median_score": 0.6859999999999999
         },
         "Revelation": {
           "n": 2,
-          "median_score": 0.5965
+          "median_score": 0.623
         },
         "Romans": {
           "n": 3,
-          "median_score": 0.167
+          "median_score": 0.178
         },
         "Titus": {
           "n": 1,
-          "median_score": 0.421
+          "median_score": 0.444
         },
         "Zephaniah": {
           "n": 1,
-          "median_score": 0.274
+          "median_score": 0.285
         }
       }
     },
     "top": [
       {
         "episode_id": "JR-0102",
-        "score": 0.954,
+        "score": 0.965,
         "views": {
           "instagram": 1954,
           "youtube": 1607
@@ -450,17 +454,8 @@
         "hook": "Jesus... Two years. The same prayer. Nothing has moved. 🕯️"
       },
       {
-        "episode_id": "JR-0085",
-        "score": 0.94,
-        "views": {
-          "instagram": 2076,
-          "youtube": 1467
-        },
-        "hook": "Jesus... my best friend got the promotion I trained her for. I clapped first. 👏"
-      },
-      {
         "episode_id": "JR-0095",
-        "score": 0.889,
+        "score": 0.9,
         "views": {
           "instagram": 1434,
           "youtube": 1690
@@ -469,41 +464,48 @@
       },
       {
         "episode_id": "JR-0097",
-        "score": 0.85,
+        "score": 0.863,
         "views": {
-          "instagram": 4983,
+          "instagram": 4984,
           "youtube": 814
         },
         "hook": "Jesus... Aunty asked when I'm getting married. This time I answered her. 💍"
       },
       {
         "episode_id": "JR-0096",
-        "score": 0.762,
+        "score": 0.786,
         "views": {
           "instagram": 1476,
-          "youtube": 856
+          "youtube": 857
         },
         "hook": "Jesus... I said no to the match. Amma hasn't spoken to me in four days. 💔"
+      },
+      {
+        "episode_id": "JR-0109",
+        "score": 0.776,
+        "views": {
+          "instagram": 1394,
+          "youtube": 863
+        },
+        "hook": "Jesus... I scroll till 2 AM and wake up hating it. 📱"
       }
     ]
   },
   "authoring_guidance": {
     "lean_towards": [],
-    "avoid": [
-      "emotion=sad (episode score 0.31 vs 0.49, n=19, IG+YT percentile)"
-    ],
+    "avoid": [],
     "evidence_notes": [
-      "instagram slot medians: morning (06-12 IST) 1213 (n=23), night (18-24 IST) 1210 (n=23)",
-      "youtube slot medians: morning (06-12 IST) 651 (n=20), night (18-24 IST) 479 (n=21)",
+      "instagram slot medians: morning (06-12 IST) 1213 (n=23), night (18-24 IST) 1208 (n=23)",
+      "youtube slot medians: morning (06-12 IST) 651 (n=20), night (18-24 IST) 471 (n=21)",
       "instagram: 1 of 47 Reels stalled (reach under 88 followers) and were left out of content learning: JR-0099",
       "rules need n>=8 episodes per bucket; smaller buckets are reported only"
     ],
     "top_hooks_to_learn_from": [
-      "JR-0102 score 0.95 (instagram 1954, youtube 1607 views): Jesus... Two years. The same prayer. Nothing has moved. 🕯️",
-      "JR-0085 score 0.94 (instagram 2076, youtube 1467 views): Jesus... my best friend got the promotion I trained her for. I clapped first. 👏",
-      "JR-0095 score 0.89 (instagram 1434, youtube 1690 views): Jesus... good news came. I can't enjoy it. 🙂",
-      "JR-0097 score 0.85 (instagram 4983, youtube 814 views): Jesus... Aunty asked when I'm getting married. This time I answered her. 💍",
-      "JR-0096 score 0.76 (instagram 1476, youtube 856 views): Jesus... I said no to the match. Amma hasn't spoken to me in four days. 💔"
+      "JR-0102 score 0.96 (instagram 1954, youtube 1607 views): Jesus... Two years. The same prayer. Nothing has moved. 🕯️",
+      "JR-0095 score 0.90 (instagram 1434, youtube 1690 views): Jesus... good news came. I can't enjoy it. 🙂",
+      "JR-0097 score 0.86 (instagram 4984, youtube 814 views): Jesus... Aunty asked when I'm getting married. This time I answered her. 💍",
+      "JR-0096 score 0.79 (instagram 1476, youtube 857 views): Jesus... I said no to the match. Amma hasn't spoken to me in four days. 💔",
+      "JR-0109 score 0.78 (instagram 1394, youtube 863 views): Jesus... I scroll till 2 AM and wake up hating it. 📱"
     ]
   }
 }
