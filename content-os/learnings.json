@@ -1,24 +1,24 @@
 {
-  "as_of": "2026-12-02T18:25:46.223121+00:00",
+  "as_of": "2026-12-03T07:03:07.165399+00:00",
   "window_days": 28,
   "min_n": 8,
   "platforms": {
     "instagram": {
-      "n": 44,
+      "n": 43,
       "n_stalled": 1,
       "stalled": [
         "JR-0099"
       ],
       "stall_rate": 0.02,
-      "median_views": 1213.5,
+      "median_views": 1216,
       "max_views": 4984,
-      "saves_per_1k_reach_median": 9.6,
+      "saves_per_1k_reach_median": 9.7,
       "avg_watch_time_available": true,
       "by_dimension": {
         "slot": {
           "morning (06-12 IST)": {
-            "n": 22,
-            "median_views": 1231.0
+            "n": 21,
+            "median_views": 1248
           },
           "night (18-24 IST)": {
             "n": 22,
@@ -51,7 +51,7 @@
         },
         {
           "episode_id": "JR-0102",
-          "views": 1954,
+          "views": 1955,
           "saves": 26,
           "shares": 14,
           "theme": "he has prayed the same prayer for two years with no change and wonders if God is tired of hearing it",
@@ -113,7 +113,7 @@
         },
         {
           "episode_id": "JR-0128",
-          "views": 274,
+          "views": 276,
           "theme": "she waits in her dark season to deserve the morning, sure light only visits people who already have their lives together",
           "emotion": "sad",
           "hook": "Jesus... I keep waiting to deserve the light. 🌅",
@@ -122,7 +122,7 @@
         },
         {
           "episode_id": "JR-0110",
-          "views": 317,
+          "views": 318,
           "theme": "she loves her family but they cannot read what she is carrying, so she gives Amma half the story and feels loneliest at home",
           "emotion": "sad",
           "hook": "Jesus... my family loves me, but they don't understand me. 💔",
@@ -132,19 +132,19 @@
       ]
     },
     "youtube": {
-      "n": 39,
+      "n": 38,
       "n_stalled": 0,
       "stalled": [],
       "stall_rate": 0.0,
-      "median_views": 506,
+      "median_views": 504.5,
       "max_views": 1690,
       "saves_per_1k_reach_median": null,
       "avg_watch_time_available": false,
       "by_dimension": {
         "slot": {
           "morning (06-12 IST)": {
-            "n": 19,
-            "median_views": 580
+            "n": 18,
+            "median_views": 564.5
           },
           "night (18-24 IST)": {
             "n": 20,
@@ -268,34 +268,34 @@
   "stall_rule": "Instagram reach < followers (88) = stalled, excluded from content learning",
   "scoring": "mean of Instagram and YouTube view percentiles where data exists",
   "content": {
-    "n_episodes": 45,
-    "both_platforms": 38,
-    "median_score": 0.488,
+    "n_episodes": 44,
+    "both_platforms": 37,
+    "median_score": 0.482,
     "by_dimension": {
       "emotion": {
         "angry": {
           "n": 1,
-          "median_score": 0.625
+          "median_score": 0.616
         },
         "crying": {
           "n": 1,
-          "median_score": 0.733
+          "median_score": 0.739
         },
         "happy": {
           "n": 1,
-          "median_score": 0.895
+          "median_score": 0.893
         },
         "hopeful": {
           "n": 15,
-          "median_score": 0.487
+          "median_score": 0.488
         },
         "neutral": {
           "n": 2,
-          "median_score": 0.622
+          "median_score": 0.6185
         },
         "sad": {
-          "n": 18,
-          "median_score": 0.39249999999999996
+          "n": 17,
+          "median_score": 0.352
         },
         "worried": {
           "n": 7,
@@ -304,18 +304,18 @@
       },
       "character": {
         "boy": {
-          "n": 20,
-          "median_score": 0.517
+          "n": 19,
+          "median_score": 0.515
         },
         "girl": {
           "n": 25,
-          "median_score": 0.442
+          "median_score": 0.441
         }
       },
       "hook_type": {
         "confession_statement": {
-          "n": 33,
-          "median_score": 0.455
+          "n": 32,
+          "median_score": 0.4475
         },
         "question": {
           "n": 2,
@@ -323,67 +323,67 @@
         },
         "statement": {
           "n": 10,
-          "median_score": 0.5780000000000001
+          "median_score": 0.5805
         }
       },
       "duration": {
         "56-60s": {
-          "n": 20,
-          "median_score": 0.5235000000000001
+          "n": 19,
+          "median_score": 0.515
         },
         "<=55s": {
           "n": 25,
-          "median_score": 0.43
+          "median_score": 0.429
         }
       },
       "bible_book": {
         "1 Peter": {
           "n": 1,
-          "median_score": 0.163
+          "median_score": 0.167
         },
         "1 Thessalonians": {
           "n": 1,
-          "median_score": 0.442
+          "median_score": 0.441
         },
         "2 Corinthians": {
           "n": 1,
-          "median_score": 0.488
+          "median_score": 0.476
         },
         "2 Peter": {
           "n": 1,
-          "median_score": 0.311
+          "median_score": 0.307
         },
         "Colossians": {
           "n": 1,
-          "median_score": 0.868
+          "median_score": 0.878
         },
         "Ecclesiastes": {
           "n": 2,
-          "median_score": 0.36450000000000005
+          "median_score": 0.361
         },
         "Ephesians": {
           "n": 1,
-          "median_score": 0.487
+          "median_score": 0.488
         },
         "Hebrews": {
-          "n": 2,
-          "median_score": 0.609
+          "n": 1,
+          "median_score": 0.71
         },
         "Isaiah": {
           "n": 6,
-          "median_score": 0.42100000000000004
+          "median_score": 0.41900000000000004
         },
         "James": {
           "n": 2,
-          "median_score": 0.6335
+          "median_score": 0.625
         },
         "Jeremiah": {
           "n": 1,
-          "median_score": 0.532
+          "median_score": 0.533
         },
         "Lamentations": {
           "n": 1,
-          "median_score": 0.964
+          "median_score": 0.963
         },
         "Luke": {
           "n": 2,
@@ -391,11 +391,11 @@
         },
         "Malachi": {
           "n": 1,
-          "median_score": 0.355
+          "median_score": 0.352
         },
         "Mark": {
           "n": 1,
-          "median_score": 0.714
+          "median_score": 0.72
         },
         "Matthew": {
           "n": 2,
@@ -403,55 +403,55 @@
         },
         "Micah": {
           "n": 1,
-          "median_score": 0.233
+          "median_score": 0.214
         },
         "Philippians": {
           "n": 1,
-          "median_score": 0.539
+          "median_score": 0.541
         },
         "Proverbs": {
           "n": 3,
-          "median_score": 0.625
+          "median_score": 0.616
         },
         "Psalm": {
           "n": 4,
-          "median_score": 0.665
+          "median_score": 0.6705
         },
         "Psalms": {
           "n": 3,
-          "median_score": 0.778
+          "median_score": 0.786
         },
         "Revelation": {
           "n": 2,
-          "median_score": 0.6205
+          "median_score": 0.627
         },
         "Romans": {
           "n": 3,
-          "median_score": 0.163
+          "median_score": 0.159
         },
         "Titus": {
           "n": 1,
-          "median_score": 0.43
+          "median_score": 0.429
         },
         "Zephaniah": {
           "n": 1,
-          "median_score": 0.275
+          "median_score": 0.27
         }
       }
     },
     "top": [
       {
         "episode_id": "JR-0102",
-        "score": 0.964,
+        "score": 0.963,
         "views": {
-          "instagram": 1954,
+          "instagram": 1955,
           "youtube": 1607
         },
         "hook": "Jesus... Two years. The same prayer. Nothing has moved. 🕯️"
       },
       {
         "episode_id": "JR-0095",
-        "score": 0.895,
+        "score": 0.893,
         "views": {
           "instagram": 1434,
           "youtube": 1690
@@ -460,7 +460,7 @@
       },
       {
         "episode_id": "JR-0097",
-        "score": 0.868,
+        "score": 0.878,
         "views": {
           "instagram": 4984,
           "youtube": 814
@@ -469,7 +469,7 @@
       },
       {
         "episode_id": "JR-0096",
-        "score": 0.789,
+        "score": 0.797,
         "views": {
           "instagram": 1476,
           "youtube": 857
@@ -478,7 +478,7 @@
       },
       {
         "episode_id": "JR-0109",
-        "score": 0.778,
+        "score": 0.786,
         "views": {
           "instagram": 1394,
           "youtube": 863
@@ -491,17 +491,17 @@
     "lean_towards": [],
     "avoid": [],
     "evidence_notes": [
-      "instagram slot medians: morning (06-12 IST) 1231 (n=22), night (18-24 IST) 1209 (n=22)",
-      "youtube slot medians: morning (06-12 IST) 580 (n=19), night (18-24 IST) 475 (n=20)",
-      "instagram: 1 of 45 Reels stalled (reach under 88 followers) and were left out of content learning: JR-0099",
+      "instagram slot medians: morning (06-12 IST) 1248 (n=21), night (18-24 IST) 1209 (n=22)",
+      "youtube slot medians: morning (06-12 IST) 564 (n=18), night (18-24 IST) 475 (n=20)",
+      "instagram: 1 of 44 Reels stalled (reach under 88 followers) and were left out of content learning: JR-0099",
       "rules need n>=8 episodes per bucket; smaller buckets are reported only"
     ],
     "top_hooks_to_learn_from": [
-      "JR-0102 score 0.96 (instagram 1954, youtube 1607 views): Jesus... Two years. The same prayer. Nothing has moved. 🕯️",
-      "JR-0095 score 0.90 (instagram 1434, youtube 1690 views): Jesus... good news came. I can't enjoy it. 🙂",
-      "JR-0097 score 0.87 (instagram 4984, youtube 814 views): Jesus... Aunty asked when I'm getting married. This time I answered her. 💍",
-      "JR-0096 score 0.79 (instagram 1476, youtube 857 views): Jesus... I said no to the match. Amma hasn't spoken to me in four days. 💔",
-      "JR-0109 score 0.78 (instagram 1394, youtube 863 views): Jesus... I scroll till 2 AM and wake up hating it. 📱"
+      "JR-0102 score 0.96 (instagram 1955, youtube 1607 views): Jesus... Two years. The same prayer. Nothing has moved. 🕯️",
+      "JR-0095 score 0.89 (instagram 1434, youtube 1690 views): Jesus... good news came. I can't enjoy it. 🙂",
+      "JR-0097 score 0.88 (instagram 4984, youtube 814 views): Jesus... Aunty asked when I'm getting married. This time I answered her. 💍",
+      "JR-0096 score 0.80 (instagram 1476, youtube 857 views): Jesus... I said no to the match. Amma hasn't spoken to me in four days. 💔",
+      "JR-0109 score 0.79 (instagram 1394, youtube 863 views): Jesus... I scroll till 2 AM and wake up hating it. 📱"
     ]
   }
 }

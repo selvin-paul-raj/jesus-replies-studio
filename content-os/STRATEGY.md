@@ -163,11 +163,11 @@ engaged today. I smiled in every photo" — IG 2,251 views, 67 saves, 16 shares 
 ## Auto-computed learnings
 
 <!-- AUTO:START (rewritten by scripts/content_os/strategy.py) -->
-_Last computed 2026-12-02T18:25Z from Buffer analytics, last 28 days, posts at least 48h old._
+_Last computed 2026-12-03T07:03Z from Buffer analytics, last 28 days, posts at least 48h old._
 
-- **instagram**: n=44, median views 1214, best 4984, saves per 1k reach 9.6, stalled 1 (excluded)
-- **youtube**: n=39, median views 506, best 1690, saves per 1k reach None, stalled 0 (excluded)
-- **episodes scored** (IG + YT percentile): 45, 38 with both platforms
+- **instagram**: n=43, median views 1216, best 4984, saves per 1k reach 9.7, stalled 1 (excluded)
+- **youtube**: n=38, median views 504, best 1690, saves per 1k reach None, stalled 0 (excluded)
+- **episodes scored** (IG + YT percentile): 44, 37 with both platforms
 
 **Lean towards** (authoring reads this):
 - not enough evidence yet
@@ -176,16 +176,16 @@ _Last computed 2026-12-02T18:25Z from Buffer analytics, last 28 days, posts at l
 - nothing with enough evidence
 
 **Hooks that travelled furthest (learn the shape, never copy the story):**
-- JR-0102 score 0.96 (instagram 1954, youtube 1607 views): Jesus... Two years. The same prayer. Nothing has moved. 🕯️
-- JR-0095 score 0.90 (instagram 1434, youtube 1690 views): Jesus... good news came. I can't enjoy it. 🙂
-- JR-0097 score 0.87 (instagram 4984, youtube 814 views): Jesus... Aunty asked when I'm getting married. This time I answered her. 💍
-- JR-0096 score 0.79 (instagram 1476, youtube 857 views): Jesus... I said no to the match. Amma hasn't spoken to me in four days. 💔
-- JR-0109 score 0.78 (instagram 1394, youtube 863 views): Jesus... I scroll till 2 AM and wake up hating it. 📱
+- JR-0102 score 0.96 (instagram 1955, youtube 1607 views): Jesus... Two years. The same prayer. Nothing has moved. 🕯️
+- JR-0095 score 0.89 (instagram 1434, youtube 1690 views): Jesus... good news came. I can't enjoy it. 🙂
+- JR-0097 score 0.88 (instagram 4984, youtube 814 views): Jesus... Aunty asked when I'm getting married. This time I answered her. 💍
+- JR-0096 score 0.80 (instagram 1476, youtube 857 views): Jesus... I said no to the match. Amma hasn't spoken to me in four days. 💔
+- JR-0109 score 0.79 (instagram 1394, youtube 863 views): Jesus... I scroll till 2 AM and wake up hating it. 📱
 
 **Evidence notes:**
-- instagram slot medians: morning (06-12 IST) 1231 (n=22), night (18-24 IST) 1209 (n=22)
-- youtube slot medians: morning (06-12 IST) 580 (n=19), night (18-24 IST) 475 (n=20)
-- instagram: 1 of 45 Reels stalled (reach under 88 followers) and were left out of content learning: JR-0099
+- instagram slot medians: morning (06-12 IST) 1248 (n=21), night (18-24 IST) 1209 (n=22)
+- youtube slot medians: morning (06-12 IST) 564 (n=18), night (18-24 IST) 475 (n=20)
+- instagram: 1 of 44 Reels stalled (reach under 88 followers) and were left out of content learning: JR-0099
 - rules need n>=8 episodes per bucket; smaller buckets are reported only
 - excluded 2026-09-20..2026-10-01: account-wide reach collapse: every JR post on both platforms (JR-0013..JR-0019) got under 120 views regardless of content; treated as a distribution anomaly, not a content signal (inferred 2026-10-11)
 <!-- AUTO:END -->
