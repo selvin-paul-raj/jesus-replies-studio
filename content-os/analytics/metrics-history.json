@@ -13228,6 +13228,17 @@
         },
         "observed_age_hours": 86.5,
         "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      },
+      "168h": {
+        "metrics": {
+          "views": 69,
+          "reach": 56,
+          "comments": 0,
+          "engagementRate": 3.7,
+          "reactions": 2
+        },
+        "observed_age_hours": 168.3,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
       }
     }
   },
