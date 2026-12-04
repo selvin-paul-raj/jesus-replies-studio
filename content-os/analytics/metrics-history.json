@@ -13276,6 +13276,21 @@
         },
         "observed_age_hours": 83.7,
         "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      },
+      "168h": {
+        "metrics": {
+          "reactions": 24,
+          "comments": 0,
+          "engagementRate": 11.3,
+          "views": 278,
+          "shares": 0,
+          "saves": 2,
+          "totalTimeWatched": 20.53,
+          "averageTimeWatched": 5.07,
+          "reach": 239
+        },
+        "observed_age_hours": 174.6,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
       }
     }
   },
@@ -13354,6 +13369,16 @@
           "views": 290
         },
         "observed_age_hours": 83.8,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      },
+      "168h": {
+        "metrics": {
+          "reactions": 35,
+          "comments": 2,
+          "engagementRate": 12.59,
+          "views": 294
+        },
+        "observed_age_hours": 174.7,
         "note": "first snapshot after the checkpoint; exact-time capture not possible"
       }
     }
@@ -13688,6 +13713,17 @@
           "reactions": 1
         },
         "observed_age_hours": 35.2,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      },
+      "72h": {
+        "metrics": {
+          "views": 59,
+          "reach": 46,
+          "comments": 0,
+          "engagementRate": 2.5,
+          "reactions": 1
+        },
+        "observed_age_hours": 72.9,
         "note": "first snapshot after the checkpoint; exact-time capture not possible"
       }
     }
