@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-04T20:44:10.516651+00:00",
+  "as_of": "2026-12-05T04:38:58.563090+00:00",
   "slots": [
     "08:00",
     "19:30"
@@ -12,40 +12,40 @@
   "platforms": {
     "instagram": {
       "n_7d": {
-        "08:00": 27,
+        "08:00": 28,
         "19:30": 26
       },
       "medians_7d": {
         "reach": {
-          "08:00": 1129,
+          "08:00": 1127.5,
           "19:30": 1117.5
         },
         "views": {
-          "08:00": 1255,
+          "08:00": 1249.0,
           "19:30": 1241.0
         },
         "watch_time_avg": {
-          "08:00": 8.95,
+          "08:00": 8.77,
           "19:30": 7.575
         },
         "shares": {
-          "08:00": 3,
+          "08:00": 3.0,
           "19:30": 3.0
         },
         "saves": {
-          "08:00": 9,
+          "08:00": 9.5,
           "19:30": 9.0
         },
         "comments": {
-          "08:00": 0,
+          "08:00": 0.0,
           "19:30": 0.0
         },
         "likes": {
-          "08:00": 74,
+          "08:00": 74.5,
           "19:30": 86.5
         },
         "engagement_rate": {
-          "08:00": 7.35,
+          "08:00": 7.56,
           "19:30": 8.575
         }
       },
@@ -53,41 +53,41 @@
         "reach": "08:00",
         "views": "08:00",
         "watch_time_avg": "08:00",
+        "saves": "08:00",
         "likes": "19:30",
         "engagement_rate": "19:30"
       },
-      "verdict": "current evidence suggests 08:00 ahead on reach, 08:00 ahead on views, 08:00 ahead on watch_time_avg, 19:30 ahead on likes, 19:30 ahead on engagement_rate"
+      "verdict": "current evidence suggests 08:00 ahead on reach, 08:00 ahead on views, 08:00 ahead on watch_time_avg, 08:00 ahead on saves, 19:30 ahead on likes, 19:30 ahead on engagement_rate"
     },
     "youtube": {
       "n_7d": {
-        "08:00": 42,
+        "08:00": 43,
         "19:30": 25
       },
       "medians_7d": {
         "views": {
-          "08:00": 1067.5,
+          "08:00": 1066,
           "19:30": 496
         },
         "comments": {
-          "08:00": 1.5,
+          "08:00": 2,
           "19:30": 2
         },
         "likes": {
-          "08:00": 169.5,
+          "08:00": 168,
           "19:30": 96
         },
         "engagement_rate": {
-          "08:00": 16.03,
+          "08:00": 15.88,
           "19:30": 14.52
         }
       },
       "ahead_on": {
         "views": "08:00",
-        "comments": "19:30",
         "likes": "08:00",
         "engagement_rate": "08:00"
       },
-      "verdict": "current evidence suggests 08:00 ahead on views, 19:30 ahead on comments, 08:00 ahead on likes, 08:00 ahead on engagement_rate"
+      "verdict": "current evidence suggests 08:00 ahead on views, 08:00 ahead on likes, 08:00 ahead on engagement_rate"
     }
   },
   "review_notes": [
