@@ -1,0 +1,39 @@
+{
+  "as_of": "2026-12-06T21:47:02.904866+00:00",
+  "iso_week": 50,
+  "platforms": {
+    "instagram": {
+      "n": 36,
+      "median_views": 1214.5,
+      "max_views": 4986,
+      "saves_per_1k_reach_median": 10.2
+    },
+    "youtube": {
+      "n": 31,
+      "median_views": 471,
+      "max_views": 1607,
+      "saves_per_1k_reach_median": null
+    }
+  },
+  "actions": [
+    {
+      "type": "experiment_reading",
+      "experiment": "EXP-002",
+      "detail": "instagram: morning (06-12 IST) median 1236 vs night (18-24 IST) 1208 (n=18/18)"
+    },
+    {
+      "type": "experiment_reading",
+      "experiment": "EXP-002",
+      "detail": "youtube: morning (06-12 IST) median 511 vs night (18-24 IST) 457 (n=15/16)"
+    },
+    {
+      "type": "authoring_emphasis",
+      "detail": {
+        "lean_towards": [],
+        "avoid": []
+      },
+      "applied": "STRATEGY.md auto block + every new brief"
+    }
+  ],
+  "slot_policy": "slot times change only when both platforms agree with n>=7 per arm (EXP-002 rule); otherwise recorded as a reading"
+}
