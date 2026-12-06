@@ -13627,6 +13627,17 @@
         },
         "observed_age_hours": 79.5,
         "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      },
+      "168h": {
+        "metrics": {
+          "views": 53,
+          "reach": 43,
+          "comments": 0,
+          "engagementRate": 7.89,
+          "reactions": 3
+        },
+        "observed_age_hours": 177.5,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
       }
     }
   },
@@ -13663,6 +13674,21 @@
           "reach": 552
         },
         "observed_age_hours": 76.3,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      },
+      "168h": {
+        "metrics": {
+          "reactions": 42,
+          "comments": 0,
+          "engagementRate": 8.83,
+          "views": 625,
+          "shares": 1,
+          "saves": 6,
+          "totalTimeWatched": 67.27,
+          "averageTimeWatched": 7.41,
+          "reach": 555
+        },
+        "observed_age_hours": 174.3,
         "note": "first snapshot after the checkpoint; exact-time capture not possible"
       }
     }
@@ -13742,6 +13768,16 @@
           "views": 400
         },
         "observed_age_hours": 76.4,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      },
+      "168h": {
+        "metrics": {
+          "reactions": 71,
+          "comments": 0,
+          "engagementRate": 16.03,
+          "views": 443
+        },
+        "observed_age_hours": 174.4,
         "note": "first snapshot after the checkpoint; exact-time capture not possible"
       }
     }
@@ -13837,6 +13873,24 @@
     "episode_id": null,
     "platform": "instagram",
     "sent_at": "2026-12-05T11:07:39.373Z",
+    "checkpoints": {
+      "24h": {
+        "metrics": {
+          "views": 65,
+          "reach": 47,
+          "comments": 0,
+          "engagementRate": 6.67,
+          "reactions": 3
+        },
+        "observed_age_hours": 33.3,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      }
+    }
+  },
+  "instagram:6b153ce9917a597febb13452": {
+    "episode_id": null,
+    "platform": "instagram",
+    "sent_at": "2026-12-06T10:48:23.267Z",
     "checkpoints": {}
   }
 }

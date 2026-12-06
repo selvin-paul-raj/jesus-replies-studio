@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-06T07:23:54.587282+00:00",
+  "as_of": "2026-12-06T20:24:47.339424+00:00",
   "slots": [
     "08:00",
     "19:30"
@@ -13,74 +13,73 @@
     "instagram": {
       "n_7d": {
         "08:00": 28,
-        "19:30": 27
+        "19:30": 28
       },
       "medians_7d": {
         "reach": {
           "08:00": 1116.5,
-          "19:30": 1101
+          "19:30": 1094.0
         },
         "views": {
           "08:00": 1240.5,
-          "19:30": 1215
+          "19:30": 1212.5
         },
         "watch_time_avg": {
           "08:00": 8.559999999999999,
-          "19:30": 7.29
+          "19:30": 7.35
         },
         "shares": {
           "08:00": 2.5,
-          "19:30": 3
+          "19:30": 2.5
         },
         "saves": {
           "08:00": 8.5,
-          "19:30": 9
+          "19:30": 9.0
         },
         "comments": {
           "08:00": 0.0,
-          "19:30": 0
+          "19:30": 0.0
         },
         "likes": {
           "08:00": 73.5,
-          "19:30": 86
+          "19:30": 84.5
         },
         "engagement_rate": {
           "08:00": 7.885,
-          "19:30": 8.65
+          "19:30": 8.74
         }
       },
       "ahead_on": {
         "reach": "08:00",
         "views": "08:00",
         "watch_time_avg": "08:00",
-        "shares": "19:30",
         "saves": "19:30",
         "likes": "19:30",
         "engagement_rate": "19:30"
       },
-      "verdict": "current evidence suggests 08:00 ahead on reach, 08:00 ahead on views, 08:00 ahead on watch_time_avg, 19:30 ahead on shares, 19:30 ahead on saves, 19:30 ahead on likes, 19:30 ahead on engagement_rate"
+      "verdict": "current evidence suggests 08:00 ahead on reach, 08:00 ahead on views, 08:00 ahead on watch_time_avg, 19:30 ahead on saves, 19:30 ahead on likes, 19:30 ahead on engagement_rate"
     },
     "youtube": {
       "n_7d": {
         "08:00": 44,
-        "19:30": 25
+        "19:30": 26
       },
       "medians_7d": {
         "views": {
           "08:00": 1061.5,
-          "19:30": 496
+          "19:30": 487.5
         },
         "comments": {
           "08:00": 1.5,
-          "19:30": 2
+          "19:30": 2.0
         },
         "likes": {
           "08:00": 167.5,
-          "19:30": 96
+          "19:30": 93.5
         },
         "engagement_rate": {
           "08:00": 15.735,
-          "19:30": 14.52
+          "19:30": 14.879999999999999
         }
       },
       "ahead_on": {
