@@ -163,11 +163,11 @@ engaged today. I smiled in every photo" — IG 2,251 views, 67 saves, 16 shares 
 ## Auto-computed learnings
 
 <!-- AUTO:START (rewritten by scripts/content_os/strategy.py) -->
-_Last computed 2026-12-08T08:28Z from Buffer analytics, last 28 days, posts at least 48h old._
+_Last computed 2026-12-08T18:11Z from Buffer analytics, last 28 days, posts at least 48h old._
 
-- **instagram**: n=33, median views 1212, best 2456, saves per 1k reach 10.2, stalled 1 (excluded)
-- **youtube**: n=28, median views 458, best 1607, saves per 1k reach None, stalled 0 (excluded)
-- **episodes scored** (IG + YT percentile): 34, 27 with both platforms
+- **instagram**: n=32, median views 1211, best 2456, saves per 1k reach 10.2, stalled 1 (excluded)
+- **youtube**: n=27, median views 445, best 1154, saves per 1k reach None, stalled 0 (excluded)
+- **episodes scored** (IG + YT percentile): 33, 26 with both platforms
 
 **Lean towards** (authoring reads this):
 - not enough evidence yet
@@ -176,16 +176,16 @@ _Last computed 2026-12-08T08:28Z from Buffer analytics, last 28 days, posts at l
 - nothing with enough evidence
 
 **Hooks that travelled furthest (learn the shape, never copy the story):**
-- JR-0102 score 0.98 (instagram 1955, youtube 1607 views): Jesus... Two years. The same prayer. Nothing has moved. 🕯️
-- JR-0109 score 0.83 (instagram 1394, youtube 863 views): Jesus... I scroll till 2 AM and wake up hating it. 📱
-- JR-0119 score 0.80 (instagram 1377, youtube 794 views): Jesus... I skipped my prayer tonight. First time in months. 🕯️
-- JR-0127 score 0.79 (instagram 1276, youtube 994 views): Jesus... I don't open the door anymore. 🔒
-- JR-0103 score 0.77 (instagram 1486, youtube 580 views): Jesus... I read the chapter. By noon it's gone. 📖
+- JR-0109 score 0.86 (instagram 1394, youtube 863 views): Jesus... I scroll till 2 AM and wake up hating it. 📱
+- JR-0119 score 0.83 (instagram 1377, youtube 794 views): Jesus... I skipped my prayer tonight. First time in months. 🕯️
+- JR-0127 score 0.82 (instagram 1276, youtube 994 views): Jesus... I don't open the door anymore. 🔒
+- JR-0103 score 0.80 (instagram 1486, youtube 580 views): Jesus... I read the chapter. By noon it's gone. 📖
+- JR-0117 score 0.79 (instagram 1358, youtube 722 views): Jesus... I'm scared to rest because everything might fall apart.
 
 **Evidence notes:**
-- instagram slot medians: morning (06-12 IST) 1218 (n=16), night (18-24 IST) 1210 (n=17)
-- youtube slot medians: morning (06-12 IST) 414 (n=13), night (18-24 IST) 472 (n=15)
-- instagram: 1 of 34 Reels stalled (reach under 88 followers) and were left out of content learning: JR-0099
+- instagram slot medians: morning (06-12 IST) 1218 (n=16), night (18-24 IST) 1144 (n=16)
+- youtube slot medians: morning (06-12 IST) 414 (n=13), night (18-24 IST) 458 (n=14)
+- instagram: 1 of 33 Reels stalled (reach under 88 followers) and were left out of content learning: JR-0099
 - rules need n>=8 episodes per bucket; smaller buckets are reported only
 - excluded 2026-09-20..2026-10-01: account-wide reach collapse: every JR post on both platforms (JR-0013..JR-0019) got under 120 views regardless of content; treated as a distribution anomaly, not a content signal (inferred 2026-10-11)
 <!-- AUTO:END -->
