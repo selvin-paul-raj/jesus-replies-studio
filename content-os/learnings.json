@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-09T03:42:50.281946+00:00",
+  "as_of": "2026-12-09T07:50:36.804114+00:00",
   "window_days": 28,
   "min_n": 8,
   "platforms": {
@@ -136,7 +136,7 @@
       "n_stalled": 0,
       "stalled": [],
       "stall_rate": 0.0,
-      "median_views": 443.5,
+      "median_views": 444.0,
       "max_views": 1154,
       "saves_per_1k_reach_median": null,
       "avg_watch_time_available": false,
@@ -148,7 +148,7 @@
           },
           "night (18-24 IST)": {
             "n": 14,
-            "median_views": 458.5
+            "median_views": 459.0
           }
         }
       },
@@ -456,7 +456,7 @@
     "avoid": [],
     "evidence_notes": [
       "instagram slot medians: morning (06-12 IST) 1213 (n=15), night (18-24 IST) 1144 (n=16)",
-      "youtube slot medians: morning (06-12 IST) 396 (n=12), night (18-24 IST) 458 (n=14)",
+      "youtube slot medians: morning (06-12 IST) 396 (n=12), night (18-24 IST) 459 (n=14)",
       "instagram: 1 of 32 Reels stalled (reach under 88 followers) and were left out of content learning: JR-0099",
       "rules need n>=8 episodes per bucket; smaller buckets are reported only"
     ],
