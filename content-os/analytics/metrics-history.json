@@ -13975,6 +13975,17 @@
         },
         "observed_age_hours": 30.0,
         "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      },
+      "72h": {
+        "metrics": {
+          "views": 55,
+          "reach": 40,
+          "comments": 0,
+          "engagementRate": 2.56,
+          "reactions": 1
+        },
+        "observed_age_hours": 74.2,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
       }
     }
   },
