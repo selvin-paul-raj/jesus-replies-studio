@@ -128,7 +128,7 @@
       "min_n_per_arm": 10,
       "read_at": "2026-11-12 bi-weekly self-review, then every 14 days",
       "decision_rule": "Per platform, only posts >=7 days old. Keep 19:30 if its median views >= 0.9x control. If < 0.8x control at n>=10, revert that platform's evening slot to 20:30. YouTube only: if 08:00 still beats the evening slot by >=2x at n>=10, test 13:00 IST next (old EXP-003 idea). Never change slots on n<10. Re-read official Instagram (Mosseri) and YouTube Creator Insider/Help updates before each read and note any ranking change that should override timing.",
-      "result": "2026-11-26 (n>=10): IG 08:00 1391 (n=17); IG 19:30 1358 (n=18, 1.00x ctrl). YT 08:00 963 (n=18); YT 19:30 599 (n=19, 0.98x ctrl; 08:00 is 1.6x evening, <2x). Keep 19:30 both; no slot change.",
+      "result": "2026-12-12 (n>=10): IG 08:00 1249 (n=26); IG 19:30 1214 (n=28, 0.89x ctrl 1358: between 0.8x and 0.9x, so neither keep nor revert). YT 08:00 812.5 (n=26); YT 19:30 488 (n=26, 0.799x ctrl 611 = <0.8x at n>=10 -> rule says revert YouTube evening to 20:30; 08:00 is 1.66x evening, <2x, no 13:00 test). The slot table is shared by both platforms and the planner/distributor cannot do per-platform slots, so the YouTube revert is RECORDED AS A RECOMMENDATION, not applied (no code hack). Instagram keeps 19:30.",
       "review_notes": [
         "2026-11-05 (Selvin, DEC-JR-017): no slot change now (never change slots on n<10). At the 2026-11-12 read, also weigh moving YouTube's evening post to a morning slot at 05:00 IST against 19:30: 05:00 is 3 h before the 08:00 post and 18:30 US Eastern (YouTube's audience is US-led, ~44%). Evidence to carry into that read: YouTube 08:00 median 1,198 views (n=24) vs the old 20:30 median 725 (n=27); 19:30 has n=2 so far. Instagram slots stay 08:00/19:30. A move applies only to posts not yet in Buffer and needs n>=10 on the YouTube evening arm."
       ],
@@ -163,7 +163,37 @@
           "decision": "No change. Both 19:30 arms are >= 0.9x control (keep), but n<10, so the experiment keeps running. YouTube 08:00 does not beat 19:30 (0.86x), so no 13:00 test. The 05:00 IST idea from the 2026-11-05 review note is not supported: YouTube's evening arm now out-performs its morning arm.",
           "next_read": "2026-11-26"
         },
-        "2026-11-26 (n>=10): IG 08:00 1391 (n=17); IG 19:30 1358 (n=18, 1.00x ctrl). YT 08:00 963 (n=18); YT 19:30 599 (n=19, 0.98x ctrl; 08:00 is 1.6x evening, <2x). Keep 19:30 both; no slot change."
+        "2026-11-26 (n>=10): IG 08:00 1391 (n=17); IG 19:30 1358 (n=18, 1.00x ctrl). YT 08:00 963 (n=18); YT 19:30 599 (n=19, 0.98x ctrl; 08:00 is 1.6x evening, <2x). Keep 19:30 both; no slot change.",
+        {
+          "date": "2026-12-12",
+          "source": "publications.json as_of 2026-12-12 17:55 IST; posts since 2026-10-29 at least 7 days old; latest views",
+          "instagram": {
+            "08:00": {
+              "n": 26,
+              "median_views": 1249
+            },
+            "19:30": {
+              "n": 28,
+              "median_views": 1214,
+              "vs_control_1358": 0.894
+            }
+          },
+          "youtube": {
+            "08:00": {
+              "n": 26,
+              "median_views": 812.5
+            },
+            "19:30": {
+              "n": 26,
+              "median_views": 488,
+              "vs_control_611": 0.799
+            },
+            "08:00_vs_evening": 1.66
+          },
+          "cross_check_168h_checkpoint": "IG 08:00 1240.5, 19:30 1212.5; YT 08:00 810, 19:30 487.5. Same direction.",
+          "decision": "YouTube evening <0.8x control at n>=10: rule calls for 20:30 revert. Not applied: one shared slot table, no per-platform slots in scripts/content_os or scripts/daily. Recommendation logged. Instagram: no change. YT 08:00 fell too (963 -> 812), so part of the dip is channel-wide.",
+          "next_read": "2026-12-26"
+        }
       ]
     }
   ]

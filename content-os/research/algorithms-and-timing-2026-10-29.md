@@ -56,3 +56,11 @@ YouTube (n=64):
 - 2026-11-18 Instagram hashtag search API top_media changes from 2027-02-16 (https://developers.facebook.com/documentation/instagram-platform/changelog). Not relevant to ranking.
 - 2026-11-13 YouTube Studio: Research tab and revamped Insights (https://support.google.com/youtube/blog/476500653). Idea tool only.
 - No official change contradicts R1-R15.
+
+## Review 2026-12-12
+- 2026-12-02 Instagram/Facebook: photorealistic AI images now need an AI label; unlabeled realistic AI content is ineligible for recommendations until labeled; Instagram/Edits show an AI notice before publish (https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content, via https://eksis.io/blog/social-media-updates-december-2026). We keep isAiGenerated: true on every Buffer post, so no action; never drop it.
+- 2026-11-23 YouTube: custom Shorts thumbnails for every creator (verified account) (https://www.tubefilter.com/2026/11/25/youtube-shorts-thumbnails-all-creators/). Not ranking.
+- 2026-12-09 Instagram ReelTalk series and YouTube Insider rename: no ranking change. Meta Q3 sequence ranking and freshness items already logged.
+- YouTube: no new Shorts ranking change; counting from frame one (engaged views) unchanged.
+- Rules: R1-R15 unchanged; nothing official contradicts them.
+- Timing (EXP-005, n>=10): IG 08:00 1249 (n=26), 19:30 1214 (n=28, 0.89x control). YT 08:00 812.5 (n=26), 19:30 488 (n=26, 0.799x control) -> revert rule triggers for YouTube only; per-platform slots unsupported, recommendation recorded. Next read 2026-12-26.
