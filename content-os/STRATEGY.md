@@ -163,7 +163,7 @@ engaged today. I smiled in every photo" — IG 2,251 views, 67 saves, 16 shares 
 ## Auto-computed learnings
 
 <!-- AUTO:START (rewritten by scripts/content_os/strategy.py) -->
-_Last computed 2026-12-14T04:58Z from Buffer analytics, last 28 days, posts at least 48h old._
+_Last computed 2026-12-14T07:46Z from Buffer analytics, last 28 days, posts at least 48h old._
 
 - **instagram**: n=27, median views 1210, best 2461, saves per 1k reach 10.4, stalled 0 (excluded)
 - **youtube**: n=21, median views 472, best 1154, saves per 1k reach None, stalled 0 (excluded)
@@ -178,12 +178,12 @@ _Last computed 2026-12-14T04:58Z from Buffer analytics, last 28 days, posts at l
 **Hooks that travelled furthest (learn the shape, never copy the story):**
 - JR-0109 score 0.89 (instagram 1394, youtube 864 views): Jesus... I scroll till 2 AM and wake up hating it. 📱
 - JR-0119 score 0.85 (instagram 1377, youtube 796 views): Jesus... I skipped my prayer tonight. First time in months. 🕯️
-- JR-0127 score 0.84 (instagram 1276, youtube 995 views): Jesus... I don't open the door anymore. 🔒
+- JR-0127 score 0.84 (instagram 1276, youtube 996 views): Jesus... I don't open the door anymore. 🔒
 - JR-0117 score 0.80 (instagram 1358, youtube 722 views): Jesus... I'm scared to rest because everything might fall apart.
 - JR-0122 score 0.76 (instagram 1287, youtube 710 views): Jesus... it's 3 AM again and my heart is counting everything I don't have. 🌙
 
 **Evidence notes:**
-- instagram slot medians: morning (06-12 IST) 893 (n=13), night (18-24 IST) 1211 (n=14)
+- instagram slot medians: morning (06-12 IST) 893 (n=13), night (18-24 IST) 1212 (n=14)
 - youtube slot medians: morning (06-12 IST) 464 (n=10), night (18-24 IST) 472 (n=11)
 - rules need n>=8 episodes per bucket; smaller buckets are reported only
 - excluded 2026-09-20..2026-10-01: account-wide reach collapse: every JR post on both platforms (JR-0013..JR-0019) got under 120 views regardless of content; treated as a distribution anomaly, not a content signal (inferred 2026-10-11)

@@ -1,5 +1,5 @@
 {
-  "as_of": "2026-12-14T04:58:50.445319+00:00",
+  "as_of": "2026-12-14T07:46:53.163664+00:00",
   "window_days": 28,
   "min_n": 8,
   "platforms": {
@@ -20,7 +20,7 @@
           },
           "night (18-24 IST)": {
             "n": 14,
-            "median_views": 1211.0
+            "median_views": 1211.5
           }
         }
       },
@@ -164,7 +164,7 @@
         },
         {
           "episode_id": "JR-0127",
-          "views": 995,
+          "views": 996,
           "saves": null,
           "shares": null,
           "theme": "he chained his door after a year of being let down and now even good company gets turned away at the threshold",
@@ -268,7 +268,7 @@
   "content": {
     "n_episodes": 27,
     "both_platforms": 21,
-    "median_score": 0.469,
+    "median_score": 0.479,
     "by_dimension": {
       "emotion": {
         "hopeful": {
@@ -277,17 +277,17 @@
         },
         "sad": {
           "n": 12,
-          "median_score": 0.4645
+          "median_score": 0.46950000000000003
         },
         "worried": {
           "n": 5,
-          "median_score": 0.577
+          "median_score": 0.558
         }
       },
       "character": {
         "boy": {
           "n": 14,
-          "median_score": 0.5509999999999999
+          "median_score": 0.5415000000000001
         },
         "girl": {
           "n": 13,
@@ -321,7 +321,7 @@
         },
         "2 Corinthians": {
           "n": 1,
-          "median_score": 0.577
+          "median_score": 0.558
         },
         "2 Peter": {
           "n": 1,
@@ -385,7 +385,7 @@
         },
         "Titus": {
           "n": 1,
-          "median_score": 0.469
+          "median_score": 0.479
         },
         "Zephaniah": {
           "n": 1,
@@ -417,7 +417,7 @@
         "score": 0.84,
         "views": {
           "instagram": 1276,
-          "youtube": 995
+          "youtube": 996
         },
         "hook": "Jesus... I don't open the door anymore. 🔒"
       },
@@ -445,14 +445,14 @@
     "lean_towards": [],
     "avoid": [],
     "evidence_notes": [
-      "instagram slot medians: morning (06-12 IST) 893 (n=13), night (18-24 IST) 1211 (n=14)",
+      "instagram slot medians: morning (06-12 IST) 893 (n=13), night (18-24 IST) 1212 (n=14)",
       "youtube slot medians: morning (06-12 IST) 464 (n=10), night (18-24 IST) 472 (n=11)",
       "rules need n>=8 episodes per bucket; smaller buckets are reported only"
     ],
     "top_hooks_to_learn_from": [
       "JR-0109 score 0.89 (instagram 1394, youtube 864 views): Jesus... I scroll till 2 AM and wake up hating it. 📱",
       "JR-0119 score 0.85 (instagram 1377, youtube 796 views): Jesus... I skipped my prayer tonight. First time in months. 🕯️",
-      "JR-0127 score 0.84 (instagram 1276, youtube 995 views): Jesus... I don't open the door anymore. 🔒",
+      "JR-0127 score 0.84 (instagram 1276, youtube 996 views): Jesus... I don't open the door anymore. 🔒",
       "JR-0117 score 0.80 (instagram 1358, youtube 722 views): Jesus... I'm scared to rest because everything might fall apart.",
       "JR-0122 score 0.76 (instagram 1287, youtube 710 views): Jesus... it's 3 AM again and my heart is counting everything I don't have. 🌙"
     ]
