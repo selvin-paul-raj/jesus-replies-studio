@@ -14240,7 +14240,19 @@
     "episode_id": null,
     "platform": "instagram",
     "sent_at": "2026-12-15T22:07:33.113Z",
-    "checkpoints": {}
+    "checkpoints": {
+      "24h": {
+        "metrics": {
+          "views": 58,
+          "reach": 53,
+          "comments": 0,
+          "engagementRate": 0,
+          "reactions": 0
+        },
+        "observed_age_hours": 25.9,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      }
+    }
   },
   "instagram:6b2295232ac097672489a4e5": {
     "episode_id": null,
