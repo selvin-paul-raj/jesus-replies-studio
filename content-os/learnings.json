@@ -1,15 +1,15 @@
 {
-  "as_of": "2026-12-16T10:16:30.827743+00:00",
+  "as_of": "2026-12-16T17:06:18.869036+00:00",
   "window_days": 28,
   "min_n": 8,
   "platforms": {
     "instagram": {
-      "n": 23,
+      "n": 22,
       "n_stalled": 0,
       "stalled": [],
       "stall_rate": 0.0,
-      "median_views": 1079,
-      "max_views": 1828,
+      "median_views": 995.5,
+      "max_views": 1377,
       "saves_per_1k_reach_median": 10.2,
       "avg_watch_time_available": true,
       "by_dimension": {
@@ -19,23 +19,12 @@
             "median_views": 609
           },
           "night (18-24 IST)": {
-            "n": 12,
-            "median_views": 1211.5
+            "n": 11,
+            "median_views": 1210
           }
         }
       },
       "top": [
-        {
-          "episode_id": "JR-0112",
-          "views": 1828,
-          "saves": 21,
-          "shares": 10,
-          "theme": "she must choose between two job offers in two cities and every voice around her is louder than the peace she is praying for",
-          "emotion": "hopeful",
-          "hook": "Jesus... two doors are open and I can't hear You. 🚪",
-          "slot": "night (18-24 IST)",
-          "duration": "56-60s"
-        },
         {
           "episode_id": "JR-0119",
           "views": 1377,
@@ -79,6 +68,17 @@
           "hook": "Jesus... I don't open the door anymore. 🔒",
           "slot": "morning (06-12 IST)",
           "duration": "<=55s"
+        },
+        {
+          "episode_id": "JR-0116",
+          "views": 1270,
+          "saves": 11,
+          "shares": 0,
+          "theme": "he has restarted the same habit four times this month and day one has started to feel like home",
+          "emotion": "hopeful",
+          "hook": "Jesus... I've restarted the same habit four times this month.",
+          "slot": "night (18-24 IST)",
+          "duration": "56-60s"
         }
       ],
       "bottom": [
@@ -130,11 +130,11 @@
       ]
     },
     "youtube": {
-      "n": 17,
+      "n": 16,
       "n_stalled": 0,
       "stalled": [],
       "stall_rate": 0.0,
-      "median_views": 472,
+      "median_views": 459.0,
       "max_views": 996,
       "saves_per_1k_reach_median": null,
       "avg_watch_time_available": false,
@@ -145,8 +145,8 @@
             "median_views": 464.0
           },
           "night (18-24 IST)": {
-            "n": 9,
-            "median_views": 472
+            "n": 8,
+            "median_views": 459.0
           }
         }
       },
@@ -266,133 +266,133 @@
   "stall_rule": "Instagram reach < followers (88) = stalled, excluded from content learning",
   "scoring": "mean of Instagram and YouTube view percentiles where data exists",
   "content": {
-    "n_episodes": 23,
-    "both_platforms": 17,
-    "median_score": 0.48,
+    "n_episodes": 22,
+    "both_platforms": 16,
+    "median_score": 0.476,
     "by_dimension": {
       "emotion": {
         "hopeful": {
-          "n": 9,
-          "median_score": 0.401
+          "n": 8,
+          "median_score": 0.3785
         },
         "sad": {
           "n": 10,
-          "median_score": 0.392
+          "median_score": 0.39749999999999996
         },
         "worried": {
           "n": 4,
-          "median_score": 0.753
+          "median_score": 0.7765
         }
       },
       "character": {
         "boy": {
           "n": 12,
-          "median_score": 0.554
+          "median_score": 0.5820000000000001
         },
         "girl": {
-          "n": 11,
-          "median_score": 0.315
+          "n": 10,
+          "median_score": 0.326
         }
       },
       "hook_type": {
         "confession_statement": {
           "n": 18,
-          "median_score": 0.42800000000000005
+          "median_score": 0.44999999999999996
         },
         "statement": {
-          "n": 5,
-          "median_score": 0.614
+          "n": 4,
+          "median_score": 0.5595
         }
       },
       "duration": {
         "56-60s": {
-          "n": 8,
-          "median_score": 0.6905
+          "n": 7,
+          "median_score": 0.705
         },
         "<=55s": {
           "n": 15,
-          "median_score": 0.401
+          "median_score": 0.424
         }
       },
       "bible_book": {
         "1 Peter": {
           "n": 1,
-          "median_score": 0.182
+          "median_score": 0.19
         },
         "2 Corinthians": {
           "n": 1,
-          "median_score": 0.614
+          "median_score": 0.643
         },
         "2 Peter": {
           "n": 1,
-          "median_score": 0.401
+          "median_score": 0.424
         },
         "Isaiah": {
           "n": 1,
-          "median_score": 0.193
+          "median_score": 0.205
         },
         "James": {
           "n": 1,
-          "median_score": 0.5
+          "median_score": 0.524
         },
         "Luke": {
           "n": 2,
-          "median_score": 0.2
+          "median_score": 0.21150000000000002
         },
         "Malachi": {
           "n": 1,
-          "median_score": 0.48
+          "median_score": 0.476
         },
         "Mark": {
           "n": 1,
-          "median_score": 0.946
+          "median_score": 0.967
         },
         "Matthew": {
           "n": 1,
-          "median_score": 0.295
+          "median_score": 0.314
         },
         "Micah": {
           "n": 1,
-          "median_score": 0.227
+          "median_score": 0.238
         },
         "Philippians": {
           "n": 1,
-          "median_score": 0.699
+          "median_score": 0.705
         },
         "Proverbs": {
-          "n": 2,
-          "median_score": 0.4375
+          "n": 1,
+          "median_score": 0.1
         },
         "Psalm": {
           "n": 3,
-          "median_score": 0.838
+          "median_score": 0.852
         },
         "Psalms": {
           "n": 1,
-          "median_score": 0.682
+          "median_score": 0.714
         },
         "Revelation": {
           "n": 2,
-          "median_score": 0.8240000000000001
+          "median_score": 0.8385
         },
         "Romans": {
           "n": 1,
-          "median_score": 0.205
+          "median_score": 0.214
         },
         "Titus": {
           "n": 1,
-          "median_score": 0.494
+          "median_score": 0.521
         },
         "Zephaniah": {
           "n": 1,
-          "median_score": 0.304
+          "median_score": 0.319
         }
       }
     },
     "top": [
       {
         "episode_id": "JR-0119",
-        "score": 0.946,
+        "score": 0.967,
         "views": {
           "instagram": 1377,
           "youtube": 796
@@ -401,7 +401,7 @@
       },
       {
         "episode_id": "JR-0127",
-        "score": 0.909,
+        "score": 0.929,
         "views": {
           "instagram": 1276,
           "youtube": 996
@@ -410,7 +410,7 @@
       },
       {
         "episode_id": "JR-0117",
-        "score": 0.892,
+        "score": 0.91,
         "views": {
           "instagram": 1358,
           "youtube": 722
@@ -419,7 +419,7 @@
       },
       {
         "episode_id": "JR-0122",
-        "score": 0.838,
+        "score": 0.852,
         "views": {
           "instagram": 1287,
           "youtube": 710
@@ -427,34 +427,30 @@
         "hook": "Jesus... it's 3 AM again and my heart is counting everything I don't have. 🌙"
       },
       {
-        "episode_id": "JR-0112",
-        "score": 0.781,
+        "episode_id": "JR-0129",
+        "score": 0.748,
         "views": {
-          "instagram": 1828,
-          "youtube": 479
+          "instagram": 1223,
+          "youtube": 551
         },
-        "hook": "Jesus... two doors are open and I can't hear You. 🚪"
+        "hook": "Jesus... I'm down to three-word prayers. 🙏"
       }
     ]
   },
   "authoring_guidance": {
-    "lean_towards": [
-      "duration=56-60s (episode score 0.69 vs 0.48, n=8, IG+YT percentile)"
-    ],
-    "avoid": [
-      "character=girl (episode score 0.32 vs 0.48, n=11, IG+YT percentile)"
-    ],
+    "lean_towards": [],
+    "avoid": [],
     "evidence_notes": [
-      "instagram slot medians: morning (06-12 IST) 609 (n=11), night (18-24 IST) 1212 (n=12)",
-      "youtube slot medians: morning (06-12 IST) 464 (n=8), night (18-24 IST) 472 (n=9)",
+      "instagram slot medians: morning (06-12 IST) 609 (n=11), night (18-24 IST) 1210 (n=11)",
+      "youtube slot medians: morning (06-12 IST) 464 (n=8), night (18-24 IST) 459 (n=8)",
       "rules need n>=8 episodes per bucket; smaller buckets are reported only"
     ],
     "top_hooks_to_learn_from": [
-      "JR-0119 score 0.95 (instagram 1377, youtube 796 views): Jesus... I skipped my prayer tonight. First time in months. 🕯️",
-      "JR-0127 score 0.91 (instagram 1276, youtube 996 views): Jesus... I don't open the door anymore. 🔒",
-      "JR-0117 score 0.89 (instagram 1358, youtube 722 views): Jesus... I'm scared to rest because everything might fall apart.",
-      "JR-0122 score 0.84 (instagram 1287, youtube 710 views): Jesus... it's 3 AM again and my heart is counting everything I don't have. 🌙",
-      "JR-0112 score 0.78 (instagram 1828, youtube 479 views): Jesus... two doors are open and I can't hear You. 🚪"
+      "JR-0119 score 0.97 (instagram 1377, youtube 796 views): Jesus... I skipped my prayer tonight. First time in months. 🕯️",
+      "JR-0127 score 0.93 (instagram 1276, youtube 996 views): Jesus... I don't open the door anymore. 🔒",
+      "JR-0117 score 0.91 (instagram 1358, youtube 722 views): Jesus... I'm scared to rest because everything might fall apart.",
+      "JR-0122 score 0.85 (instagram 1287, youtube 710 views): Jesus... it's 3 AM again and my heart is counting everything I don't have. 🌙",
+      "JR-0129 score 0.75 (instagram 1223, youtube 551 views): Jesus... I'm down to three-word prayers. 🙏"
     ]
   }
 }
