@@ -163,11 +163,11 @@ engaged today. I smiled in every photo" — IG 2,251 views, 67 saves, 16 shares 
 ## Auto-computed learnings
 
 <!-- AUTO:START (rewritten by scripts/content_os/strategy.py) -->
-_Last computed 2026-12-16T23:59Z from Buffer analytics, last 28 days, posts at least 48h old._
+_Last computed 2026-12-17T03:26Z from Buffer analytics, last 28 days, posts at least 48h old._
 
-- **instagram**: n=22, median views 996, best 1377, saves per 1k reach 10.2, stalled 0 (excluded)
+- **instagram**: n=21, median views 912, best 1377, saves per 1k reach 10.1, stalled 0 (excluded)
 - **youtube**: n=16, median views 459, best 996, saves per 1k reach None, stalled 0 (excluded)
-- **episodes scored** (IG + YT percentile): 22, 16 with both platforms
+- **episodes scored** (IG + YT percentile): 21, 16 with both platforms
 
 **Lean towards** (authoring reads this):
 - not enough evidence yet
@@ -180,10 +180,10 @@ _Last computed 2026-12-16T23:59Z from Buffer analytics, last 28 days, posts at l
 - JR-0127 score 0.93 (instagram 1276, youtube 996 views): Jesus... I don't open the door anymore. 🔒
 - JR-0117 score 0.91 (instagram 1358, youtube 722 views): Jesus... I'm scared to rest because everything might fall apart.
 - JR-0122 score 0.85 (instagram 1287, youtube 710 views): Jesus... it's 3 AM again and my heart is counting everything I don't have. 🌙
-- JR-0129 score 0.75 (instagram 1223, youtube 551 views): Jesus... I'm down to three-word prayers. 🙏
+- JR-0129 score 0.74 (instagram 1223, youtube 551 views): Jesus... I'm down to three-word prayers. 🙏
 
 **Evidence notes:**
-- instagram slot medians: morning (06-12 IST) 609 (n=11), night (18-24 IST) 1210 (n=11)
+- instagram slot medians: morning (06-12 IST) 590 (n=10), night (18-24 IST) 1210 (n=11)
 - youtube slot medians: morning (06-12 IST) 464 (n=8), night (18-24 IST) 459 (n=8)
 - rules need n>=8 episodes per bucket; smaller buckets are reported only
 - excluded 2026-09-20..2026-10-01: account-wide reach collapse: every JR post on both platforms (JR-0013..JR-0019) got under 120 views regardless of content; treated as a distribution anomaly, not a content signal (inferred 2026-10-11)
