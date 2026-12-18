@@ -163,11 +163,11 @@ engaged today. I smiled in every photo" — IG 2,251 views, 67 saves, 16 shares 
 ## Auto-computed learnings
 
 <!-- AUTO:START (rewritten by scripts/content_os/strategy.py) -->
-_Last computed 2026-12-18T12:34Z from Buffer analytics, last 28 days, posts at least 48h old._
+_Last computed 2026-12-18T21:54Z from Buffer analytics, last 28 days, posts at least 48h old._
 
-- **instagram**: n=19, median views 1079, best 1377, saves per 1k reach 9.8, stalled 0 (excluded)
+- **instagram**: n=18, median views 996, best 1377, saves per 1k reach 10.0, stalled 0 (excluded)
 - **youtube**: n=14, median views 472, best 996, saves per 1k reach None, stalled 0 (excluded)
-- **episodes scored** (IG + YT percentile): 19, 14 with both platforms
+- **episodes scored** (IG + YT percentile): 18, 14 with both platforms
 
 **Lean towards** (authoring reads this):
 - not enough evidence yet
@@ -177,13 +177,13 @@ _Last computed 2026-12-18T12:34Z from Buffer analytics, last 28 days, posts at l
 
 **Hooks that travelled furthest (learn the shape, never copy the story):**
 - JR-0119 score 0.96 (instagram 1377, youtube 796 views): Jesus... I skipped my prayer tonight. First time in months. 🕯️
-- JR-0127 score 0.92 (instagram 1276, youtube 996 views): Jesus... I don't open the door anymore. 🔒
-- JR-0117 score 0.90 (instagram 1358, youtube 723 views): Jesus... I'm scared to rest because everything might fall apart.
+- JR-0127 score 0.91 (instagram 1276, youtube 996 views): Jesus... I don't open the door anymore. 🔒
+- JR-0117 score 0.89 (instagram 1358, youtube 723 views): Jesus... I'm scared to rest because everything might fall apart.
 - JR-0122 score 0.83 (instagram 1287, youtube 710 views): Jesus... it's 3 AM again and my heart is counting everything I don't have. 🌙
-- JR-0129 score 0.71 (instagram 1223, youtube 551 views): Jesus... I'm down to three-word prayers. 🙏
+- JR-0129 score 0.70 (instagram 1223, youtube 551 views): Jesus... I'm down to three-word prayers. 🙏
 
 **Evidence notes:**
-- instagram slot medians: morning (06-12 IST) 572 (n=9), night (18-24 IST) 1212 (n=10)
+- instagram slot medians: morning (06-12 IST) 572 (n=9), night (18-24 IST) 1210 (n=9)
 - rules need n>=8 episodes per bucket; smaller buckets are reported only
 - excluded 2026-09-20..2026-10-01: account-wide reach collapse: every JR post on both platforms (JR-0013..JR-0019) got under 120 views regardless of content; treated as a distribution anomaly, not a content signal (inferred 2026-10-11)
 <!-- AUTO:END -->
