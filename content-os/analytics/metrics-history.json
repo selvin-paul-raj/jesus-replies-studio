@@ -14298,6 +14298,42 @@
     "episode_id": null,
     "platform": "instagram",
     "sent_at": "2026-12-17T08:49:20.000Z",
+    "checkpoints": {
+      "24h": {
+        "metrics": {
+          "views": 45,
+          "reach": 44,
+          "comments": 0,
+          "engagementRate": 0,
+          "reactions": 0
+        },
+        "observed_age_hours": 27.8,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      }
+    }
+  },
+  "instagram:6b24f19f93eccca857c389da": {
+    "episode_id": null,
+    "platform": "instagram",
+    "sent_at": "2026-12-18T08:43:24.321Z",
     "checkpoints": {}
+  },
+  "instagram:6b23a18d39c237793f9cd9fb": {
+    "episode_id": null,
+    "platform": "instagram",
+    "sent_at": "2026-12-17T08:49:23.038Z",
+    "checkpoints": {
+      "24h": {
+        "metrics": {
+          "views": 46,
+          "reach": 46,
+          "comments": 0,
+          "engagementRate": 0,
+          "reactions": 0
+        },
+        "observed_age_hours": 27.8,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      }
+    }
   }
 }
