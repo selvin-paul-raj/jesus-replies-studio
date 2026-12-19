@@ -1,22 +1,22 @@
 {
-  "as_of": "2026-12-19T02:29:55.217043+00:00",
+  "as_of": "2026-12-19T05:00:42.736986+00:00",
   "window_days": 28,
   "min_n": 8,
   "platforms": {
     "instagram": {
-      "n": 18,
+      "n": 17,
       "n_stalled": 0,
       "stalled": [],
       "stall_rate": 0.0,
-      "median_views": 995.5,
+      "median_views": 1079,
       "max_views": 1377,
-      "saves_per_1k_reach_median": 10.0,
+      "saves_per_1k_reach_median": 10.1,
       "avg_watch_time_available": true,
       "by_dimension": {
         "slot": {
           "morning (06-12 IST)": {
-            "n": 9,
-            "median_views": 572
+            "n": 8,
+            "median_views": 590.5
           },
           "night (18-24 IST)": {
             "n": 9,
@@ -83,15 +83,6 @@
       ],
       "bottom": [
         {
-          "episode_id": "JR-0115",
-          "views": 123,
-          "theme": "the two-year plan she built her future on collapsed in one email and she is grieving the person she thought she'd become",
-          "emotion": "sad",
-          "hook": "Jesus... my two-year plan fell apart in one email.",
-          "slot": "morning (06-12 IST)",
-          "duration": "<=55s"
-        },
-        {
           "episode_id": "JR-0128",
           "views": 284,
           "theme": "she waits in her dark season to deserve the morning, sure light only visits people who already have their lives together",
@@ -126,23 +117,32 @@
           "hook": "Jesus... my dream stopped feeling like a promise. 📖",
           "slot": "morning (06-12 IST)",
           "duration": "<=55s"
+        },
+        {
+          "episode_id": "JR-0131",
+          "views": 572,
+          "theme": "he has carried an old ache all year, coping through his days but having downsized what he expects a new morning to change",
+          "emotion": "sad",
+          "hook": "Jesus... the ache never fully left. 🩹",
+          "slot": "morning (06-12 IST)",
+          "duration": "<=55s"
         }
       ]
     },
     "youtube": {
-      "n": 14,
+      "n": 13,
       "n_stalled": 0,
       "stalled": [],
       "stall_rate": 0.0,
-      "median_views": 471.5,
+      "median_views": 497,
       "max_views": 996,
       "saves_per_1k_reach_median": null,
       "avg_watch_time_available": false,
       "by_dimension": {
         "slot": {
           "morning (06-12 IST)": {
-            "n": 7,
-            "median_views": 514
+            "n": 6,
+            "median_views": 532.5
           },
           "night (18-24 IST)": {
             "n": 7,
@@ -227,15 +227,6 @@
           "duration": "<=55s"
         },
         {
-          "episode_id": "JR-0115",
-          "views": 323,
-          "theme": "the two-year plan she built her future on collapsed in one email and she is grieving the person she thought she'd become",
-          "emotion": "sad",
-          "hook": "Jesus... my two-year plan fell apart in one email.",
-          "slot": "morning (06-12 IST)",
-          "duration": "<=55s"
-        },
-        {
           "episode_id": "JR-0126",
           "views": 377,
           "theme": "he coasts through his waiting season passing time, scrolling till sleep, with nothing he is getting ready for",
@@ -252,6 +243,15 @@
           "hook": "Jesus... I've been looking down so long, I flinched when things went right. 🌤️",
           "slot": "morning (06-12 IST)",
           "duration": "56-60s"
+        },
+        {
+          "episode_id": "JR-0121",
+          "views": 442,
+          "theme": "he switched his hope off after too many letdowns and now protects himself by expecting nothing, so hoping again feels like a setup",
+          "emotion": "sad",
+          "hook": "Jesus... I turned my hope off so it couldn't hurt me again. 🛡️",
+          "slot": "night (18-24 IST)",
+          "duration": "<=55s"
         }
       ]
     }
@@ -266,117 +266,113 @@
   "stall_rule": "Instagram reach < followers (88) = stalled, excluded from content learning",
   "scoring": "mean of Instagram and YouTube view percentiles where data exists",
   "content": {
-    "n_episodes": 18,
-    "both_platforms": 14,
-    "median_score": 0.46299999999999997,
+    "n_episodes": 17,
+    "both_platforms": 13,
+    "median_score": 0.438,
     "by_dimension": {
       "emotion": {
         "hopeful": {
           "n": 7,
-          "median_score": 0.437
+          "median_score": 0.396
         },
         "sad": {
-          "n": 8,
-          "median_score": 0.3745
+          "n": 7,
+          "median_score": 0.417
         },
         "worried": {
           "n": 3,
-          "median_score": 0.894
+          "median_score": 0.885
         }
       },
       "character": {
         "boy": {
           "n": 9,
-          "median_score": 0.516
+          "median_score": 0.479
         },
         "girl": {
-          "n": 9,
-          "median_score": 0.33
+          "n": 8,
+          "median_score": 0.3385
         }
       },
       "hook_type": {
         "confession_statement": {
-          "n": 16,
-          "median_score": 0.45399999999999996
+          "n": 15,
+          "median_score": 0.438
         },
         "statement": {
           "n": 2,
-          "median_score": 0.6405
+          "median_score": 0.6145
         }
       },
       "duration": {
         "56-60s": {
           "n": 5,
-          "median_score": 0.652
+          "median_score": 0.625
         },
         "<=55s": {
-          "n": 13,
-          "median_score": 0.437
+          "n": 12,
+          "median_score": 0.4065
         }
       },
       "bible_book": {
         "1 Peter": {
           "n": 1,
-          "median_score": 0.176
+          "median_score": 0.125
         },
         "2 Peter": {
           "n": 1,
-          "median_score": 0.437
+          "median_score": 0.396
         },
         "Isaiah": {
           "n": 1,
-          "median_score": 0.174
+          "median_score": 0.115
         },
         "James": {
           "n": 1,
-          "median_score": 0.529
+          "median_score": 0.5
         },
         "Luke": {
           "n": 2,
-          "median_score": 0.199
+          "median_score": 0.1615
         },
         "Malachi": {
           "n": 1,
-          "median_score": 0.455
+          "median_score": 0.417
         },
         "Mark": {
           "n": 1,
-          "median_score": 0.962
+          "median_score": 0.958
         },
         "Micah": {
           "n": 1,
-          "median_score": 0.235
+          "median_score": 0.188
         },
         "Philippians": {
           "n": 1,
-          "median_score": 0.652
-        },
-        "Proverbs": {
-          "n": 1,
-          "median_score": 0.077
+          "median_score": 0.625
         },
         "Psalm": {
           "n": 3,
-          "median_score": 0.826
+          "median_score": 0.812
         },
         "Revelation": {
           "n": 2,
-          "median_score": 0.8055
+          "median_score": 0.7915000000000001
         },
         "Titus": {
           "n": 1,
-          "median_score": 0.516
+          "median_score": 0.479
         },
         "Zephaniah": {
           "n": 1,
-          "median_score": 0.294
+          "median_score": 0.281
         }
       }
     },
     "top": [
       {
         "episode_id": "JR-0119",
-        "score": 0.962,
+        "score": 0.958,
         "views": {
           "instagram": 1377,
           "youtube": 796
@@ -385,7 +381,7 @@
       },
       {
         "episode_id": "JR-0127",
-        "score": 0.912,
+        "score": 0.906,
         "views": {
           "instagram": 1276,
           "youtube": 996
@@ -394,7 +390,7 @@
       },
       {
         "episode_id": "JR-0117",
-        "score": 0.894,
+        "score": 0.885,
         "views": {
           "instagram": 1358,
           "youtube": 723
@@ -403,7 +399,7 @@
       },
       {
         "episode_id": "JR-0122",
-        "score": 0.826,
+        "score": 0.812,
         "views": {
           "instagram": 1287,
           "youtube": 710
@@ -412,7 +408,7 @@
       },
       {
         "episode_id": "JR-0129",
-        "score": 0.699,
+        "score": 0.677,
         "views": {
           "instagram": 1223,
           "youtube": 551
@@ -425,15 +421,15 @@
     "lean_towards": [],
     "avoid": [],
     "evidence_notes": [
-      "instagram slot medians: morning (06-12 IST) 572 (n=9), night (18-24 IST) 1210 (n=9)",
+      "instagram slot medians: morning (06-12 IST) 590 (n=8), night (18-24 IST) 1210 (n=9)",
       "rules need n>=8 episodes per bucket; smaller buckets are reported only"
     ],
     "top_hooks_to_learn_from": [
       "JR-0119 score 0.96 (instagram 1377, youtube 796 views): Jesus... I skipped my prayer tonight. First time in months. 🕯️",
       "JR-0127 score 0.91 (instagram 1276, youtube 996 views): Jesus... I don't open the door anymore. 🔒",
       "JR-0117 score 0.89 (instagram 1358, youtube 723 views): Jesus... I'm scared to rest because everything might fall apart.",
-      "JR-0122 score 0.83 (instagram 1287, youtube 710 views): Jesus... it's 3 AM again and my heart is counting everything I don't have. 🌙",
-      "JR-0129 score 0.70 (instagram 1223, youtube 551 views): Jesus... I'm down to three-word prayers. 🙏"
+      "JR-0122 score 0.81 (instagram 1287, youtube 710 views): Jesus... it's 3 AM again and my heart is counting everything I don't have. 🌙",
+      "JR-0129 score 0.68 (instagram 1223, youtube 551 views): Jesus... I'm down to three-word prayers. 🙏"
     ]
   }
 }
