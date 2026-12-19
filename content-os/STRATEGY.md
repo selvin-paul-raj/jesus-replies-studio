@@ -163,7 +163,7 @@ engaged today. I smiled in every photo" — IG 2,251 views, 67 saves, 16 shares 
 ## Auto-computed learnings
 
 <!-- AUTO:START (rewritten by scripts/content_os/strategy.py) -->
-_Last computed 2026-12-19T05:00Z from Buffer analytics, last 28 days, posts at least 48h old._
+_Last computed 2026-12-19T11:55Z from Buffer analytics, last 28 days, posts at least 48h old._
 
 - **instagram**: n=17, median views 1079, best 1377, saves per 1k reach 10.1, stalled 0 (excluded)
 - **youtube**: n=13, median views 497, best 996, saves per 1k reach None, stalled 0 (excluded)
@@ -176,7 +176,7 @@ _Last computed 2026-12-19T05:00Z from Buffer analytics, last 28 days, posts at l
 - nothing with enough evidence
 
 **Hooks that travelled furthest (learn the shape, never copy the story):**
-- JR-0119 score 0.96 (instagram 1377, youtube 796 views): Jesus... I skipped my prayer tonight. First time in months. 🕯️
+- JR-0119 score 0.96 (instagram 1377, youtube 798 views): Jesus... I skipped my prayer tonight. First time in months. 🕯️
 - JR-0127 score 0.91 (instagram 1276, youtube 996 views): Jesus... I don't open the door anymore. 🔒
 - JR-0117 score 0.89 (instagram 1358, youtube 723 views): Jesus... I'm scared to rest because everything might fall apart.
 - JR-0122 score 0.81 (instagram 1287, youtube 710 views): Jesus... it's 3 AM again and my heart is counting everything I don't have. 🌙

@@ -14338,7 +14338,19 @@
     "episode_id": null,
     "platform": "instagram",
     "sent_at": "2026-12-18T08:43:24.321Z",
-    "checkpoints": {}
+    "checkpoints": {
+      "24h": {
+        "metrics": {
+          "views": 62,
+          "reach": 52,
+          "comments": 0,
+          "engagementRate": 0,
+          "reactions": 0
+        },
+        "observed_age_hours": 27.2,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      }
+    }
   },
   "instagram:6b23a18d39c237793f9cd9fb": {
     "episode_id": null,
@@ -14357,5 +14369,11 @@
         "note": "first snapshot after the checkpoint; exact-time capture not possible"
       }
     }
+  },
+  "instagram:6b263fc426775268ff398926": {
+    "episode_id": null,
+    "platform": "instagram",
+    "sent_at": "2026-12-19T08:28:53.427Z",
+    "checkpoints": {}
   }
 }
