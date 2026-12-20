@@ -1,22 +1,22 @@
 {
-  "as_of": "2026-12-20T02:11:41.403678+00:00",
+  "as_of": "2026-12-20T04:52:02.753910+00:00",
   "window_days": 28,
   "min_n": 8,
   "platforms": {
     "instagram": {
-      "n": 16,
+      "n": 15,
       "n_stalled": 0,
       "stalled": [],
       "stall_rate": 0.0,
-      "median_views": 995.5,
+      "median_views": 912,
       "max_views": 1377,
-      "saves_per_1k_reach_median": 10.3,
+      "saves_per_1k_reach_median": 10.4,
       "avg_watch_time_available": true,
       "by_dimension": {
         "slot": {
           "morning (06-12 IST)": {
-            "n": 8,
-            "median_views": 590.5
+            "n": 7,
+            "median_views": 572
           },
           "night (18-24 IST)": {
             "n": 8,
@@ -35,17 +35,6 @@
           "hook": "Jesus... I skipped my prayer tonight. First time in months. 🕯️",
           "slot": "night (18-24 IST)",
           "duration": "<=55s"
-        },
-        {
-          "episode_id": "JR-0117",
-          "views": 1358,
-          "saves": 11,
-          "shares": 1,
-          "theme": "she is afraid to rest because she believes everything would fall apart without her effort",
-          "emotion": "worried",
-          "hook": "Jesus... I'm scared to rest because everything might fall apart.",
-          "slot": "morning (06-12 IST)",
-          "duration": "56-60s"
         },
         {
           "episode_id": "JR-0122",
@@ -78,6 +67,17 @@
           "emotion": "hopeful",
           "hook": "Jesus... I'm down to three-word prayers. 🙏",
           "slot": "morning (06-12 IST)",
+          "duration": "<=55s"
+        },
+        {
+          "episode_id": "JR-0121",
+          "views": 1213,
+          "saves": 14,
+          "shares": 5,
+          "theme": "he switched his hope off after too many letdowns and now protects himself by expecting nothing, so hoping again feels like a setup",
+          "emotion": "sad",
+          "hook": "Jesus... I turned my hope off so it couldn't hurt me again. 🛡️",
+          "slot": "night (18-24 IST)",
           "duration": "<=55s"
         }
       ],
@@ -130,19 +130,19 @@
       ]
     },
     "youtube": {
-      "n": 12,
+      "n": 11,
       "n_stalled": 0,
       "stalled": [],
       "stall_rate": 0.0,
-      "median_views": 480.0,
+      "median_views": 446,
       "max_views": 996,
       "saves_per_1k_reach_median": null,
       "avg_watch_time_available": false,
       "by_dimension": {
         "slot": {
           "morning (06-12 IST)": {
-            "n": 6,
-            "median_views": 532.5
+            "n": 5,
+            "median_views": 514
           },
           "night (18-24 IST)": {
             "n": 6,
@@ -174,17 +174,6 @@
           "duration": "<=55s"
         },
         {
-          "episode_id": "JR-0117",
-          "views": 723,
-          "saves": null,
-          "shares": null,
-          "theme": "she is afraid to rest because she believes everything would fall apart without her effort",
-          "emotion": "worried",
-          "hook": "Jesus... I'm scared to rest because everything might fall apart.",
-          "slot": "morning (06-12 IST)",
-          "duration": "56-60s"
-        },
-        {
           "episode_id": "JR-0122",
           "views": 710,
           "saves": null,
@@ -203,6 +192,17 @@
           "theme": "his words ran out months ago and the only prayer he can still say is the Bible's last, three words long",
           "emotion": "hopeful",
           "hook": "Jesus... I'm down to three-word prayers. 🙏",
+          "slot": "morning (06-12 IST)",
+          "duration": "<=55s"
+        },
+        {
+          "episode_id": "JR-0131",
+          "views": 514,
+          "saves": null,
+          "shares": null,
+          "theme": "he has carried an old ache all year, coping through his days but having downsized what he expects a new morning to change",
+          "emotion": "sad",
+          "hook": "Jesus... the ache never fully left. 🩹",
           "slot": "morning (06-12 IST)",
           "duration": "<=55s"
         }
@@ -266,109 +266,109 @@
   "stall_rule": "Instagram reach < followers (88) = stalled, excluded from content learning",
   "scoring": "mean of Instagram and YouTube view percentiles where data exists",
   "content": {
-    "n_episodes": 16,
-    "both_platforms": 12,
-    "median_score": 0.447,
+    "n_episodes": 15,
+    "both_platforms": 11,
+    "median_score": 0.464,
     "by_dimension": {
       "emotion": {
         "hopeful": {
           "n": 6,
-          "median_score": 0.365
+          "median_score": 0.3965
         },
         "sad": {
           "n": 7,
-          "median_score": 0.406
+          "median_score": 0.443
         },
         "worried": {
-          "n": 3,
-          "median_score": 0.876
+          "n": 2,
+          "median_score": 0.725
         }
       },
       "character": {
         "boy": {
           "n": 8,
-          "median_score": 0.491
+          "median_score": 0.5285
         },
         "girl": {
-          "n": 8,
-          "median_score": 0.365
+          "n": 7,
+          "median_score": 0.329
         }
       },
       "hook_type": {
         "confession_statement": {
-          "n": 14,
-          "median_score": 0.447
+          "n": 13,
+          "median_score": 0.464
         },
         "statement": {
           "n": 2,
-          "median_score": 0.6015
+          "median_score": 0.6535
         }
       },
       "duration": {
         "56-60s": {
-          "n": 4,
-          "median_score": 0.632
+          "n": 3,
+          "median_score": 0.5
         },
         "<=55s": {
           "n": 12,
-          "median_score": 0.4165
+          "median_score": 0.4535
         }
       },
       "bible_book": {
         "1 Peter": {
           "n": 1,
-          "median_score": 0.133
+          "median_score": 0.143
         },
         "2 Peter": {
           "n": 1,
-          "median_score": 0.427
+          "median_score": 0.464
         },
         "Isaiah": {
           "n": 1,
-          "median_score": 0.124
+          "median_score": 0.136
         },
         "James": {
           "n": 1,
-          "median_score": 0.533
+          "median_score": 0.571
         },
         "Luke": {
           "n": 2,
-          "median_score": 0.174
+          "median_score": 0.1895
         },
         "Malachi": {
           "n": 1,
-          "median_score": 0.406
+          "median_score": 0.443
         },
         "Mark": {
           "n": 1,
-          "median_score": 0.955
+          "median_score": 0.95
         },
         "Micah": {
           "n": 1,
-          "median_score": 0.2
+          "median_score": 0.214
         },
         "Psalm": {
-          "n": 3,
-          "median_score": 0.797
+          "n": 2,
+          "median_score": 0.6819999999999999
         },
         "Revelation": {
           "n": 2,
-          "median_score": 0.7925
+          "median_score": 0.8360000000000001
         },
         "Titus": {
           "n": 1,
-          "median_score": 0.515
+          "median_score": 0.557
         },
         "Zephaniah": {
           "n": 1,
-          "median_score": 0.3
+          "median_score": 0.321
         }
       }
     },
     "top": [
       {
         "episode_id": "JR-0119",
-        "score": 0.955,
+        "score": 0.95,
         "views": {
           "instagram": 1377,
           "youtube": 798
@@ -377,7 +377,7 @@
       },
       {
         "episode_id": "JR-0127",
-        "score": 0.9,
+        "score": 0.929,
         "views": {
           "instagram": 1276,
           "youtube": 996
@@ -385,17 +385,8 @@
         "hook": "Jesus... I don't open the door anymore. 🔒"
       },
       {
-        "episode_id": "JR-0117",
-        "score": 0.876,
-        "views": {
-          "instagram": 1358,
-          "youtube": 723
-        },
-        "hook": "Jesus... I'm scared to rest because everything might fall apart."
-      },
-      {
         "episode_id": "JR-0122",
-        "score": 0.797,
+        "score": 0.864,
         "views": {
           "instagram": 1287,
           "youtube": 710
@@ -404,12 +395,20 @@
       },
       {
         "episode_id": "JR-0129",
-        "score": 0.685,
+        "score": 0.743,
         "views": {
           "instagram": 1223,
           "youtube": 551
         },
         "hook": "Jesus... I'm down to three-word prayers. 🙏"
+      },
+      {
+        "episode_id": "JR-0130",
+        "score": 0.571,
+        "views": {
+          "instagram": 1079
+        },
+        "hook": "Jesus... I planted it and nothing's sprouted. 🌱"
       }
     ]
   },
@@ -417,15 +416,14 @@
     "lean_towards": [],
     "avoid": [],
     "evidence_notes": [
-      "instagram slot medians: morning (06-12 IST) 590 (n=8), night (18-24 IST) 1144 (n=8)",
       "rules need n>=8 episodes per bucket; smaller buckets are reported only"
     ],
     "top_hooks_to_learn_from": [
       "JR-0119 score 0.95 (instagram 1377, youtube 798 views): Jesus... I skipped my prayer tonight. First time in months. 🕯️",
-      "JR-0127 score 0.90 (instagram 1276, youtube 996 views): Jesus... I don't open the door anymore. 🔒",
-      "JR-0117 score 0.88 (instagram 1358, youtube 723 views): Jesus... I'm scared to rest because everything might fall apart.",
-      "JR-0122 score 0.80 (instagram 1287, youtube 710 views): Jesus... it's 3 AM again and my heart is counting everything I don't have. 🌙",
-      "JR-0129 score 0.69 (instagram 1223, youtube 551 views): Jesus... I'm down to three-word prayers. 🙏"
+      "JR-0127 score 0.93 (instagram 1276, youtube 996 views): Jesus... I don't open the door anymore. 🔒",
+      "JR-0122 score 0.86 (instagram 1287, youtube 710 views): Jesus... it's 3 AM again and my heart is counting everything I don't have. 🌙",
+      "JR-0129 score 0.74 (instagram 1223, youtube 551 views): Jesus... I'm down to three-word prayers. 🙏",
+      "JR-0130 score 0.57 (instagram 1079 views): Jesus... I planted it and nothing's sprouted. 🌱"
     ]
   }
 }
