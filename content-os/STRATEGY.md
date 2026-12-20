@@ -163,11 +163,11 @@ engaged today. I smiled in every photo" — IG 2,251 views, 67 saves, 16 shares 
 ## Auto-computed learnings
 
 <!-- AUTO:START (rewritten by scripts/content_os/strategy.py) -->
-_Last computed 2026-12-20T12:02Z from Buffer analytics, last 28 days, posts at least 48h old._
+_Last computed 2026-12-20T17:15Z from Buffer analytics, last 28 days, posts at least 48h old._
 
-- **instagram**: n=15, median views 912, best 1377, saves per 1k reach 10.4, stalled 0 (excluded)
+- **instagram**: n=14, median views 853, best 1377, saves per 1k reach 10.6, stalled 0 (excluded)
 - **youtube**: n=11, median views 446, best 996, saves per 1k reach None, stalled 0 (excluded)
-- **episodes scored** (IG + YT percentile): 15, 11 with both platforms
+- **episodes scored** (IG + YT percentile): 14, 11 with both platforms
 
 **Lean towards** (authoring reads this):
 - not enough evidence yet
@@ -177,10 +177,10 @@ _Last computed 2026-12-20T12:02Z from Buffer analytics, last 28 days, posts at l
 
 **Hooks that travelled furthest (learn the shape, never copy the story):**
 - JR-0119 score 0.95 (instagram 1377, youtube 798 views): Jesus... I skipped my prayer tonight. First time in months. 🕯️
-- JR-0127 score 0.93 (instagram 1276, youtube 996 views): Jesus... I don't open the door anymore. 🔒
+- JR-0127 score 0.92 (instagram 1276, youtube 996 views): Jesus... I don't open the door anymore. 🔒
 - JR-0122 score 0.86 (instagram 1287, youtube 710 views): Jesus... it's 3 AM again and my heart is counting everything I don't have. 🌙
-- JR-0129 score 0.74 (instagram 1223, youtube 551 views): Jesus... I'm down to three-word prayers. 🙏
-- JR-0130 score 0.57 (instagram 1079 views): Jesus... I planted it and nothing's sprouted. 🌱
+- JR-0129 score 0.73 (instagram 1223, youtube 551 views): Jesus... I'm down to three-word prayers. 🙏
+- JR-0121 score 0.55 (instagram 1213, youtube 442 views): Jesus... I turned my hope off so it couldn't hurt me again. 🛡️
 
 **Evidence notes:**
 - rules need n>=8 episodes per bucket; smaller buckets are reported only
