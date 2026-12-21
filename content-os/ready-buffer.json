@@ -1,11 +1,10 @@
 {
-  "as_of": "2026-12-20T21:30:02.597291+00:00",
+  "as_of": "2026-12-21T02:30:01.483887+00:00",
   "target": 6,
   "ready_unscheduled": [],
   "scheduled_not_yet_published": [],
   "authored_in_pipeline": [],
   "upcoming_slots_unauthored": [
-    "JR-0133",
     "JR-0134",
     "JR-0135",
     "JR-0136",
@@ -36,7 +35,6 @@
     ]
   },
   "authoring_needed": [
-    "JR-0133",
     "JR-0134",
     "JR-0135",
     "JR-0136",
@@ -60,12 +58,12 @@
   "lane_gaps": [
     {
       "lane": "comment-replies",
-      "week_start": "2026-12-14",
+      "week_start": "2026-12-21",
       "file": "content-os/series/comment-replies.json"
     },
     {
       "lane": "comment-replies",
-      "week_start": "2026-12-21",
+      "week_start": "2026-12-28",
       "file": "content-os/series/comment-replies.json"
     },
     {
@@ -74,9 +72,9 @@
       "file": "content-os/series/family-pressure.json"
     },
     {
-      "lane": "subtitles-hi",
-      "week_start": "2026-12-14",
-      "file": "content-os/series/subtitles-hi.json"
+      "lane": "family-pressure",
+      "week_start": "2026-12-28",
+      "file": "content-os/series/family-pressure.json"
     },
     {
       "lane": "subtitles-hi",
@@ -84,13 +82,18 @@
       "file": "content-os/series/subtitles-hi.json"
     },
     {
+      "lane": "subtitles-hi",
+      "week_start": "2026-12-28",
+      "file": "content-os/series/subtitles-hi.json"
+    },
+    {
       "lane": "subtitles-ta",
-      "week_start": "2026-12-14",
+      "week_start": "2026-12-21",
       "file": "content-os/series/subtitles-ta.json"
     },
     {
       "lane": "subtitles-ta",
-      "week_start": "2026-12-21",
+      "week_start": "2026-12-28",
       "file": "content-os/series/subtitles-ta.json"
     }
   ],
