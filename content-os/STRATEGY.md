@@ -163,11 +163,11 @@ engaged today. I smiled in every photo" — IG 2,251 views, 67 saves, 16 shares 
 ## Auto-computed learnings
 
 <!-- AUTO:START (rewritten by scripts/content_os/strategy.py) -->
-_Last computed 2026-12-21T05:27Z from Buffer analytics, last 28 days, posts at least 48h old._
+_Last computed 2026-12-21T15:00Z from Buffer analytics, last 28 days, posts at least 48h old._
 
-- **instagram**: n=13, median views 627, best 1377, saves per 1k reach 10.8, stalled 0 (excluded)
-- **youtube**: n=10, median views 444, best 798, saves per 1k reach None, stalled 0 (excluded)
-- **episodes scored** (IG + YT percentile): 13, 10 with both platforms
+- **instagram**: n=12, median views 618, best 1287, saves per 1k reach 10.8, stalled 0 (excluded)
+- **youtube**: n=9, median views 442, best 710, saves per 1k reach None, stalled 0 (excluded)
+- **episodes scored** (IG + YT percentile): 12, 9 with both platforms
 
 **Lean towards** (authoring reads this):
 - not enough evidence yet
@@ -176,11 +176,11 @@ _Last computed 2026-12-21T05:27Z from Buffer analytics, last 28 days, posts at l
 - nothing with enough evidence
 
 **Hooks that travelled furthest (learn the shape, never copy the story):**
-- JR-0119 score 1.00 (instagram 1377, youtube 798 views): Jesus... I skipped my prayer tonight. First time in months. 🕯️
-- JR-0122 score 0.90 (instagram 1287, youtube 710 views): Jesus... it's 3 AM again and my heart is counting everything I don't have. 🌙
-- JR-0129 score 0.81 (instagram 1223, youtube 551 views): Jesus... I'm down to three-word prayers. 🙏
-- JR-0121 score 0.60 (instagram 1213, youtube 442 views): Jesus... I turned my hope off so it couldn't hurt me again. 🛡️
-- JR-0130 score 0.58 (instagram 1079 views): Jesus... I planted it and nothing's sprouted. 🌱
+- JR-0122 score 1.00 (instagram 1287, youtube 710 views): Jesus... it's 3 AM again and my heart is counting everything I don't have. 🌙
+- JR-0129 score 0.89 (instagram 1223, youtube 551 views): Jesus... I'm down to three-word prayers. 🙏
+- JR-0121 score 0.66 (instagram 1213, youtube 442 views): Jesus... I turned my hope off so it couldn't hurt me again. 🛡️
+- JR-0130 score 0.64 (instagram 1079 views): Jesus... I planted it and nothing's sprouted. 🌱
+- JR-0132 score 0.58 (instagram 627, youtube 446 views): Jesus... I've prayed for my brother for years. 🙏
 
 **Evidence notes:**
 - rules need n>=8 episodes per bucket; smaller buckets are reported only

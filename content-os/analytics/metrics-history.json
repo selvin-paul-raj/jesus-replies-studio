@@ -14393,6 +14393,17 @@
         },
         "observed_age_hours": 27.2,
         "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      },
+      "72h": {
+        "metrics": {
+          "views": 62,
+          "reach": 52,
+          "comments": 0,
+          "engagementRate": 0,
+          "reactions": 0
+        },
+        "observed_age_hours": 78.3,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
       }
     }
   },
@@ -14447,6 +14458,24 @@
     "episode_id": null,
     "platform": "instagram",
     "sent_at": "2026-12-20T08:42:39.393Z",
+    "checkpoints": {
+      "24h": {
+        "metrics": {
+          "views": 65,
+          "reach": 52,
+          "comments": 0,
+          "engagementRate": 0,
+          "reactions": 0
+        },
+        "observed_age_hours": 30.3,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      }
+    }
+  },
+  "instagram:6b28f1c92dddbb00939d5e40": {
+    "episode_id": null,
+    "platform": "instagram",
+    "sent_at": "2026-12-21T09:33:09.840Z",
     "checkpoints": {}
   }
 }
