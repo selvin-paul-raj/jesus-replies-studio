@@ -163,24 +163,24 @@ engaged today. I smiled in every photo" — IG 2,251 views, 67 saves, 16 shares 
 ## Auto-computed learnings
 
 <!-- AUTO:START (rewritten by scripts/content_os/strategy.py) -->
-_Last computed 2026-12-22T04:05Z from Buffer analytics, last 28 days, posts at least 48h old._
+_Last computed 2026-12-23T03:31Z from Buffer analytics, last 28 days, posts at least 48h old._
 
-- **instagram**: n=11, median views 627, best 1287, saves per 1k reach 10.8, stalled 0 (excluded)
-- **youtube**: n=8, median views 444, best 710, saves per 1k reach None, stalled 0 (excluded)
-- **episodes scored** (IG + YT percentile): 11, 8 with both platforms
+- **instagram**: n=9, median views 627, best 1288, saves per 1k reach 10.8, stalled 0 (excluded)
+- **youtube**: n=7, median views 446, best 710, saves per 1k reach None, stalled 0 (excluded)
+- **episodes scored** (IG + YT percentile): 9, 7 with both platforms
 
 **Lean towards** (authoring reads this):
 - not enough evidence yet
 
 **Avoid / de-emphasise:**
-- hook_type=confession_statement (episode score 0.35 vs 0.54, n=9, IG+YT percentile)
+- nothing with enough evidence
 
 **Hooks that travelled furthest (learn the shape, never copy the story):**
-- JR-0122 score 1.00 (instagram 1287, youtube 710 views): Jesus... it's 3 AM again and my heart is counting everything I don't have. 🌙
-- JR-0129 score 0.88 (instagram 1223, youtube 551 views): Jesus... I'm down to three-word prayers. 🙏
-- JR-0121 score 0.61 (instagram 1213, youtube 442 views): Jesus... I turned my hope off so it couldn't hurt me again. 🛡️
-- JR-0130 score 0.60 (instagram 1079 views): Jesus... I planted it and nothing's sprouted. 🌱
-- JR-0131 score 0.56 (instagram 572, youtube 514 views): Jesus... the ache never fully left. 🩹
+- JR-0122 score 1.00 (instagram 1288, youtube 710 views): Jesus... it's 3 AM again and my heart is counting everything I don't have. 🌙
+- JR-0129 score 0.85 (instagram 1224, youtube 551 views): Jesus... I'm down to three-word prayers. 🙏
+- JR-0130 score 0.62 (instagram 1079 views): Jesus... I planted it and nothing's sprouted. 🌱
+- JR-0131 score 0.52 (instagram 572, youtube 514 views): Jesus... the ache never fully left. 🩹
+- JR-0132 score 0.50 (instagram 627, youtube 446 views): Jesus... I've prayed for my brother for years. 🙏
 
 **Evidence notes:**
 - rules need n>=8 episodes per bucket; smaller buckets are reported only
