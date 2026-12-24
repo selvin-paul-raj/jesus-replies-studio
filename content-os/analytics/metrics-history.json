@@ -14408,6 +14408,17 @@
         },
         "observed_age_hours": 75.2,
         "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      },
+      "168h": {
+        "metrics": {
+          "views": 45,
+          "reach": 44,
+          "comments": 0,
+          "engagementRate": 0,
+          "reactions": 0
+        },
+        "observed_age_hours": 172.9,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
       }
     }
   },
@@ -14465,6 +14476,17 @@
           "reactions": 0
         },
         "observed_age_hours": 75.2,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      },
+      "168h": {
+        "metrics": {
+          "views": 46,
+          "reach": 46,
+          "comments": 0,
+          "engagementRate": 0,
+          "reactions": 0
+        },
+        "observed_age_hours": 172.9,
         "note": "first snapshot after the checkpoint; exact-time capture not possible"
       }
     }
@@ -14542,6 +14564,17 @@
         },
         "observed_age_hours": 42.0,
         "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      },
+      "72h": {
+        "metrics": {
+          "views": 57,
+          "reach": 51,
+          "comments": 0,
+          "engagementRate": 0,
+          "reactions": 0
+        },
+        "observed_age_hours": 76.2,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
       }
     }
   },
@@ -14567,6 +14600,24 @@
     "episode_id": null,
     "platform": "instagram",
     "sent_at": "2026-12-23T09:08:24.964Z",
+    "checkpoints": {
+      "24h": {
+        "metrics": {
+          "views": 37,
+          "reach": 34,
+          "comments": 0,
+          "engagementRate": 3.03,
+          "reactions": 1
+        },
+        "observed_age_hours": 28.6,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      }
+    }
+  },
+  "instagram:6b2ce230b187c1e57cae5f20": {
+    "episode_id": null,
+    "platform": "instagram",
+    "sent_at": "2026-12-24T09:15:38.529Z",
     "checkpoints": {}
   }
 }
