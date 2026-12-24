@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-24T13:43:54.166615+00:00",
+  "as_of": "2026-12-24T22:47:48.314082+00:00",
   "window_days": 28,
   "min_n": 8,
   "platforms": {
     "instagram": {
-      "n": 7,
+      "n": 6,
       "n_stalled": 0,
       "stalled": [],
       "stall_rate": 0.0,
-      "median_views": 627,
+      "median_views": 599.5,
       "max_views": 1224,
-      "saves_per_1k_reach_median": 10.8,
+      "saves_per_1k_reach_median": 10.6,
       "avg_watch_time_available": true,
       "by_dimension": {
         "slot": {
@@ -19,8 +19,8 @@
             "median_views": 572
           },
           "night (18-24 IST)": {
-            "n": 4,
-            "median_views": 853.0
+            "n": 3,
+            "median_views": 627
           }
         }
       },
@@ -34,17 +34,6 @@
           "emotion": "hopeful",
           "hook": "Jesus... I'm down to three-word prayers. 🙏",
           "slot": "morning (06-12 IST)",
-          "duration": "<=55s"
-        },
-        {
-          "episode_id": "JR-0123",
-          "views": 1212,
-          "saves": 18,
-          "shares": 2,
-          "theme": "she feels like the extra in everyone else's story, seated at every table but talked around instead of to",
-          "emotion": "sad",
-          "hook": "Jesus... I feel like the extra in everyone else's story. 🎬",
-          "slot": "night (18-24 IST)",
           "duration": "<=55s"
         },
         {
@@ -77,6 +66,17 @@
           "theme": "he has carried an old ache all year, coping through his days but having downsized what he expects a new morning to change",
           "emotion": "sad",
           "hook": "Jesus... the ache never fully left. 🩹",
+          "slot": "morning (06-12 IST)",
+          "duration": "<=55s"
+        },
+        {
+          "episode_id": "JR-0125",
+          "views": 425,
+          "saves": 7,
+          "shares": 1,
+          "theme": "she buried her hope this year and stopped asking, convinced the grief of it was the end of the story",
+          "emotion": "sad",
+          "hook": "Jesus... I buried my hope this year. 🪦",
           "slot": "morning (06-12 IST)",
           "duration": "<=55s"
         }
@@ -130,11 +130,11 @@
       ]
     },
     "youtube": {
-      "n": 5,
+      "n": 4,
       "n_stalled": 0,
       "stalled": [],
       "stall_rate": 0.0,
-      "median_views": 446,
+      "median_views": 480.0,
       "max_views": 551,
       "saves_per_1k_reach_median": null,
       "avg_watch_time_available": false,
@@ -145,8 +145,8 @@
             "median_views": 532.5
           },
           "night (18-24 IST)": {
-            "n": 3,
-            "median_views": 296
+            "n": 2,
+            "median_views": 371.0
           }
         }
       },
@@ -194,29 +194,9 @@
           "hook": "Jesus... I keep waiting to deserve the light. 🌅",
           "slot": "night (18-24 IST)",
           "duration": "<=55s"
-        },
-        {
-          "episode_id": "JR-0123",
-          "views": 211,
-          "saves": null,
-          "shares": null,
-          "theme": "she feels like the extra in everyone else's story, seated at every table but talked around instead of to",
-          "emotion": "sad",
-          "hook": "Jesus... I feel like the extra in everyone else's story. 🎬",
-          "slot": "night (18-24 IST)",
-          "duration": "<=55s"
         }
       ],
       "bottom": [
-        {
-          "episode_id": "JR-0123",
-          "views": 211,
-          "theme": "she feels like the extra in everyone else's story, seated at every table but talked around instead of to",
-          "emotion": "sad",
-          "hook": "Jesus... I feel like the extra in everyone else's story. 🎬",
-          "slot": "night (18-24 IST)",
-          "duration": "<=55s"
-        },
         {
           "episode_id": "JR-0128",
           "views": 296,
@@ -266,74 +246,70 @@
   "stall_rule": "Instagram reach < followers (88) = stalled, excluded from content learning",
   "scoring": "mean of Instagram and YouTube view percentiles where data exists",
   "content": {
-    "n_episodes": 7,
-    "both_platforms": 5,
+    "n_episodes": 6,
+    "both_platforms": 4,
     "median_score": 0.5,
     "by_dimension": {
       "emotion": {
         "hopeful": {
           "n": 3,
-          "median_score": 0.667
+          "median_score": 0.8
         },
         "sad": {
-          "n": 4,
-          "median_score": 0.292
+          "n": 3,
+          "median_score": 0.2
         }
       },
       "character": {
         "boy": {
           "n": 2,
-          "median_score": 0.771
+          "median_score": 0.7665
         },
         "girl": {
-          "n": 5,
-          "median_score": 0.417
+          "n": 4,
+          "median_score": 0.3335
         }
       },
       "hook_type": {
         "confession_statement": {
-          "n": 6,
-          "median_score": 0.4585
+          "n": 5,
+          "median_score": 0.467
         },
         "statement": {
           "n": 1,
-          "median_score": 0.542
+          "median_score": 0.533
         }
       },
       "duration": {
         "<=55s": {
-          "n": 7,
+          "n": 6,
           "median_score": 0.5
         }
       },
       "bible_book": {
         "1 Peter": {
           "n": 1,
-          "median_score": 0.167
+          "median_score": 0.2
         },
         "2 Peter": {
           "n": 1,
-          "median_score": 0.5
+          "median_score": 0.467
         },
         "James": {
           "n": 1,
-          "median_score": 0.667
+          "median_score": 0.8
         },
         "Luke": {
           "n": 1,
-          "median_score": 0.125
+          "median_score": 0.0
         },
         "Malachi": {
           "n": 1,
-          "median_score": 0.542
+          "median_score": 0.533
         },
         "Revelation": {
           "n": 1,
           "median_score": 1.0
-        },
-        "Zephaniah": {
-          "n": 1,
-          "median_score": 0.417
         }
       }
     },
@@ -349,7 +325,7 @@
       },
       {
         "episode_id": "JR-0130",
-        "score": 0.667,
+        "score": 0.8,
         "views": {
           "instagram": 1079
         },
@@ -357,7 +333,7 @@
       },
       {
         "episode_id": "JR-0131",
-        "score": 0.542,
+        "score": 0.533,
         "views": {
           "instagram": 572,
           "youtube": 514
@@ -366,7 +342,7 @@
       },
       {
         "episode_id": "JR-0132",
-        "score": 0.5,
+        "score": 0.467,
         "views": {
           "instagram": 627,
           "youtube": 446
@@ -374,13 +350,12 @@
         "hook": "Jesus... I've prayed for my brother for years. 🙏"
       },
       {
-        "episode_id": "JR-0123",
-        "score": 0.417,
+        "episode_id": "JR-0125",
+        "score": 0.2,
         "views": {
-          "instagram": 1212,
-          "youtube": 211
+          "instagram": 425
         },
-        "hook": "Jesus... I feel like the extra in everyone else's story. 🎬"
+        "hook": "Jesus... I buried my hope this year. 🪦"
       }
     ]
   },
@@ -392,10 +367,10 @@
     ],
     "top_hooks_to_learn_from": [
       "JR-0129 score 1.00 (instagram 1224, youtube 551 views): Jesus... I'm down to three-word prayers. 🙏",
-      "JR-0130 score 0.67 (instagram 1079 views): Jesus... I planted it and nothing's sprouted. 🌱",
-      "JR-0131 score 0.54 (instagram 572, youtube 514 views): Jesus... the ache never fully left. 🩹",
-      "JR-0132 score 0.50 (instagram 627, youtube 446 views): Jesus... I've prayed for my brother for years. 🙏",
-      "JR-0123 score 0.42 (instagram 1212, youtube 211 views): Jesus... I feel like the extra in everyone else's story. 🎬"
+      "JR-0130 score 0.80 (instagram 1079 views): Jesus... I planted it and nothing's sprouted. 🌱",
+      "JR-0131 score 0.53 (instagram 572, youtube 514 views): Jesus... the ache never fully left. 🩹",
+      "JR-0132 score 0.47 (instagram 627, youtube 446 views): Jesus... I've prayed for my brother for years. 🙏",
+      "JR-0125 score 0.20 (instagram 425 views): Jesus... I buried my hope this year. 🪦"
     ]
   }
 }
