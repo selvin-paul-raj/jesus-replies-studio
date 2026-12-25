@@ -163,11 +163,11 @@ engaged today. I smiled in every photo" — IG 2,251 views, 67 saves, 16 shares 
 ## Auto-computed learnings
 
 <!-- AUTO:START (rewritten by scripts/content_os/strategy.py) -->
-_Last computed 2026-12-24T22:47Z from Buffer analytics, last 28 days, posts at least 48h old._
+_Last computed 2026-12-25T03:19Z from Buffer analytics, last 28 days, posts at least 48h old._
 
-- **instagram**: n=6, median views 600, best 1224, saves per 1k reach 10.6, stalled 0 (excluded)
-- **youtube**: n=4, median views 480, best 551, saves per 1k reach None, stalled 0 (excluded)
-- **episodes scored** (IG + YT percentile): 6, 4 with both platforms
+- **instagram**: n=5, median views 627, best 1224, saves per 1k reach 10.4, stalled 0 (excluded)
+- **youtube**: n=4, median views 481, best 552, saves per 1k reach None, stalled 0 (excluded)
+- **episodes scored** (IG + YT percentile): 5, 4 with both platforms
 
 **Lean towards** (authoring reads this):
 - not enough evidence yet
@@ -176,11 +176,11 @@ _Last computed 2026-12-24T22:47Z from Buffer analytics, last 28 days, posts at l
 - nothing with enough evidence
 
 **Hooks that travelled furthest (learn the shape, never copy the story):**
-- JR-0129 score 1.00 (instagram 1224, youtube 551 views): Jesus... I'm down to three-word prayers. 🙏
-- JR-0130 score 0.80 (instagram 1079 views): Jesus... I planted it and nothing's sprouted. 🌱
-- JR-0131 score 0.53 (instagram 572, youtube 514 views): Jesus... the ache never fully left. 🩹
-- JR-0132 score 0.47 (instagram 627, youtube 446 views): Jesus... I've prayed for my brother for years. 🙏
-- JR-0125 score 0.20 (instagram 425 views): Jesus... I buried my hope this year. 🪦
+- JR-0129 score 1.00 (instagram 1224, youtube 552 views): Jesus... I'm down to three-word prayers. 🙏
+- JR-0130 score 0.75 (instagram 1079 views): Jesus... I planted it and nothing's sprouted. 🌱
+- JR-0131 score 0.46 (instagram 572, youtube 515 views): Jesus... the ache never fully left. 🩹
+- JR-0132 score 0.42 (instagram 627, youtube 447 views): Jesus... I've prayed for my brother for years. 🙏
+- JR-0128 score 0.00 (instagram 285, youtube 297 views): Jesus... I keep waiting to deserve the light. 🌅
 
 **Evidence notes:**
 - rules need n>=8 episodes per bucket; smaller buckets are reported only
