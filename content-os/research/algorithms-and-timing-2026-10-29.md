@@ -64,3 +64,10 @@ YouTube (n=64):
 - YouTube: no new Shorts ranking change; counting from frame one (engaged views) unchanged.
 - Rules: R1-R15 unchanged; nothing official contradicts them.
 - Timing (EXP-005, n>=10): IG 08:00 1249 (n=26), 19:30 1214 (n=28, 0.89x control). YT 08:00 812.5 (n=26), 19:30 488 (n=26, 0.799x control) -> revert rule triggers for YouTube only; per-platform slots unsupported, recommendation recorded. Next read 2026-12-26.
+
+## Review 2026-12-26
+- 2026-12-02 Instagram unlabeled realistic AI content ineligible for recommendations (already logged 12-12); label itself not penalized. We keep isAiGenerated: true. https://creators.instagram.com/blog/evolving-our-approach-to-labeling-ai-generated-content
+- 2026-12-04 YouTube prioritizes human-made music and limits low-quality AI tracks in recommendations; not relevant to our Shorts ranking (via https://reachbrief.com/articles/instagram-can-hide-all-ai-content-without-a-label-from-recommendations).
+- Creators report a Shorts traffic drop since 5-8 Dec with no YouTube confirmation (https://support.google.com/youtube/thread/481552014, via https://monalradar.com/blog/youtube-algorithm-changes). Unconfirmed, but matches our channel-wide YT dip (08:00 also fell), so the YT 19:30 reading is partly confounded.
+- No new official ranking change; R1-R15 unchanged.
+- Timing (EXP-005): IG 08:00 1224 (n=23), 19:30 1210 (n=24, 0.89x); YT 08:00 812.5 (n=26), 19:30 488 (n=26, 0.799x). Same as 12-12. Next read 2027-01-09.
