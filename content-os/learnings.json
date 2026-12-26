@@ -1,16 +1,16 @@
 {
-  "as_of": "2026-12-26T12:53:35.868791+00:00",
+  "as_of": "2026-12-26T21:43:42.009852+00:00",
   "window_days": 28,
   "min_n": 8,
   "platforms": {
     "instagram": {
-      "n": 3,
+      "n": 2,
       "n_stalled": 0,
       "stalled": [],
       "stall_rate": 0.0,
-      "median_views": 627,
-      "max_views": 1079,
-      "saves_per_1k_reach_median": 10.4,
+      "median_views": 599.5,
+      "max_views": 627,
+      "saves_per_1k_reach_median": 8.3,
       "avg_watch_time_available": true,
       "by_dimension": {
         "slot": {
@@ -19,23 +19,12 @@
             "median_views": 572
           },
           "night (18-24 IST)": {
-            "n": 2,
-            "median_views": 853.0
+            "n": 1,
+            "median_views": 627
           }
         }
       },
       "top": [
-        {
-          "episode_id": "JR-0130",
-          "views": 1079,
-          "saves": 10,
-          "shares": 1,
-          "theme": "she planted something months ago and keeps digging to check on it, convinced quiet soil means nothing is happening",
-          "emotion": "hopeful",
-          "hook": "Jesus... I planted it and nothing's sprouted. 🌱",
-          "slot": "night (18-24 IST)",
-          "duration": "<=55s"
-        },
         {
           "episode_id": "JR-0132",
           "views": 627,
@@ -75,15 +64,6 @@
           "theme": "she has prayed for her brother's comeback for years and hears only 'not yet', not knowing the wait itself is mercy for him",
           "emotion": "hopeful",
           "hook": "Jesus... I've prayed for my brother for years. 🙏",
-          "slot": "night (18-24 IST)",
-          "duration": "<=55s"
-        },
-        {
-          "episode_id": "JR-0130",
-          "views": 1079,
-          "theme": "she planted something months ago and keeps digging to check on it, convinced quiet soil means nothing is happening",
-          "emotion": "hopeful",
-          "hook": "Jesus... I planted it and nothing's sprouted. 🌱",
           "slot": "night (18-24 IST)",
           "duration": "<=55s"
         }
@@ -166,14 +146,14 @@
   "stall_rule": "Instagram reach < followers (88) = stalled, excluded from content learning",
   "scoring": "mean of Instagram and YouTube view percentiles where data exists",
   "content": {
-    "n_episodes": 3,
+    "n_episodes": 2,
     "both_platforms": 2,
     "median_score": 0.5,
     "by_dimension": {
       "emotion": {
         "hopeful": {
-          "n": 2,
-          "median_score": 0.625
+          "n": 1,
+          "median_score": 0.5
         },
         "sad": {
           "n": 1,
@@ -186,14 +166,14 @@
           "median_score": 0.5
         },
         "girl": {
-          "n": 2,
-          "median_score": 0.625
+          "n": 1,
+          "median_score": 0.5
         }
       },
       "hook_type": {
         "confession_statement": {
-          "n": 2,
-          "median_score": 0.625
+          "n": 1,
+          "median_score": 0.5
         },
         "statement": {
           "n": 1,
@@ -202,18 +182,14 @@
       },
       "duration": {
         "<=55s": {
-          "n": 3,
+          "n": 2,
           "median_score": 0.5
         }
       },
       "bible_book": {
         "2 Peter": {
           "n": 1,
-          "median_score": 0.25
-        },
-        "James": {
-          "n": 1,
-          "median_score": 1.0
+          "median_score": 0.5
         },
         "Malachi": {
           "n": 1,
@@ -223,12 +199,13 @@
     },
     "top": [
       {
-        "episode_id": "JR-0130",
-        "score": 1.0,
+        "episode_id": "JR-0132",
+        "score": 0.5,
         "views": {
-          "instagram": 1079
+          "instagram": 627,
+          "youtube": 447
         },
-        "hook": "Jesus... I planted it and nothing's sprouted. 🌱"
+        "hook": "Jesus... I've prayed for my brother for years. 🙏"
       },
       {
         "episode_id": "JR-0131",
@@ -238,15 +215,6 @@
           "youtube": 515
         },
         "hook": "Jesus... the ache never fully left. 🩹"
-      },
-      {
-        "episode_id": "JR-0132",
-        "score": 0.25,
-        "views": {
-          "instagram": 627,
-          "youtube": 447
-        },
-        "hook": "Jesus... I've prayed for my brother for years. 🙏"
       }
     ]
   },
@@ -257,9 +225,8 @@
       "rules need n>=8 episodes per bucket; smaller buckets are reported only"
     ],
     "top_hooks_to_learn_from": [
-      "JR-0130 score 1.00 (instagram 1079 views): Jesus... I planted it and nothing's sprouted. 🌱",
-      "JR-0131 score 0.50 (instagram 572, youtube 515 views): Jesus... the ache never fully left. 🩹",
-      "JR-0132 score 0.25 (instagram 627, youtube 447 views): Jesus... I've prayed for my brother for years. 🙏"
+      "JR-0132 score 0.50 (instagram 627, youtube 447 views): Jesus... I've prayed for my brother for years. 🙏",
+      "JR-0131 score 0.50 (instagram 572, youtube 515 views): Jesus... the ache never fully left. 🩹"
     ]
   }
 }
