@@ -1,22 +1,22 @@
 {
-  "as_of": "2026-12-25T22:47:59.573049+00:00",
+  "as_of": "2026-12-26T03:16:42.657721+00:00",
   "window_days": 28,
   "min_n": 8,
   "platforms": {
     "instagram": {
-      "n": 4,
+      "n": 3,
       "n_stalled": 0,
       "stalled": [],
       "stall_rate": 0.0,
-      "median_views": 853.0,
-      "max_views": 1224,
-      "saves_per_1k_reach_median": 10.6,
+      "median_views": 627,
+      "max_views": 1079,
+      "saves_per_1k_reach_median": 10.4,
       "avg_watch_time_available": true,
       "by_dimension": {
         "slot": {
           "morning (06-12 IST)": {
-            "n": 2,
-            "median_views": 898.0
+            "n": 1,
+            "median_views": 572
           },
           "night (18-24 IST)": {
             "n": 2,
@@ -25,17 +25,6 @@
         }
       },
       "top": [
-        {
-          "episode_id": "JR-0129",
-          "views": 1224,
-          "saves": 18,
-          "shares": 2,
-          "theme": "his words ran out months ago and the only prayer he can still say is the Bible's last, three words long",
-          "emotion": "hopeful",
-          "hook": "Jesus... I'm down to three-word prayers. 🙏",
-          "slot": "morning (06-12 IST)",
-          "duration": "<=55s"
-        },
         {
           "episode_id": "JR-0130",
           "views": 1079,
@@ -97,32 +86,23 @@
           "hook": "Jesus... I planted it and nothing's sprouted. 🌱",
           "slot": "night (18-24 IST)",
           "duration": "<=55s"
-        },
-        {
-          "episode_id": "JR-0129",
-          "views": 1224,
-          "theme": "his words ran out months ago and the only prayer he can still say is the Bible's last, three words long",
-          "emotion": "hopeful",
-          "hook": "Jesus... I'm down to three-word prayers. 🙏",
-          "slot": "morning (06-12 IST)",
-          "duration": "<=55s"
         }
       ]
     },
     "youtube": {
-      "n": 3,
+      "n": 2,
       "n_stalled": 0,
       "stalled": [],
       "stall_rate": 0.0,
-      "median_views": 515,
-      "max_views": 552,
+      "median_views": 481.0,
+      "max_views": 515,
       "saves_per_1k_reach_median": null,
       "avg_watch_time_available": false,
       "by_dimension": {
         "slot": {
           "morning (06-12 IST)": {
-            "n": 2,
-            "median_views": 533.5
+            "n": 1,
+            "median_views": 515
           },
           "night (18-24 IST)": {
             "n": 1,
@@ -131,17 +111,6 @@
         }
       },
       "top": [
-        {
-          "episode_id": "JR-0129",
-          "views": 552,
-          "saves": null,
-          "shares": null,
-          "theme": "his words ran out months ago and the only prayer he can still say is the Bible's last, three words long",
-          "emotion": "hopeful",
-          "hook": "Jesus... I'm down to three-word prayers. 🙏",
-          "slot": "morning (06-12 IST)",
-          "duration": "<=55s"
-        },
         {
           "episode_id": "JR-0131",
           "views": 515,
@@ -183,15 +152,6 @@
           "hook": "Jesus... the ache never fully left. 🩹",
           "slot": "morning (06-12 IST)",
           "duration": "<=55s"
-        },
-        {
-          "episode_id": "JR-0129",
-          "views": 552,
-          "theme": "his words ran out months ago and the only prayer he can still say is the Bible's last, three words long",
-          "emotion": "hopeful",
-          "hook": "Jesus... I'm down to three-word prayers. 🙏",
-          "slot": "morning (06-12 IST)",
-          "duration": "<=55s"
         }
       ]
     }
@@ -206,78 +166,65 @@
   "stall_rule": "Instagram reach < followers (88) = stalled, excluded from content learning",
   "scoring": "mean of Instagram and YouTube view percentiles where data exists",
   "content": {
-    "n_episodes": 4,
-    "both_platforms": 3,
-    "median_score": 0.4585,
+    "n_episodes": 3,
+    "both_platforms": 2,
+    "median_score": 0.5,
     "by_dimension": {
       "emotion": {
         "hopeful": {
-          "n": 3,
-          "median_score": 0.667
+          "n": 2,
+          "median_score": 0.625
         },
         "sad": {
           "n": 1,
-          "median_score": 0.25
+          "median_score": 0.5
         }
       },
       "character": {
         "boy": {
-          "n": 2,
-          "median_score": 0.625
+          "n": 1,
+          "median_score": 0.5
         },
         "girl": {
           "n": 2,
-          "median_score": 0.41700000000000004
+          "median_score": 0.625
         }
       },
       "hook_type": {
         "confession_statement": {
-          "n": 3,
-          "median_score": 0.667
+          "n": 2,
+          "median_score": 0.625
         },
         "statement": {
           "n": 1,
-          "median_score": 0.25
+          "median_score": 0.5
         }
       },
       "duration": {
         "<=55s": {
-          "n": 4,
-          "median_score": 0.4585
+          "n": 3,
+          "median_score": 0.5
         }
       },
       "bible_book": {
         "2 Peter": {
           "n": 1,
-          "median_score": 0.167
+          "median_score": 0.25
         },
         "James": {
           "n": 1,
-          "median_score": 0.667
+          "median_score": 1.0
         },
         "Malachi": {
           "n": 1,
-          "median_score": 0.25
-        },
-        "Revelation": {
-          "n": 1,
-          "median_score": 1.0
+          "median_score": 0.5
         }
       }
     },
     "top": [
       {
-        "episode_id": "JR-0129",
-        "score": 1.0,
-        "views": {
-          "instagram": 1224,
-          "youtube": 552
-        },
-        "hook": "Jesus... I'm down to three-word prayers. 🙏"
-      },
-      {
         "episode_id": "JR-0130",
-        "score": 0.667,
+        "score": 1.0,
         "views": {
           "instagram": 1079
         },
@@ -285,7 +232,7 @@
       },
       {
         "episode_id": "JR-0131",
-        "score": 0.25,
+        "score": 0.5,
         "views": {
           "instagram": 572,
           "youtube": 515
@@ -294,7 +241,7 @@
       },
       {
         "episode_id": "JR-0132",
-        "score": 0.167,
+        "score": 0.25,
         "views": {
           "instagram": 627,
           "youtube": 447
@@ -310,10 +257,9 @@
       "rules need n>=8 episodes per bucket; smaller buckets are reported only"
     ],
     "top_hooks_to_learn_from": [
-      "JR-0129 score 1.00 (instagram 1224, youtube 552 views): Jesus... I'm down to three-word prayers. 🙏",
-      "JR-0130 score 0.67 (instagram 1079 views): Jesus... I planted it and nothing's sprouted. 🌱",
-      "JR-0131 score 0.25 (instagram 572, youtube 515 views): Jesus... the ache never fully left. 🩹",
-      "JR-0132 score 0.17 (instagram 627, youtube 447 views): Jesus... I've prayed for my brother for years. 🙏"
+      "JR-0130 score 1.00 (instagram 1079 views): Jesus... I planted it and nothing's sprouted. 🌱",
+      "JR-0131 score 0.50 (instagram 572, youtube 515 views): Jesus... the ache never fully left. 🩹",
+      "JR-0132 score 0.25 (instagram 627, youtube 447 views): Jesus... I've prayed for my brother for years. 🙏"
     ]
   }
 }

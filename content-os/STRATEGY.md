@@ -163,11 +163,11 @@ engaged today. I smiled in every photo" — IG 2,251 views, 67 saves, 16 shares 
 ## Auto-computed learnings
 
 <!-- AUTO:START (rewritten by scripts/content_os/strategy.py) -->
-_Last computed 2026-12-25T22:47Z from Buffer analytics, last 28 days, posts at least 48h old._
+_Last computed 2026-12-26T03:16Z from Buffer analytics, last 28 days, posts at least 48h old._
 
-- **instagram**: n=4, median views 853, best 1224, saves per 1k reach 10.6, stalled 0 (excluded)
-- **youtube**: n=3, median views 515, best 552, saves per 1k reach None, stalled 0 (excluded)
-- **episodes scored** (IG + YT percentile): 4, 3 with both platforms
+- **instagram**: n=3, median views 627, best 1079, saves per 1k reach 10.4, stalled 0 (excluded)
+- **youtube**: n=2, median views 481, best 515, saves per 1k reach None, stalled 0 (excluded)
+- **episodes scored** (IG + YT percentile): 3, 2 with both platforms
 
 **Lean towards** (authoring reads this):
 - not enough evidence yet
@@ -176,10 +176,9 @@ _Last computed 2026-12-25T22:47Z from Buffer analytics, last 28 days, posts at l
 - nothing with enough evidence
 
 **Hooks that travelled furthest (learn the shape, never copy the story):**
-- JR-0129 score 1.00 (instagram 1224, youtube 552 views): Jesus... I'm down to three-word prayers. 🙏
-- JR-0130 score 0.67 (instagram 1079 views): Jesus... I planted it and nothing's sprouted. 🌱
-- JR-0131 score 0.25 (instagram 572, youtube 515 views): Jesus... the ache never fully left. 🩹
-- JR-0132 score 0.17 (instagram 627, youtube 447 views): Jesus... I've prayed for my brother for years. 🙏
+- JR-0130 score 1.00 (instagram 1079 views): Jesus... I planted it and nothing's sprouted. 🌱
+- JR-0131 score 0.50 (instagram 572, youtube 515 views): Jesus... the ache never fully left. 🩹
+- JR-0132 score 0.25 (instagram 627, youtube 447 views): Jesus... I've prayed for my brother for years. 🙏
 
 **Evidence notes:**
 - rules need n>=8 episodes per bucket; smaller buckets are reported only
