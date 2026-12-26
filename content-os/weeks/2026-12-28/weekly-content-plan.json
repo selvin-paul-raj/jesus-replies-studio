@@ -1,0 +1,657 @@
+{
+  "plan_version": 1,
+  "week_start": "2026-12-28",
+  "week_end": "2027-01-03",
+  "timezone": "Asia/Kolkata",
+  "generated_at": "2026-12-26T17:45:57.000Z",
+  "status": "PROPOSED",
+  "requires_authorization": false,
+  "targets": {
+    "unique_videos": 14,
+    "instagram": 14,
+    "youtube": 14,
+    "platform_publications": 28
+  },
+  "generation_needed": 14,
+  "carry_over_ready": [],
+  "inventory_counts": {
+    "UNUSED": 26,
+    "PUBLISHED": 101,
+    "FAILED": 6
+  },
+  "analytics_summary": {
+    "instagram": {
+      "jr_posts_sent": 47,
+      "dimensions": {
+        "reach": {
+          "metric": "reach",
+          "n": 47,
+          "median": 1085,
+          "max": 4460
+        },
+        "retention": {
+          "metric": "averageTimeWatched",
+          "n": 47,
+          "median": 7.6,
+          "max": 13.05
+        },
+        "shares": {
+          "metric": "shares",
+          "n": 47,
+          "median": 2,
+          "max": 29
+        },
+        "saves": {
+          "metric": "saves",
+          "n": 47,
+          "median": 8,
+          "max": 70
+        },
+        "comments": {
+          "metric": "comments",
+          "n": 47,
+          "median": 0,
+          "max": 4
+        },
+        "follows": {
+          "metric": null,
+          "status": "UNAVAILABLE"
+        },
+        "likes": {
+          "metric": "reactions",
+          "n": 47,
+          "median": 74,
+          "max": 219
+        },
+        "views": {
+          "metric": "views",
+          "n": 47,
+          "median": 1213,
+          "max": 4992
+        }
+      }
+    },
+    "youtube": {
+      "jr_posts_sent": 90,
+      "dimensions": {
+        "reach": {
+          "metric": null,
+          "status": "UNAVAILABLE"
+        },
+        "retention": {
+          "metric": null,
+          "status": "UNAVAILABLE"
+        },
+        "shares": {
+          "metric": null,
+          "status": "UNAVAILABLE"
+        },
+        "saves": {
+          "metric": null,
+          "status": "UNAVAILABLE"
+        },
+        "comments": {
+          "metric": "comments",
+          "n": 90,
+          "median": 2.0,
+          "max": 13
+        },
+        "follows": {
+          "metric": null,
+          "status": "UNAVAILABLE"
+        },
+        "likes": {
+          "metric": "reactions",
+          "n": 90,
+          "median": 132.0,
+          "max": 1435
+        },
+        "views": {
+          "metric": "views",
+          "n": 90,
+          "median": 1009.5,
+          "max": 3835
+        }
+      }
+    }
+  },
+  "timing": {
+    "hypotheses": [
+      {
+        "platform": "instagram",
+        "window": "06:00-09:00",
+        "median": 1098,
+        "n": 23,
+        "metric": "reach",
+        "confidence": "medium"
+      },
+      {
+        "platform": "youtube",
+        "window": "06:00-09:00",
+        "median": 167.5,
+        "n": 44,
+        "metric": "reactions",
+        "confidence": "medium"
+      }
+    ],
+    "caveats": [
+      "metrics are cumulative and confounded by topic, hook and account momentum",
+      "Buffer reports no audience-activity-by-hour; Instagram/YouTube native insights are not wired",
+      "only posts at least 7 days old are compared so totals are roughly comparable"
+    ],
+    "coordination": "same_slot"
+  },
+  "research_ref": null,
+  "research_opportunities": [],
+  "experiments_active": [
+    "EXP-004",
+    "EXP-005"
+  ],
+  "slots": [
+    {
+      "episode_id": "JR-0133",
+      "date": "2026-12-28",
+      "weekday": "Monday",
+      "slot": 1,
+      "time": "08:00",
+      "timezone": "Asia/Kolkata",
+      "platform_times": {
+        "instagram": "08:00",
+        "youtube": "08:00"
+      },
+      "due_at": {
+        "instagram": "2026-12-28T02:30:00.000Z",
+        "youtube": "2026-12-28T02:30:00.000Z"
+      },
+      "slot_confidence": "medium",
+      "slot_status": "evidence_informed",
+      "theme": null,
+      "hook_strategy": "confession",
+      "hook": null,
+      "emotional_angle": null,
+      "character": null,
+      "bible_reference": null,
+      "story_type": null,
+      "cta_type": null,
+      "duration_s": null,
+      "platforms": [
+        "instagram",
+        "youtube"
+      ],
+      "status": "NEEDS_GENERATION",
+      "experiments": [],
+      "rationale": [
+        "inventory exhausted; Fo Brain generates from research gaps, then the daily pipeline validates"
+      ]
+    },
+    {
+      "episode_id": "JR-0134",
+      "date": "2026-12-28",
+      "weekday": "Monday",
+      "slot": 2,
+      "time": "19:30",
+      "timezone": "Asia/Kolkata",
+      "platform_times": {
+        "instagram": "19:30",
+        "youtube": "19:30"
+      },
+      "due_at": {
+        "instagram": "2026-12-28T14:00:00.000Z",
+        "youtube": "2026-12-28T14:00:00.000Z"
+      },
+      "slot_confidence": "medium",
+      "slot_status": "evidence_informed",
+      "theme": null,
+      "hook_strategy": "statement",
+      "hook": null,
+      "emotional_angle": null,
+      "character": null,
+      "bible_reference": null,
+      "story_type": null,
+      "cta_type": null,
+      "duration_s": null,
+      "platforms": [
+        "instagram",
+        "youtube"
+      ],
+      "status": "NEEDS_GENERATION",
+      "experiments": [],
+      "rationale": [
+        "inventory exhausted; Fo Brain generates from research gaps, then the daily pipeline validates"
+      ]
+    },
+    {
+      "episode_id": "JR-0135",
+      "date": "2026-12-29",
+      "weekday": "Tuesday",
+      "slot": 1,
+      "time": "08:00",
+      "timezone": "Asia/Kolkata",
+      "platform_times": {
+        "instagram": "08:00",
+        "youtube": "08:00"
+      },
+      "due_at": {
+        "instagram": "2026-12-29T02:30:00.000Z",
+        "youtube": "2026-12-29T02:30:00.000Z"
+      },
+      "slot_confidence": "medium",
+      "slot_status": "evidence_informed",
+      "theme": null,
+      "hook_strategy": "confession",
+      "hook": null,
+      "emotional_angle": null,
+      "character": null,
+      "bible_reference": null,
+      "story_type": null,
+      "cta_type": null,
+      "duration_s": null,
+      "platforms": [
+        "instagram",
+        "youtube"
+      ],
+      "status": "NEEDS_GENERATION",
+      "experiments": [],
+      "rationale": [
+        "inventory exhausted; Fo Brain generates from research gaps, then the daily pipeline validates"
+      ]
+    },
+    {
+      "episode_id": "JR-0136",
+      "date": "2026-12-29",
+      "weekday": "Tuesday",
+      "slot": 2,
+      "time": "19:30",
+      "timezone": "Asia/Kolkata",
+      "platform_times": {
+        "instagram": "19:30",
+        "youtube": "19:30"
+      },
+      "due_at": {
+        "instagram": "2026-12-29T14:00:00.000Z",
+        "youtube": "2026-12-29T14:00:00.000Z"
+      },
+      "slot_confidence": "medium",
+      "slot_status": "evidence_informed",
+      "theme": null,
+      "hook_strategy": "statement",
+      "hook": null,
+      "emotional_angle": null,
+      "character": null,
+      "bible_reference": null,
+      "story_type": null,
+      "cta_type": null,
+      "duration_s": null,
+      "platforms": [
+        "instagram",
+        "youtube"
+      ],
+      "status": "NEEDS_GENERATION",
+      "experiments": [],
+      "rationale": [
+        "inventory exhausted; Fo Brain generates from research gaps, then the daily pipeline validates"
+      ]
+    },
+    {
+      "episode_id": "JR-0137",
+      "date": "2026-12-30",
+      "weekday": "Wednesday",
+      "slot": 1,
+      "time": "08:00",
+      "timezone": "Asia/Kolkata",
+      "platform_times": {
+        "instagram": "08:00",
+        "youtube": "08:00"
+      },
+      "due_at": {
+        "instagram": "2026-12-30T02:30:00.000Z",
+        "youtube": "2026-12-30T02:30:00.000Z"
+      },
+      "slot_confidence": "medium",
+      "slot_status": "evidence_informed",
+      "theme": null,
+      "hook_strategy": "confession",
+      "hook": null,
+      "emotional_angle": null,
+      "character": null,
+      "bible_reference": null,
+      "story_type": null,
+      "cta_type": null,
+      "duration_s": null,
+      "platforms": [
+        "instagram",
+        "youtube"
+      ],
+      "status": "NEEDS_GENERATION",
+      "experiments": [],
+      "rationale": [
+        "inventory exhausted; Fo Brain generates from research gaps, then the daily pipeline validates"
+      ]
+    },
+    {
+      "episode_id": "JR-0138",
+      "date": "2026-12-30",
+      "weekday": "Wednesday",
+      "slot": 2,
+      "time": "19:30",
+      "timezone": "Asia/Kolkata",
+      "platform_times": {
+        "instagram": "19:30",
+        "youtube": "19:30"
+      },
+      "due_at": {
+        "instagram": "2026-12-30T14:00:00.000Z",
+        "youtube": "2026-12-30T14:00:00.000Z"
+      },
+      "slot_confidence": "medium",
+      "slot_status": "evidence_informed",
+      "theme": null,
+      "hook_strategy": "statement",
+      "hook": null,
+      "emotional_angle": null,
+      "character": null,
+      "bible_reference": null,
+      "story_type": null,
+      "cta_type": null,
+      "duration_s": null,
+      "platforms": [
+        "instagram",
+        "youtube"
+      ],
+      "status": "NEEDS_GENERATION",
+      "experiments": [],
+      "rationale": [
+        "inventory exhausted; Fo Brain generates from research gaps, then the daily pipeline validates"
+      ]
+    },
+    {
+      "episode_id": "JR-0139",
+      "date": "2026-12-31",
+      "weekday": "Thursday",
+      "slot": 1,
+      "time": "08:00",
+      "timezone": "Asia/Kolkata",
+      "platform_times": {
+        "instagram": "08:00",
+        "youtube": "08:00"
+      },
+      "due_at": {
+        "instagram": "2026-12-31T02:30:00.000Z",
+        "youtube": "2026-12-31T02:30:00.000Z"
+      },
+      "slot_confidence": "medium",
+      "slot_status": "evidence_informed",
+      "theme": null,
+      "hook_strategy": "confession",
+      "hook": null,
+      "emotional_angle": null,
+      "character": null,
+      "bible_reference": null,
+      "story_type": null,
+      "cta_type": null,
+      "duration_s": null,
+      "platforms": [
+        "instagram",
+        "youtube"
+      ],
+      "status": "NEEDS_GENERATION",
+      "experiments": [],
+      "rationale": [
+        "inventory exhausted; Fo Brain generates from research gaps, then the daily pipeline validates"
+      ]
+    },
+    {
+      "episode_id": "JR-0140",
+      "date": "2026-12-31",
+      "weekday": "Thursday",
+      "slot": 2,
+      "time": "19:30",
+      "timezone": "Asia/Kolkata",
+      "platform_times": {
+        "instagram": "19:30",
+        "youtube": "19:30"
+      },
+      "due_at": {
+        "instagram": "2026-12-31T14:00:00.000Z",
+        "youtube": "2026-12-31T14:00:00.000Z"
+      },
+      "slot_confidence": "medium",
+      "slot_status": "evidence_informed",
+      "theme": null,
+      "hook_strategy": "statement",
+      "hook": null,
+      "emotional_angle": null,
+      "character": null,
+      "bible_reference": null,
+      "story_type": null,
+      "cta_type": null,
+      "duration_s": null,
+      "platforms": [
+        "instagram",
+        "youtube"
+      ],
+      "status": "NEEDS_GENERATION",
+      "experiments": [],
+      "rationale": [
+        "inventory exhausted; Fo Brain generates from research gaps, then the daily pipeline validates"
+      ]
+    },
+    {
+      "episode_id": "JR-0141",
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "slot": 1,
+      "time": "08:00",
+      "timezone": "Asia/Kolkata",
+      "platform_times": {
+        "instagram": "08:00",
+        "youtube": "08:00"
+      },
+      "due_at": {
+        "instagram": "2027-01-01T02:30:00.000Z",
+        "youtube": "2027-01-01T02:30:00.000Z"
+      },
+      "slot_confidence": "medium",
+      "slot_status": "evidence_informed",
+      "theme": null,
+      "hook_strategy": "confession",
+      "hook": null,
+      "emotional_angle": null,
+      "character": null,
+      "bible_reference": null,
+      "story_type": null,
+      "cta_type": null,
+      "duration_s": null,
+      "platforms": [
+        "instagram",
+        "youtube"
+      ],
+      "status": "NEEDS_GENERATION",
+      "experiments": [],
+      "rationale": [
+        "inventory exhausted; Fo Brain generates from research gaps, then the daily pipeline validates"
+      ]
+    },
+    {
+      "episode_id": "JR-0142",
+      "date": "2027-01-01",
+      "weekday": "Friday",
+      "slot": 2,
+      "time": "19:30",
+      "timezone": "Asia/Kolkata",
+      "platform_times": {
+        "instagram": "19:30",
+        "youtube": "19:30"
+      },
+      "due_at": {
+        "instagram": "2027-01-01T14:00:00.000Z",
+        "youtube": "2027-01-01T14:00:00.000Z"
+      },
+      "slot_confidence": "medium",
+      "slot_status": "evidence_informed",
+      "theme": null,
+      "hook_strategy": "statement",
+      "hook": null,
+      "emotional_angle": null,
+      "character": null,
+      "bible_reference": null,
+      "story_type": null,
+      "cta_type": null,
+      "duration_s": null,
+      "platforms": [
+        "instagram",
+        "youtube"
+      ],
+      "status": "NEEDS_GENERATION",
+      "experiments": [],
+      "rationale": [
+        "inventory exhausted; Fo Brain generates from research gaps, then the daily pipeline validates"
+      ]
+    },
+    {
+      "episode_id": "JR-0143",
+      "date": "2027-01-02",
+      "weekday": "Saturday",
+      "slot": 1,
+      "time": "08:00",
+      "timezone": "Asia/Kolkata",
+      "platform_times": {
+        "instagram": "08:00",
+        "youtube": "08:00"
+      },
+      "due_at": {
+        "instagram": "2027-01-02T02:30:00.000Z",
+        "youtube": "2027-01-02T02:30:00.000Z"
+      },
+      "slot_confidence": "medium",
+      "slot_status": "evidence_informed",
+      "theme": null,
+      "hook_strategy": "confession",
+      "hook": null,
+      "emotional_angle": null,
+      "character": null,
+      "bible_reference": null,
+      "story_type": null,
+      "cta_type": null,
+      "duration_s": null,
+      "platforms": [
+        "instagram",
+        "youtube"
+      ],
+      "status": "NEEDS_GENERATION",
+      "experiments": [],
+      "rationale": [
+        "inventory exhausted; Fo Brain generates from research gaps, then the daily pipeline validates"
+      ]
+    },
+    {
+      "episode_id": "JR-0144",
+      "date": "2027-01-02",
+      "weekday": "Saturday",
+      "slot": 2,
+      "time": "19:30",
+      "timezone": "Asia/Kolkata",
+      "platform_times": {
+        "instagram": "19:30",
+        "youtube": "19:30"
+      },
+      "due_at": {
+        "instagram": "2027-01-02T14:00:00.000Z",
+        "youtube": "2027-01-02T14:00:00.000Z"
+      },
+      "slot_confidence": "medium",
+      "slot_status": "evidence_informed",
+      "theme": null,
+      "hook_strategy": "statement",
+      "hook": null,
+      "emotional_angle": null,
+      "character": null,
+      "bible_reference": null,
+      "story_type": null,
+      "cta_type": null,
+      "duration_s": null,
+      "platforms": [
+        "instagram",
+        "youtube"
+      ],
+      "status": "NEEDS_GENERATION",
+      "experiments": [],
+      "rationale": [
+        "inventory exhausted; Fo Brain generates from research gaps, then the daily pipeline validates"
+      ]
+    },
+    {
+      "episode_id": "JR-0145",
+      "date": "2027-01-03",
+      "weekday": "Sunday",
+      "slot": 1,
+      "time": "08:00",
+      "timezone": "Asia/Kolkata",
+      "platform_times": {
+        "instagram": "08:00",
+        "youtube": "08:00"
+      },
+      "due_at": {
+        "instagram": "2027-01-03T02:30:00.000Z",
+        "youtube": "2027-01-03T02:30:00.000Z"
+      },
+      "slot_confidence": "medium",
+      "slot_status": "evidence_informed",
+      "theme": null,
+      "hook_strategy": "confession",
+      "hook": null,
+      "emotional_angle": null,
+      "character": null,
+      "bible_reference": null,
+      "story_type": null,
+      "cta_type": null,
+      "duration_s": null,
+      "platforms": [
+        "instagram",
+        "youtube"
+      ],
+      "status": "NEEDS_GENERATION",
+      "experiments": [],
+      "rationale": [
+        "inventory exhausted; Fo Brain generates from research gaps, then the daily pipeline validates"
+      ]
+    },
+    {
+      "episode_id": "JR-0146",
+      "date": "2027-01-03",
+      "weekday": "Sunday",
+      "slot": 2,
+      "time": "19:30",
+      "timezone": "Asia/Kolkata",
+      "platform_times": {
+        "instagram": "19:30",
+        "youtube": "19:30"
+      },
+      "due_at": {
+        "instagram": "2027-01-03T14:00:00.000Z",
+        "youtube": "2027-01-03T14:00:00.000Z"
+      },
+      "slot_confidence": "medium",
+      "slot_status": "evidence_informed",
+      "theme": null,
+      "hook_strategy": "statement",
+      "hook": null,
+      "emotional_angle": null,
+      "character": null,
+      "bible_reference": null,
+      "story_type": null,
+      "cta_type": null,
+      "duration_s": null,
+      "platforms": [
+        "instagram",
+        "youtube"
+      ],
+      "status": "NEEDS_GENERATION",
+      "experiments": [],
+      "rationale": [
+        "inventory exhausted; Fo Brain generates from research gaps, then the daily pipeline validates"
+      ]
+    }
+  ],
+  "plan_sha256": "e80e3aa9e7f596b96a2c896dc928a8e3c5b7b3028c9987812fd2ac039cdba05b"
+}
