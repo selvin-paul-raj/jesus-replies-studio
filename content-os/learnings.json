@@ -1,23 +1,19 @@
 {
-  "as_of": "2026-12-26T21:43:42.009852+00:00",
+  "as_of": "2026-12-27T02:44:48.985678+00:00",
   "window_days": 28,
   "min_n": 8,
   "platforms": {
     "instagram": {
-      "n": 2,
+      "n": 1,
       "n_stalled": 0,
       "stalled": [],
       "stall_rate": 0.0,
-      "median_views": 599.5,
+      "median_views": 627,
       "max_views": 627,
-      "saves_per_1k_reach_median": 8.3,
+      "saves_per_1k_reach_median": 10.8,
       "avg_watch_time_available": true,
       "by_dimension": {
         "slot": {
-          "morning (06-12 IST)": {
-            "n": 1,
-            "median_views": 572
-          },
           "night (18-24 IST)": {
             "n": 1,
             "median_views": 627
@@ -35,29 +31,9 @@
           "hook": "Jesus... I've prayed for my brother for years. 🙏",
           "slot": "night (18-24 IST)",
           "duration": "<=55s"
-        },
-        {
-          "episode_id": "JR-0131",
-          "views": 572,
-          "saves": 3,
-          "shares": 2,
-          "theme": "he has carried an old ache all year, coping through his days but having downsized what he expects a new morning to change",
-          "emotion": "sad",
-          "hook": "Jesus... the ache never fully left. 🩹",
-          "slot": "morning (06-12 IST)",
-          "duration": "<=55s"
         }
       ],
       "bottom": [
-        {
-          "episode_id": "JR-0131",
-          "views": 572,
-          "theme": "he has carried an old ache all year, coping through his days but having downsized what he expects a new morning to change",
-          "emotion": "sad",
-          "hook": "Jesus... the ache never fully left. 🩹",
-          "slot": "morning (06-12 IST)",
-          "duration": "<=55s"
-        },
         {
           "episode_id": "JR-0132",
           "views": 627,
@@ -70,20 +46,16 @@
       ]
     },
     "youtube": {
-      "n": 2,
+      "n": 1,
       "n_stalled": 0,
       "stalled": [],
       "stall_rate": 0.0,
-      "median_views": 481.0,
-      "max_views": 515,
+      "median_views": 447,
+      "max_views": 447,
       "saves_per_1k_reach_median": null,
       "avg_watch_time_available": false,
       "by_dimension": {
         "slot": {
-          "morning (06-12 IST)": {
-            "n": 1,
-            "median_views": 515
-          },
           "night (18-24 IST)": {
             "n": 1,
             "median_views": 447
@@ -91,17 +63,6 @@
         }
       },
       "top": [
-        {
-          "episode_id": "JR-0131",
-          "views": 515,
-          "saves": null,
-          "shares": null,
-          "theme": "he has carried an old ache all year, coping through his days but having downsized what he expects a new morning to change",
-          "emotion": "sad",
-          "hook": "Jesus... the ache never fully left. 🩹",
-          "slot": "morning (06-12 IST)",
-          "duration": "<=55s"
-        },
         {
           "episode_id": "JR-0132",
           "views": 447,
@@ -122,15 +83,6 @@
           "emotion": "hopeful",
           "hook": "Jesus... I've prayed for my brother for years. 🙏",
           "slot": "night (18-24 IST)",
-          "duration": "<=55s"
-        },
-        {
-          "episode_id": "JR-0131",
-          "views": 515,
-          "theme": "he has carried an old ache all year, coping through his days but having downsized what he expects a new morning to change",
-          "emotion": "sad",
-          "hook": "Jesus... the ache never fully left. 🩹",
-          "slot": "morning (06-12 IST)",
           "duration": "<=55s"
         }
       ]
@@ -146,25 +98,17 @@
   "stall_rule": "Instagram reach < followers (88) = stalled, excluded from content learning",
   "scoring": "mean of Instagram and YouTube view percentiles where data exists",
   "content": {
-    "n_episodes": 2,
-    "both_platforms": 2,
+    "n_episodes": 1,
+    "both_platforms": 1,
     "median_score": 0.5,
     "by_dimension": {
       "emotion": {
         "hopeful": {
           "n": 1,
           "median_score": 0.5
-        },
-        "sad": {
-          "n": 1,
-          "median_score": 0.5
         }
       },
       "character": {
-        "boy": {
-          "n": 1,
-          "median_score": 0.5
-        },
         "girl": {
           "n": 1,
           "median_score": 0.5
@@ -174,24 +118,16 @@
         "confession_statement": {
           "n": 1,
           "median_score": 0.5
-        },
-        "statement": {
-          "n": 1,
-          "median_score": 0.5
         }
       },
       "duration": {
         "<=55s": {
-          "n": 2,
+          "n": 1,
           "median_score": 0.5
         }
       },
       "bible_book": {
         "2 Peter": {
-          "n": 1,
-          "median_score": 0.5
-        },
-        "Malachi": {
           "n": 1,
           "median_score": 0.5
         }
@@ -206,15 +142,6 @@
           "youtube": 447
         },
         "hook": "Jesus... I've prayed for my brother for years. 🙏"
-      },
-      {
-        "episode_id": "JR-0131",
-        "score": 0.5,
-        "views": {
-          "instagram": 572,
-          "youtube": 515
-        },
-        "hook": "Jesus... the ache never fully left. 🩹"
       }
     ]
   },
@@ -225,8 +152,7 @@
       "rules need n>=8 episodes per bucket; smaller buckets are reported only"
     ],
     "top_hooks_to_learn_from": [
-      "JR-0132 score 0.50 (instagram 627, youtube 447 views): Jesus... I've prayed for my brother for years. 🙏",
-      "JR-0131 score 0.50 (instagram 572, youtube 515 views): Jesus... the ache never fully left. 🩹"
+      "JR-0132 score 0.50 (instagram 627, youtube 447 views): Jesus... I've prayed for my brother for years. 🙏"
     ]
   }
 }

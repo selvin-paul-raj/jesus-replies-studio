@@ -163,11 +163,11 @@ engaged today. I smiled in every photo" — IG 2,251 views, 67 saves, 16 shares 
 ## Auto-computed learnings
 
 <!-- AUTO:START (rewritten by scripts/content_os/strategy.py) -->
-_Last computed 2026-12-26T21:43Z from Buffer analytics, last 28 days, posts at least 48h old._
+_Last computed 2026-12-27T02:44Z from Buffer analytics, last 28 days, posts at least 48h old._
 
-- **instagram**: n=2, median views 600, best 627, saves per 1k reach 8.3, stalled 0 (excluded)
-- **youtube**: n=2, median views 481, best 515, saves per 1k reach None, stalled 0 (excluded)
-- **episodes scored** (IG + YT percentile): 2, 2 with both platforms
+- **instagram**: n=1, median views 627, best 627, saves per 1k reach 10.8, stalled 0 (excluded)
+- **youtube**: n=1, median views 447, best 447, saves per 1k reach None, stalled 0 (excluded)
+- **episodes scored** (IG + YT percentile): 1, 1 with both platforms
 
 **Lean towards** (authoring reads this):
 - not enough evidence yet
@@ -177,7 +177,6 @@ _Last computed 2026-12-26T21:43Z from Buffer analytics, last 28 days, posts at l
 
 **Hooks that travelled furthest (learn the shape, never copy the story):**
 - JR-0132 score 0.50 (instagram 627, youtube 447 views): Jesus... I've prayed for my brother for years. 🙏
-- JR-0131 score 0.50 (instagram 572, youtube 515 views): Jesus... the ache never fully left. 🩹
 
 **Evidence notes:**
 - rules need n>=8 episodes per bucket; smaller buckets are reported only
