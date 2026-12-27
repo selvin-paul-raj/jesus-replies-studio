@@ -163,11 +163,10 @@ engaged today. I smiled in every photo" — IG 2,251 views, 67 saves, 16 shares 
 ## Auto-computed learnings
 
 <!-- AUTO:START (rewritten by scripts/content_os/strategy.py) -->
-_Last computed 2026-12-27T13:04Z from Buffer analytics, last 28 days, posts at least 48h old._
+_Last computed 2026-12-27T18:49Z from Buffer analytics, last 28 days, posts at least 48h old._
 
-- **instagram**: n=1, median views 627, best 627, saves per 1k reach 10.8, stalled 0 (excluded)
-- **youtube**: n=1, median views 447, best 447, saves per 1k reach None, stalled 0 (excluded)
-- **episodes scored** (IG + YT percentile): 1, 1 with both platforms
+- **instagram**: no comparable posts yet.
+- **youtube**: no comparable posts yet.
 
 **Lean towards** (authoring reads this):
 - not enough evidence yet
@@ -176,10 +175,10 @@ _Last computed 2026-12-27T13:04Z from Buffer analytics, last 28 days, posts at l
 - nothing with enough evidence
 
 **Hooks that travelled furthest (learn the shape, never copy the story):**
-- JR-0132 score 0.50 (instagram 627, youtube 447 views): Jesus... I've prayed for my brother for years. 🙏
 
 **Evidence notes:**
 - rules need n>=8 episodes per bucket; smaller buckets are reported only
+- average watch time is not exposed by the Buffer API for these posts; retention is judged by views/saves/shares only
 - excluded 2026-09-20..2026-10-01: account-wide reach collapse: every JR post on both platforms (JR-0013..JR-0019) got under 120 views regardless of content; treated as a distribution anomaly, not a content signal (inferred 2026-10-11)
 <!-- AUTO:END -->
 
