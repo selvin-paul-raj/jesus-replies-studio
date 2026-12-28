@@ -14608,6 +14608,17 @@
         },
         "observed_age_hours": 76.2,
         "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      },
+      "168h": {
+        "metrics": {
+          "views": 57,
+          "reach": 51,
+          "comments": 0,
+          "engagementRate": 0,
+          "reactions": 0
+        },
+        "observed_age_hours": 175.1,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
       }
     }
   },
@@ -14713,6 +14724,17 @@
         },
         "observed_age_hours": 27.4,
         "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      },
+      "72h": {
+        "metrics": {
+          "views": 49,
+          "reach": 45,
+          "comments": 0,
+          "engagementRate": 0,
+          "reactions": 0
+        },
+        "observed_age_hours": 79.2,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
       }
     }
   },
@@ -14738,6 +14760,24 @@
     "episode_id": null,
     "platform": "instagram",
     "sent_at": "2026-12-27T09:20:38.911Z",
+    "checkpoints": {
+      "24h": {
+        "metrics": {
+          "views": 69,
+          "reach": 58,
+          "comments": 0,
+          "engagementRate": 0,
+          "reactions": 0
+        },
+        "observed_age_hours": 31.3,
+        "note": "first snapshot after the checkpoint; exact-time capture not possible"
+      }
+    }
+  },
+  "instagram:6b32368971989f398811ae47": {
+    "episode_id": null,
+    "platform": "instagram",
+    "sent_at": "2026-12-28T10:16:53.327Z",
     "checkpoints": {}
   }
 }
