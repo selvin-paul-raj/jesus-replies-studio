@@ -1,4 +1,4 @@
-# Hark brief (as of 2027-01-01T19:46:01.477070+00:00)
+# Hark brief (as of 2027-01-02T05:58:52.511224+00:00)
 
 ## instagram: median views 1216 (n=44)
 - slot 08:00: median 1248 n=21
